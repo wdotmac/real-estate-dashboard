@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-11-30 08:35 UTC",
+  "as_of": "2026-11-30 22:33 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
-      "yield_pct": 4.85,
-      "delta_bp_1d": -6.00000000000005
+      "yield_pct": 4.94,
+      "delta_bp_1d": 9.000000000000075
     },
     "mortgage_30y": {
       "rate_pct": 7.21,
@@ -140,34 +140,39 @@
   "watchlist": [],
   "feed": [
     {
-      "title": "Mortgage lock-in: Price the whole move, not one loan",
-      "link": "https://www.housingwire.com/articles/mortgage-lock-in-whole-move/",
+      "title": "HUD seeks key manufactured housing committee nominees",
+      "link": "https://www.housingwire.com/articles/hud-manufactured-homes-committee/",
       "published": "Mon, 30 Nov 2026"
     },
     {
-      "title": "AI vs. housing: A battle for the direction of mortgage rates in 2027",
-      "link": "https://www.housingwire.com/articles/ai-stocks-mortgage-rates-yield/",
-      "published": "Sat, 28 Nov 2026"
+      "title": "Movement appoints Andrew Gertig as managing director",
+      "link": "https://www.housingwire.com/articles/movement-andrew-gertig-managing-director/",
+      "published": "Mon, 30 Nov 2026"
     },
     {
-      "title": "Will the Anthropic IPO supercharge San Francisco’s already-hot housing market?",
-      "link": "https://www.housingwire.com/articles/anthropic-ipo-sf-housing/",
-      "published": "Fri, 27 Nov 2026"
+      "title": "New Jersey passes law clarifying treatment of second-lien reverse mortgages",
+      "link": "https://www.housingwire.com/articles/nj-reverse-mortgage-exemption/",
+      "published": "Mon, 30 Nov 2026"
     },
     {
-      "title": "Who should referee a national MLS, brokers or a neutral body?",
-      "link": "https://www.housingwire.com/articles/open-real-estate-national-mls/",
-      "published": "Fri, 27 Nov 2026"
+      "title": "Luminate Bank picks up Sammamish Mortgage assets and team",
+      "link": "https://www.housingwire.com/articles/luminate-bank-acquires-sammamish-mortgage/",
+      "published": "Mon, 30 Nov 2026"
     },
     {
-      "title": "The referral source real estate agents overlook is sitting in the next office",
-      "link": "https://www.housingwire.com/articles/build-agent-referral-network/",
-      "published": "Fri, 27 Nov 2026"
+      "title": "Did buyers get forced into dual agency in California new builds?",
+      "link": "https://www.housingwire.com/articles/w-real-estate-dual-agency-lawsuit/",
+      "published": "Mon, 30 Nov 2026"
     },
     {
-      "title": "Mortgage hires: Genworth names CEO, FHLB New York elects chair",
-      "link": "https://www.housingwire.com/articles/genworth-ceo-fhlb-chair-hires/",
-      "published": "Fri, 27 Nov 2026"
+      "title": "What thousands of cold calls taught me about rate-shocked sellers",
+      "link": "https://www.housingwire.com/articles/rate-lock-sellers-insights/",
+      "published": "Mon, 30 Nov 2026"
+    },
+    {
+      "title": "Mortgage Rates Remain Volatile Amid Shifting Views on AI and Economic Growth",
+      "link": "https://www.redfin.com/news/mortgage-rates-volatile-ai-jobs/",
+      "published": "Mon, 30 Nov 2026"
     },
     {
       "title": "U.S. Home Prices Ticked Up 0.14% in October",
@@ -193,52 +198,74 @@
       "title": "Monthly Mortgage Payments Fall to Lowest Level in 6 Weeks as Home Prices Keep Dipping",
       "link": "https://www.redfin.com/news/housing-market-update-mortgage-payments-prices-dip/",
       "published": "Thu, 12 Nov 2026"
-    },
-    {
-      "title": "Just 3 Major U.S. Metros Are Seller’s Markets–the Fewest Since the Pandemic Freeze",
-      "link": "https://www.redfin.com/news/buyers-vs-sellers-october-2026/",
-      "published": "Thu, 12 Nov 2026"
     }
   ],
   "feed_101020": {
     "macro": [
       {
-        "title": "AI vs. housing: A battle for the direction of mortgage rates in 2027",
-        "url": "https://www.housingwire.com/articles/ai-stocks-mortgage-rates-yield/",
-        "what": "Market volatility has made the spreads worse recently while keeping mortgage rates calm",
+        "title": "Mortgage Rates Remain Volatile Amid Shifting Views on AI and Economic Growth",
+        "url": "https://www.redfin.com/news/mortgage-rates-volatile-ai-jobs/",
+        "what": "In A Nutshell: Rates will continue to move as views on AI-fueled economic growth fluctuate, and any surprising labor market news this week could add to the volatility",
         "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/ai-stocks-mortgage-rates-yield/",
+        "justified": "redfin.com — https://www.redfin.com/news/mortgage-rates-volatile-ai-jobs/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "NAR links capital gains exclusions to 638,000 missing listings",
+        "url": "https://www.housingwire.com/articles/nar-capital-gains-exclusion/",
+        "what": "Proposal would raise exclusions to $500,000 single and $1 million joint, then index to inflation",
+        "numbers": "$500,000, $1 million",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/nar-capital-gains-exclusion/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       }
     ],
     "housing": [
       {
-        "title": "Mortgage lock-in: Price the whole move, not one loan",
-        "url": "https://www.housingwire.com/articles/mortgage-lock-in-whole-move/",
-        "what": "Keeping a 3% mortgage can be the right call; a family renting out the old home should first see what that does to the next loan and to the cash left after closing",
-        "numbers": "3",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/mortgage-lock-in-whole-move/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Will the Anthropic IPO supercharge San Francisco’s already-hot housing market?",
-        "url": "https://www.housingwire.com/articles/anthropic-ipo-sf-housing/",
-        "what": "The median single-family price rose 29% to $2.39M in October, and 86% sold above asking.",
-        "numbers": "29, $2.39, 86",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/anthropic-ipo-sf-housing/",
-        "why": "Price trend signals wealth effects and buyer/seller power.",
-        "market": "Firm prices help builder margins; softness hits comps and sentiment."
-      },
-      {
-        "title": "Mortgage hires: Genworth names CEO, FHLB New York elects chair",
-        "url": "https://www.housingwire.com/articles/genworth-ceo-fhlb-chair-hires/",
-        "what": "Genworth named a new CEO, while Fannie Mae appointed a director and approved executive retention awards",
+        "title": "HUD seeks key manufactured housing committee nominees",
+        "url": "https://www.housingwire.com/articles/hud-manufactured-homes-committee/",
+        "what": "The advisory panel advises on installation standards and HUD Code tied to ROAD permanent chassis removal provisions",
         "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/genworth-ceo-fhlb-chair-hires/",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/hud-manufactured-homes-committee/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "New Jersey passes law clarifying treatment of second-lien reverse mortgages",
+        "url": "https://www.housingwire.com/articles/nj-reverse-mortgage-exemption/",
+        "what": "SB 1420, signed Nov",
+        "numbers": "1420,, 20,",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/nj-reverse-mortgage-exemption/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "Luminate Bank picks up Sammamish Mortgage assets and team",
+        "url": "https://www.housingwire.com/articles/luminate-bank-acquires-sammamish-mortgage/",
+        "what": "Deal expands bank’s home lending footprint in the Pacific Northwest",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/luminate-bank-acquires-sammamish-mortgage/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "CCM’s Brady Mullen on how home equity stigma holds back reverse mortgages",
+        "url": "https://www.housingwire.com/articles/brady-mullen-equity-stigma-reverse-mortgages/",
+        "what": "The CCM executive discusses his approach to forward LOs and financial advisers",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/brady-mullen-equity-stigma-reverse-mortgages/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "Never mind ‘demand,’ builders face a smaller pool of ready buyers",
+        "url": "https://www.housingwire.com/articles/who-buys-new-homes/",
+        "what": "Here's who is still buying new homes, and what homebuilders need to do to win them",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/who-buys-new-homes/",
+        "why": "Supply pipeline sets future inventory and construction activity.",
+        "market": "Stronger pipeline aids suppliers; oversupply later can weigh on pricing."
       },
       {
         "title": "U.S. Home Prices Ticked Up 0.14% in October",
@@ -252,56 +279,38 @@
     ],
     "notables": [
       {
-        "title": "Who should referee a national MLS, brokers or a neutral body?",
-        "url": "https://www.housingwire.com/articles/open-real-estate-national-mls/",
-        "what": "The column compares a neutral MLS operator to Visa, and warns against competitors writing the market rulebook",
+        "title": "Movement appoints Andrew Gertig as managing director",
+        "url": "https://www.housingwire.com/articles/movement-andrew-gertig-managing-director/",
+        "what": "Gertig joins after six years at Cash App and will focus on connecting tech, data and products across Movement divisions",
         "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/open-real-estate-national-mls/",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/movement-andrew-gertig-managing-director/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "The referral source real estate agents overlook is sitting in the next office",
-        "url": "https://www.housingwire.com/articles/build-agent-referral-network/",
-        "what": "Consistent outreach to 3 to 5 agents monthly can create two-way deal flow across markets over time",
-        "numbers": "3, 5",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/build-agent-referral-network/",
+        "title": "Did buyers get forced into dual agency in California new builds?",
+        "url": "https://www.housingwire.com/articles/w-real-estate-dual-agency-lawsuit/",
+        "what": "Sonoma County case seeks class status for at least 730 buyers, trial is set for May 2027",
+        "numbers": "730, 2027",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/w-real-estate-dual-agency-lawsuit/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "Chase launches Cyber Monday rate sale for purchase, refi loans",
-        "url": "https://www.housingwire.com/articles/chase-rate-sale-cyber-monday/",
-        "what": "The limited-time offer runs Nov",
-        "numbers": "30, 13",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/chase-rate-sale-cyber-monday/",
+        "title": "What thousands of cold calls taught me about rate-shocked sellers",
+        "url": "https://www.housingwire.com/articles/rate-lock-sellers-insights/",
+        "what": "Many homeowners prefer to stay put, even with mobility needs, rather than swap low-rate loans for 7% financing",
+        "numbers": "7",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/rate-lock-sellers-insights/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
       {
-        "title": "Why biodiversity belongs in the master plan",
-        "url": "https://www.housingwire.com/articles/biodiversity-master-planned-communities/",
-        "what": "Research links more diverse landscapes to better stormwater outcomes and stronger resilience under environmental stress",
+        "title": "United Fidelity Bank fails amid multifamily loan concentration",
+        "url": "https://www.housingwire.com/articles/united-fidelity-bank-failure/",
+        "what": "First Citizens agreed to assume deposits and assets",
         "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/biodiversity-master-planned-communities/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "8 best Florida real estate schools for 2026",
-        "url": "https://www.housingwire.com/articles/8-best-florida-real-estate-schools-for-2026/",
-        "what": "We rigorously reviewed the best online real estate schools in Florida to help you launch a new career with ease and confidence.",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/8-best-florida-real-estate-schools-for-2026/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "The 4 best online real estate schools for 2026",
-        "url": "https://www.housingwire.com/articles/the-4-best-online-real-estate-schools-for-2026/",
-        "what": "Find the best online real estate school to lay the groundwork for a new career in real estate, complete your continuing education hours or advance your career",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/the-4-best-online-real-estate-schools-for-2026/",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/united-fidelity-bank-failure/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       }
