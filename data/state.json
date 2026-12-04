@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-03 13:24 UTC",
+  "as_of": "2026-12-04 08:36 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
-      "yield_pct": 5.06,
-      "delta_bp_1d": 12.99999999999999
+      "yield_pct": 5.07,
+      "delta_bp_1d": 1.0000000000000675
     },
     "mortgage_30y": {
       "rate_pct": 7.21,
-      "delta_bp_wow": -7.000000000000028
+      "delta_bp_wow": 0.0
     },
     "starts": {
       "level_saar": 1309.0,
@@ -140,34 +140,34 @@
   "watchlist": [],
   "feed": [
     {
-      "title": "After a mortgage layoff, give your network more than “keep me in mind”",
-      "link": "https://www.housingwire.com/articles/mortgage-layoff-network-outreach/",
+      "title": "Why the mortgage trust gap is widening",
+      "link": "https://www.housingwire.com/articles/mortgage-trust-gap-ai/",
+      "published": "Fri, 04 Dec 2026"
+    },
+    {
+      "title": "Immigration slowdown hits housing labor and buyer demand",
+      "link": "https://www.housingwire.com/articles/immigration-housing-triple-threat/",
       "published": "Thu, 03 Dec 2026"
     },
     {
-      "title": "Affordable housing is economic infrastructure. Massachusetts should build it that way.",
-      "link": "https://www.housingwire.com/articles/massachusetts-by-right-affordable-housing/",
+      "title": "Each state now gets graded on wildfire readiness and risk",
+      "link": "https://www.housingwire.com/articles/wildfire-readiness-winners/",
       "published": "Thu, 03 Dec 2026"
     },
     {
-      "title": "Cracking offsite’s code: to this group, it’s all about a data standard",
-      "link": "https://www.housingwire.com/articles/open-format-offsite-components/",
-      "published": "Wed, 02 Dec 2026"
+      "title": "AI will fail without clean homebuilding data, here is the fix",
+      "link": "https://www.housingwire.com/articles/homebuilding-data-not-software/",
+      "published": "Thu, 03 Dec 2026"
     },
     {
-      "title": "FHA sets 2027 loan limits, with HECM cap rising 2.7%",
-      "link": "https://www.housingwire.com/articles/fha-2027-loan-limits-forward-mortgage-hecm/",
-      "published": "Wed, 02 Dec 2026"
+      "title": "Gen Z drives VA purchase growth as younger veterans enter costly markets",
+      "link": "https://www.housingwire.com/articles/gen-z-buyers-drive-va-purchase-growth-fy26/",
+      "published": "Thu, 03 Dec 2026"
     },
     {
-      "title": "SmartiFi Home Loans adds proprietary reverse mortgage with hybrid rate feature",
-      "link": "https://www.housingwire.com/articles/choice-blend-hybrid-reverse-mortgage/",
-      "published": "Wed, 02 Dec 2026"
-    },
-    {
-      "title": "UWM’s Ishbia backs broker gripe on QM rule but says it’s fueling growth",
-      "link": "https://www.housingwire.com/articles/ishbia-bac-qm-points-fees-broker-comp/",
-      "published": "Wed, 02 Dec 2026"
+      "title": "HighTechLending targets financial advisers with launch of new EquitySelect HELOC option",
+      "link": "https://www.housingwire.com/articles/hightechlending-equityselect-for-advisors-heloc-launch/",
+      "published": "Thu, 03 Dec 2026"
     },
     {
       "title": "Redfin’s 2027 Predictions: No Rate Relief, But Flat Home Prices and Leverage for Buyers",
@@ -203,6 +203,15 @@
   "feed_101020": {
     "macro": [
       {
+        "title": "Each state now gets graded on wildfire readiness and risk",
+        "url": "https://www.housingwire.com/articles/wildfire-readiness-winners/",
+        "what": "A national scorecard weighs codes, training, and licensing, and credits funding to retrofit and reduce fuels for wildfires",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/wildfire-readiness-winners/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
         "title": "Redfin’s 2027 Predictions: No Rate Relief, But Flat Home Prices and Leverage for Buyers",
         "url": "https://www.redfin.com/news/housing-market-predictions-2027/",
         "what": "There won’t be a housing crash in 2027—but there won’t be a boom, either",
@@ -210,15 +219,6 @@
         "justified": "redfin.com — https://www.redfin.com/news/housing-market-predictions-2027/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Affordable housing is economic infrastructure. Massachusetts should build it that way.",
-        "url": "https://www.housingwire.com/articles/massachusetts-by-right-affordable-housing/",
-        "what": "Preapproved modular housing designs and predictable zoning could transform affordable housing production, stabilize housing markets and strengthen local economies",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/massachusetts-by-right-affordable-housing/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
         "title": "Mortgage Rates Remain Volatile Amid Shifting Views on AI and Economic Growth",
@@ -232,6 +232,51 @@
     ],
     "housing": [
       {
+        "title": "Why the mortgage trust gap is widening",
+        "url": "https://www.housingwire.com/articles/mortgage-trust-gap-ai/",
+        "what": "Most borrowers still choose a lender by referral; more of them are checking that lender’s advice before they commit",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/mortgage-trust-gap-ai/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "Immigration slowdown hits housing labor and buyer demand",
+        "url": "https://www.housingwire.com/articles/immigration-housing-triple-threat/",
+        "what": "Brookings and AEI project 2025 net migration turning negative by 340,000 to 890,000, risking the 1st population decline since 1790",
+        "numbers": "2025, 340,000, 890,000,, 1, 1790",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/immigration-housing-triple-threat/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "HighTechLending targets financial advisers with launch of new EquitySelect HELOC option",
+        "url": "https://www.housingwire.com/articles/hightechlending-equityselect-for-advisors-heloc-launch/",
+        "what": "Move reflects growing integration of home equity planning into retirement strategies as homeowners sit on trillions in housing wealth",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/hightechlending-equityselect-for-advisors-heloc-launch/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "Optimal Blue names Erin Wester CEO effective Jan. 1",
+        "url": "https://www.housingwire.com/articles/optimal-blue-wester-ceo-2027/",
+        "what": "Current CEO Joe Tyrrell will lead Orion Software Group and continue as Optimal Blue chairman and strategic adviser",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/optimal-blue-wester-ceo-2027/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "Texas is bluer now, will homebuyers start moving out?",
+        "url": "https://www.housingwire.com/articles/texas-market-migration-cools/",
+        "what": "Net inflow cooled from about 600,000 in 2023 and 2024 to 391,000 in 2025, while DOM rose to 98 days",
+        "numbers": "600,000, 2023, 2024, 391,000, 2025,, 98",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/texas-market-migration-cools/",
+        "why": "Inventory and velocity drive pricing power and volume.",
+        "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
+      },
+      {
         "title": "Home-Sale Prices Tick Down for Fourth Straight Week",
         "url": "https://www.redfin.com/news/home-sale-prices-tick-down/",
         "what": "Demand remains below year-ago levels, which is one reason homebuyers continue to have significant bargaining power",
@@ -239,87 +284,42 @@
         "justified": "redfin.com — https://www.redfin.com/news/home-sale-prices-tick-down/",
         "why": "Price trend signals wealth effects and buyer/seller power.",
         "market": "Firm prices help builder margins; softness hits comps and sentiment."
-      },
-      {
-        "title": "After a mortgage layoff, give your network more than “keep me in mind”",
-        "url": "https://www.housingwire.com/articles/mortgage-layoff-network-outreach/",
-        "what": "A simple forwardable email and a four-box checklist can make your outreach faster and clearer",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/mortgage-layoff-network-outreach/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "FHA sets 2027 loan limits, with HECM cap rising 2.7%",
-        "url": "https://www.housingwire.com/articles/fha-2027-loan-limits-forward-mortgage-hecm/",
-        "what": "Agency aligns reverse mortgage ceiling with limits in high-cost areas",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/fha-2027-loan-limits-forward-mortgage-hecm/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "SmartiFi Home Loans adds proprietary reverse mortgage with hybrid rate feature",
-        "url": "https://www.housingwire.com/articles/choice-blend-hybrid-reverse-mortgage/",
-        "what": "Choice Blend pairs a line of credit with 1.5% annual growth for 7 years and a fixed-rate intro period",
-        "numbers": "1.5, 7",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/choice-blend-hybrid-reverse-mortgage/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "HUD, USDA and VA sign agreement to coordinate housing programs",
-        "url": "https://www.housingwire.com/articles/hud-usda-va-mou-housing/",
-        "what": "HUD will lead coordination under the 21st Century ROAD to Housing Act, signed into law in July",
-        "numbers": "21",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/hud-usda-va-mou-housing/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
       }
     ],
     "notables": [
       {
-        "title": "Cracking offsite’s code: to this group, it’s all about a data standard",
-        "url": "https://www.housingwire.com/articles/open-format-offsite-components/",
-        "what": "A new pilot program targets fragmented component data across design, engineering and installation teams",
+        "title": "AI will fail without clean homebuilding data, here is the fix",
+        "url": "https://www.housingwire.com/articles/homebuilding-data-not-software/",
+        "what": "Legacy systems can stay, but a normalized data layer is required before AI and analytics scale",
         "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/open-format-offsite-components/",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/homebuilding-data-not-software/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "UWM’s Ishbia backs broker gripe on QM rule but says it’s fueling growth",
-        "url": "https://www.housingwire.com/articles/ishbia-bac-qm-points-fees-broker-comp/",
-        "what": "BAC pushes to align broker and retail LO comp as Ishbia predicts no CFPB change",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/ishbia-bac-qm-points-fees-broker-comp/",
+        "title": "Gen Z drives VA purchase growth as younger veterans enter costly markets",
+        "url": "https://www.housingwire.com/articles/gen-z-buyers-drive-va-purchase-growth-fy26/",
+        "what": "VA purchase loans among this group climbed 30% in fiscal year 2026",
+        "numbers": "30, 2026",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/gen-z-buyers-drive-va-purchase-growth-fy26/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "Saluda Grade acquires Homebridge, forms origination and servicing platform",
-        "url": "https://www.housingwire.com/articles/saluda-grade-ajax-homebridge-acquisition/",
-        "what": "JPMorgan Chase joined Saluda Grade as a strategic partner in the acquisition",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/saluda-grade-ajax-homebridge-acquisition/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "HECM endorsements plummet in November while HMBS issuance inches higher",
-        "url": "https://www.housingwire.com/articles/hecm-endorsements-fall-november/",
-        "what": "RMI reports 21,699 endorsements year to date, 12% below 2025 levels, while September case numbers dipped below 3,000",
-        "numbers": "21,699, 12, 2025, 3,000",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/hecm-endorsements-fall-november/",
+        "title": "Real estate’s independent contractor model gets a boost from Congress",
+        "url": "https://www.housingwire.com/articles/house-bill-agent-contractors/",
+        "what": "H.R",
+        "numbers": "3495, 89",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/house-bill-agent-contractors/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "Average U.S. real estate commission dips to 5.46% as discount models gain ground",
-        "url": "https://www.housingwire.com/articles/average-real-estate-commission-2026-clever-survey/",
-        "what": "The report highlights growing use of low-commission and tiered-pricing models, evolving state rules on commission disclosure and dual agency",
+        "title": "Why real estate agents struggle to turn advice into consistent action",
+        "url": "https://www.housingwire.com/articles/real-estate-agents-action-problem/",
+        "what": "Agent coaching feedback highlights small daily outreach habits that drove referrals and new opportunities",
         "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/average-real-estate-commission-2026-clever-survey/",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/real-estate-agents-action-problem/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       }
