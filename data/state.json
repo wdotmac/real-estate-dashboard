@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-06 23:21 UTC",
+  "as_of": "2026-12-07 08:08 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
@@ -140,6 +140,16 @@
   "watchlist": [],
   "feed": [
     {
+      "title": "Home equity won’t make the next mortgage payment",
+      "link": "https://www.housingwire.com/articles/home-equity-borrower-liquidity/",
+      "published": "Mon, 07 Dec 2026"
+    },
+    {
+      "title": "Rising credit costs, falling home sales",
+      "link": "https://www.housingwire.com/articles/mortgage-credit-costs-2027/",
+      "published": "Mon, 07 Dec 2026"
+    },
+    {
       "title": "Could Nvidia’s drama help the housing market?",
       "link": "https://www.housingwire.com/articles/nvidia-drama-housing-market/",
       "published": "Sat, 05 Dec 2026"
@@ -157,16 +167,6 @@
     {
       "title": "New federal housing agreement cheered, but trade groups want GSEs at the table",
       "link": "https://www.housingwire.com/articles/hud-usda-va-mou-trade-groups-gse-coordination/",
-      "published": "Fri, 04 Dec 2026"
-    },
-    {
-      "title": "Negative jobs report won’t stop the Fed from hiking rates",
-      "link": "https://www.housingwire.com/articles/november-jobs-report-fed/",
-      "published": "Fri, 04 Dec 2026"
-    },
-    {
-      "title": "Why Compass wants nine MLS cases tossed or moved out of New York",
-      "link": "https://www.housingwire.com/articles/compass-dismiss-transfer-mls-lawsuits/",
       "published": "Fri, 04 Dec 2026"
     },
     {
@@ -239,15 +239,6 @@
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
       {
-        "title": "November payrolls dipped, what it means for the Fed next week",
-        "url": "https://www.housingwire.com/articles/november-payrolls-fall-6000/",
-        "what": "Construction added 8,000 jobs, but residential construction lost 3,700 positions in November",
-        "numbers": "8,000, 3,700",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/november-payrolls-fall-6000/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
         "title": "Redfin’s 2027 Predictions: No Rate Relief, But Flat Home Prices and Leverage for Buyers",
         "url": "https://www.redfin.com/news/housing-market-predictions-2027/",
         "what": "There won’t be a housing crash in 2027—but there won’t be a boom, either",
@@ -277,6 +268,24 @@
     ],
     "housing": [
       {
+        "title": "Home equity won’t make the next mortgage payment",
+        "url": "https://www.housingwire.com/articles/home-equity-borrower-liquidity/",
+        "what": "In a prolonged high-rate environment, lenders and servicers need to assess borrower liquidity alongside collateral",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/home-equity-borrower-liquidity/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "Rising credit costs, falling home sales",
+        "url": "https://www.housingwire.com/articles/mortgage-credit-costs-2027/",
+        "what": "Lenders cite $300-plus per closed loan as investors still require Classic FICO over newer models",
+        "numbers": "$300",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/mortgage-credit-costs-2027/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
         "title": "Why Compass wants nine MLS cases tossed or moved out of New York",
         "url": "https://www.housingwire.com/articles/compass-dismiss-transfer-mls-lawsuits/",
         "what": "Firm argues the suits are anticipatory declaratory judgment actions and seeks a pause on discovery pending a ruling",
@@ -293,15 +302,6 @@
         "justified": "housingwire.com — https://www.housingwire.com/articles/btig-2027-mortgage-outlook-rates-credit-servicing/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Realcomp adds a pre-market listing network for subscriber agents",
-        "url": "https://www.housingwire.com/articles/realcomp-pre-market-listing-network/",
-        "what": "The MLS-only category lets agents test demand without days on market or public listing history",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/realcomp-pre-market-listing-network/",
-        "why": "Inventory and velocity drive pricing power and volume.",
-        "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
       },
       {
         "title": "Home-Sale Prices Tick Down for Fourth Straight Week",
