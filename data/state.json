@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-07 08:08 UTC",
+  "as_of": "2026-12-07 21:53 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
-      "yield_pct": 5.08,
-      "delta_bp_1d": 0.9999999999999787
+      "yield_pct": 5.01,
+      "delta_bp_1d": -7.000000000000028
     },
     "mortgage_30y": {
       "rate_pct": 7.21,
@@ -140,34 +140,39 @@
   "watchlist": [],
   "feed": [
     {
-      "title": "Home equity won’t make the next mortgage payment",
-      "link": "https://www.housingwire.com/articles/home-equity-borrower-liquidity/",
+      "title": "Is protecting local MLS control costing the industry money?",
+      "link": "https://www.housingwire.com/articles/mls-valuation-framework/",
       "published": "Mon, 07 Dec 2026"
     },
     {
-      "title": "Rising credit costs, falling home sales",
-      "link": "https://www.housingwire.com/articles/mortgage-credit-costs-2027/",
+      "title": "Trump: ‘housing market is dead because of the Fed’ ahead of likely hike",
+      "link": "https://www.housingwire.com/articles/trump-urges-fed-rate-cut/",
       "published": "Mon, 07 Dec 2026"
     },
     {
-      "title": "Could Nvidia’s drama help the housing market?",
-      "link": "https://www.housingwire.com/articles/nvidia-drama-housing-market/",
-      "published": "Sat, 05 Dec 2026"
+      "title": "UMH Properties launches manufactured home loan subsidiary",
+      "link": "https://www.housingwire.com/articles/umh-manufactured-home-loans/",
+      "published": "Mon, 07 Dec 2026"
     },
     {
-      "title": "AOC reboots a $300B bill to fund a federal public housing authority",
-      "link": "https://www.housingwire.com/articles/homes-act-hud-authority/",
-      "published": "Fri, 04 Dec 2026"
+      "title": "Janus Henderson launches second-lien mortgage platform, closes $245M fund",
+      "link": "https://www.housingwire.com/articles/janus-henderson-second-mortgage-245m-fund/",
+      "published": "Mon, 07 Dec 2026"
     },
     {
-      "title": "Toll Brothers preview flags cautious 2027 guidance and buybacks",
-      "link": "https://www.housingwire.com/articles/toll-brothers-2027-outlook-preview/",
-      "published": "Fri, 04 Dec 2026"
+      "title": "How seller financing and concessions get deals closed",
+      "link": "https://www.housingwire.com/articles/seller-financing-concessions-gap/",
+      "published": "Mon, 07 Dec 2026"
     },
     {
-      "title": "New federal housing agreement cheered, but trade groups want GSEs at the table",
-      "link": "https://www.housingwire.com/articles/hud-usda-va-mou-trade-groups-gse-coordination/",
-      "published": "Fri, 04 Dec 2026"
+      "title": "States plan 2027 push to expand co-living, roll back roomate caps",
+      "link": "https://www.housingwire.com/articles/golden-girls-bill-pennsylvania-2027/",
+      "published": "Mon, 07 Dec 2026"
+    },
+    {
+      "title": "Fed Press Conference and CPI Data Could Bring Volatility to Mortgage Rates",
+      "link": "https://www.redfin.com/news/mortgage-rates-fed-press-conference-cpi/",
+      "published": "Mon, 07 Dec 2026"
     },
     {
       "title": "Redfin’s 2027 Predictions: No Rate Relief, But Flat Home Prices and Leverage for Buyers",
@@ -193,48 +198,43 @@
       "title": "U.S. Home Prices Ticked Up 0.14% in October",
       "link": "https://www.redfin.com/news/home-price-index-october-2026/",
       "published": "Tue, 24 Nov 2026"
-    },
-    {
-      "title": "Monthly Housing Payments Fell to Lowest Level in Nearly 2 Months–But Rates Are Climbing Again",
-      "link": "https://www.redfin.com/news/housing-market-update-monthly-housing-payments-slip/",
-      "published": "Thu, 19 Nov 2026"
     }
   ],
   "feed_101020": {
     "macro": [
       {
-        "title": "Could Nvidia’s drama help the housing market?",
-        "url": "https://www.housingwire.com/articles/nvidia-drama-housing-market/",
-        "what": "Bond yields have recently been moving in tandem with AI stocks",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/nvidia-drama-housing-market/",
+        "title": "Trump: ‘housing market is dead because of the Fed’ ahead of likely hike",
+        "url": "https://www.housingwire.com/articles/trump-urges-fed-rate-cut/",
+        "what": "Markets are predicting a 25 basis point hike following the Fed's Wednesday meeting",
+        "numbers": "25",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/trump-urges-fed-rate-cut/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
       {
-        "title": "AOC reboots a $300B bill to fund a federal public housing authority",
-        "url": "https://www.housingwire.com/articles/homes-act-hud-authority/",
-        "what": "The Homes Act would authorizes $30 billion annually for FY 2027–2037 to build, acquire and preserve affordable housing",
-        "numbers": "$30 billion, 2027, 2037",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/homes-act-hud-authority/",
+        "title": "How seller financing and concessions get deals closed",
+        "url": "https://www.housingwire.com/articles/seller-financing-concessions-gap/",
+        "what": "Altos data shows 914,833 active listings and 43.16% with price cuts as rates stay above 7%.",
+        "numbers": "914,833, 43.16, 7",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/seller-financing-concessions-gap/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
       {
-        "title": "New federal housing agreement cheered, but trade groups want GSEs at the table",
-        "url": "https://www.housingwire.com/articles/hud-usda-va-mou-trade-groups-gse-coordination/",
-        "what": "MOU signed earlier this week targets improved housing affordability across FHA, VA and USDA lending programs",
+        "title": "Fewer retirees have cash buffers as inflation, surprise costs squeeze budgets",
+        "url": "https://www.housingwire.com/articles/ebri-retiree-survey-2026-emergency-savings-fraud-ai/",
+        "what": "EBRI survey findings have direct implications for reverse mortgage lenders working with senior homeowners on fixed incomes",
         "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/hud-usda-va-mou-trade-groups-gse-coordination/",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/ebri-retiree-survey-2026-emergency-savings-fraud-ai/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
       {
-        "title": "Negative jobs report won’t stop the Fed from hiking rates",
-        "url": "https://www.housingwire.com/articles/november-jobs-report-fed/",
-        "what": "The labor data that matters is still trending in a way that supports a hike next week",
+        "title": "Fed Press Conference and CPI Data Could Bring Volatility to Mortgage Rates",
+        "url": "https://www.redfin.com/news/mortgage-rates-fed-press-conference-cpi/",
+        "what": "In A Nutshell: What Fed Chair Kevin Warsh chooses to say and how he says it at the Fed post-meeting press conference on Wednesday, along with fresh CPI data on Thursday, could bring new volatility to rates this week",
         "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/november-jobs-report-fed/",
+        "justified": "redfin.com — https://www.redfin.com/news/mortgage-rates-fed-press-conference-cpi/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
@@ -255,51 +255,15 @@
         "justified": "redfin.com — https://www.redfin.com/news/weak-jobs-report-rate-relief/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Mortgage Rates Remain Volatile Amid Shifting Views on AI and Economic Growth",
-        "url": "https://www.redfin.com/news/mortgage-rates-volatile-ai-jobs/",
-        "what": "In A Nutshell: Rates will continue to move as views on AI-fueled economic growth fluctuate, and any surprising labor market news this week could add to the volatility",
-        "numbers": "",
-        "justified": "redfin.com — https://www.redfin.com/news/mortgage-rates-volatile-ai-jobs/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       }
     ],
     "housing": [
       {
-        "title": "Home equity won’t make the next mortgage payment",
-        "url": "https://www.housingwire.com/articles/home-equity-borrower-liquidity/",
-        "what": "In a prolonged high-rate environment, lenders and servicers need to assess borrower liquidity alongside collateral",
+        "title": "Janus Henderson launches second-lien mortgage platform, closes $245M fund",
+        "url": "https://www.housingwire.com/articles/janus-henderson-second-mortgage-245m-fund/",
+        "what": "New fund, backed by Guardian, leans on strategic origination partnerships for second-lien flow",
         "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/home-equity-borrower-liquidity/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Rising credit costs, falling home sales",
-        "url": "https://www.housingwire.com/articles/mortgage-credit-costs-2027/",
-        "what": "Lenders cite $300-plus per closed loan as investors still require Classic FICO over newer models",
-        "numbers": "$300",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/mortgage-credit-costs-2027/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "Why Compass wants nine MLS cases tossed or moved out of New York",
-        "url": "https://www.housingwire.com/articles/compass-dismiss-transfer-mls-lawsuits/",
-        "what": "Firm argues the suits are anticipatory declaratory judgment actions and seeks a pause on discovery pending a ruling",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/compass-dismiss-transfer-mls-lawsuits/",
-        "why": "Inventory and velocity drive pricing power and volume.",
-        "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
-      },
-      {
-        "title": "BTIG: Mortgage lenders to face rate pressure but solid credit in 2027",
-        "url": "https://www.housingwire.com/articles/btig-2027-mortgage-outlook-rates-credit-servicing/",
-        "what": "Analysts expect $1.9T in 2027 originations, stable credit and servicing-driven earnings",
-        "numbers": "$1.9, 2027",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/btig-2027-mortgage-outlook-rates-credit-servicing/",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/janus-henderson-second-mortgage-245m-fund/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
@@ -315,20 +279,56 @@
     ],
     "notables": [
       {
-        "title": "Toll Brothers preview flags cautious 2027 guidance and buybacks",
-        "url": "https://www.housingwire.com/articles/toll-brothers-2027-outlook-preview/",
-        "what": "Backlog near 4,400 homes could support visibility even if deliveries trend toward 10,000 in 2027",
-        "numbers": "4,400, 10,000, 2027",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/toll-brothers-2027-outlook-preview/",
+        "title": "Is protecting local MLS control costing the industry money?",
+        "url": "https://www.housingwire.com/articles/mls-valuation-framework/",
+        "what": "Giant Steps Advisors outlines cash flow, contracts, and ecosystem factors for boards weighing M&A",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/mls-valuation-framework/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "Real estate agents, stop scattering your marketing",
-        "url": "https://www.housingwire.com/articles/real-estate-marketing-focus/",
-        "what": "The article argues results improve when leaders cut clutter and coach deeper execution in the top 1–2 channels",
-        "numbers": "1, 2",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/real-estate-marketing-focus/",
+        "title": "UMH Properties launches manufactured home loan subsidiary",
+        "url": "https://www.housingwire.com/articles/umh-manufactured-home-loans/",
+        "what": "UMH American Dream is licensed in Florida and Pennsylvania, seeks approvals in 10 more states",
+        "numbers": "10",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/umh-manufactured-home-loans/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "States plan 2027 push to expand co-living, roll back roomate caps",
+        "url": "https://www.housingwire.com/articles/golden-girls-bill-pennsylvania-2027/",
+        "what": "Several states re expected to relaunch proposals after legislative roadblocks and leadership changes",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/golden-girls-bill-pennsylvania-2027/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "OneTrust complaint details alleged CCM role in recruiting dispute",
+        "url": "https://www.housingwire.com/articles/onetrust-expands-claims-trade-secrets/",
+        "what": "Filing alleges P&L statements and compensation data were shared, and seeks damages and disgorgement",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/onetrust-expands-claims-trade-secrets/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "A banker’s $25 million lesson on why you must redo the math",
+        "url": "https://www.housingwire.com/articles/scott-cox-troubled-deals/",
+        "what": "A new appraisal cut value to $5 million from $35 million, and a tree-removal decision erased another $5 million",
+        "numbers": "$5 million, $35 million",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/scott-cox-troubled-deals/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "Does it spark joy? Real estate leaders are tidying up heading into 2027",
+        "url": "https://www.housingwire.com/articles/brokerages-cut-tech-2027/",
+        "what": "HomeServices says it cut 130 tech vendors to 3, as leaders warn the market may not feel normal until 2029",
+        "numbers": "130, 3,, 2029",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/brokerages-cut-tech-2027/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       }
