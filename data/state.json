@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08 07:41 UTC",
+  "as_of": "2026-12-08 20:26 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
@@ -140,34 +140,39 @@
   "watchlist": [],
   "feed": [
     {
-      "title": "HouseCanary exits Chapter 11 after court confirms plan",
-      "link": "https://www.housingwire.com/articles/housecanary-exits-chapter-11/",
-      "published": "Mon, 07 Dec 2026"
+      "title": "Senator urges Congress to declare a national housing emergency",
+      "link": "https://www.housingwire.com/articles/slotkin-national-housing-emergency/",
+      "published": "Tue, 08 Dec 2026"
     },
     {
-      "title": "Is protecting local MLS control costing the industry money?",
-      "link": "https://www.housingwire.com/articles/mls-valuation-framework/",
-      "published": "Mon, 07 Dec 2026"
+      "title": "HECM broker rankings illustrate quiet September. Rates and seasonality could keep it that way",
+      "link": "https://www.housingwire.com/articles/hecm-broker-endorsements-september-2026/",
+      "published": "Tue, 08 Dec 2026"
     },
     {
-      "title": "Trump: ‘housing market is dead because of the Fed’ ahead of likely hike",
-      "link": "https://www.housingwire.com/articles/trump-urges-fed-rate-cut/",
-      "published": "Mon, 07 Dec 2026"
+      "title": "NAR cut $25 million in expenses. Here’s where your dues are going.",
+      "link": "https://www.housingwire.com/articles/nar-form-990-2025-finances/",
+      "published": "Tue, 08 Dec 2026"
     },
     {
-      "title": "UMH Properties launches manufactured home loan subsidiary",
-      "link": "https://www.housingwire.com/articles/umh-manufactured-home-loans/",
-      "published": "Mon, 07 Dec 2026"
+      "title": "Mortgage rates rise ahead of Fed meeting, where 2027 projections will be unpacked",
+      "link": "https://www.housingwire.com/articles/mortgage-rates-mid-7s-fed-hike/",
+      "published": "Tue, 08 Dec 2026"
     },
     {
-      "title": "Janus Henderson launches second-lien mortgage platform, closes $245M fund",
-      "link": "https://www.housingwire.com/articles/janus-henderson-second-mortgage-245m-fund/",
-      "published": "Mon, 07 Dec 2026"
+      "title": "Chrysalis Holdings names Ravi Varma COO",
+      "link": "https://www.housingwire.com/articles/ravi-varma-chrysalis-veteran-strong/",
+      "published": "Tue, 08 Dec 2026"
     },
     {
-      "title": "How seller financing and concessions get deals closed",
-      "link": "https://www.housingwire.com/articles/seller-financing-concessions-gap/",
-      "published": "Mon, 07 Dec 2026"
+      "title": "Warm minimalism, textured layers: Pulte’s 2027 design trends",
+      "link": "https://www.housingwire.com/articles/pulte-design-trends-2027/",
+      "published": "Tue, 08 Dec 2026"
+    },
+    {
+      "title": "Home Prices Slip as Sales Fall to Lowest Level in Over a Decade",
+      "link": "https://www.redfin.com/news/home-prices-sales-slip/",
+      "published": "Tue, 08 Dec 2026"
     },
     {
       "title": "Fed Press Conference and CPI Data Could Bring Volatility to Mortgage Rates",
@@ -193,30 +198,34 @@
       "title": "Mortgage Rates Remain Volatile Amid Shifting Views on AI and Economic Growth",
       "link": "https://www.redfin.com/news/mortgage-rates-volatile-ai-jobs/",
       "published": "Mon, 30 Nov 2026"
-    },
-    {
-      "title": "U.S. Home Prices Ticked Up 0.14% in October",
-      "link": "https://www.redfin.com/news/home-price-index-october-2026/",
-      "published": "Tue, 24 Nov 2026"
     }
   ],
   "feed_101020": {
     "macro": [
       {
-        "title": "Trump: ‘housing market is dead because of the Fed’ ahead of likely hike",
-        "url": "https://www.housingwire.com/articles/trump-urges-fed-rate-cut/",
-        "what": "Markets are predicting a 25 basis point hike following the Fed's Wednesday meeting",
-        "numbers": "25",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/trump-urges-fed-rate-cut/",
+        "title": "HECM broker rankings illustrate quiet September. Rates and seasonality could keep it that way",
+        "url": "https://www.housingwire.com/articles/hecm-broker-endorsements-september-2026/",
+        "what": "Leading broker Atlantic Avenue Mortgage posted 52 endorsements in September, below its 12-month average of 82",
+        "numbers": "52, 12, 82",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/hecm-broker-endorsements-september-2026/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
       {
-        "title": "How seller financing and concessions get deals closed",
-        "url": "https://www.housingwire.com/articles/seller-financing-concessions-gap/",
-        "what": "Altos data shows 914,833 active listings and 43.16% with price cuts as rates stay above 7%.",
-        "numbers": "914,833, 43.16, 7",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/seller-financing-concessions-gap/",
+        "title": "Mortgage rates rise ahead of Fed meeting, where 2027 projections will be unpacked",
+        "url": "https://www.housingwire.com/articles/mortgage-rates-mid-7s-fed-hike/",
+        "what": "HousingWire Data shows 30-year conforming rates at 7.54%, as traders give 95% odds to a 25-bps Fed hike",
+        "numbers": "30, 7.54, 95, 25",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/mortgage-rates-mid-7s-fed-hike/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "Home Prices Slip as Sales Fall to Lowest Level in Over a Decade",
+        "url": "https://www.redfin.com/news/home-prices-sales-slip/",
+        "what": "U.S",
+        "numbers": "1, 7",
+        "justified": "redfin.com — https://www.redfin.com/news/home-prices-sales-slip/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
@@ -250,11 +259,29 @@
     ],
     "housing": [
       {
-        "title": "Janus Henderson launches second-lien mortgage platform, closes $245M fund",
-        "url": "https://www.housingwire.com/articles/janus-henderson-second-mortgage-245m-fund/",
-        "what": "New fund, backed by Guardian, leans on strategic origination partnerships for second-lien flow",
+        "title": "Senator urges Congress to declare a national housing emergency",
+        "url": "https://www.housingwire.com/articles/slotkin-national-housing-emergency/",
+        "what": "Elissa Slotkin (D-MI) pegged the nation's housing deficit at 4 million units and called for pro-supply reforms",
+        "numbers": "4 million",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/slotkin-national-housing-emergency/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "Arch MI names Allan Voltz president and CEO effective Jan. 1",
+        "url": "https://www.housingwire.com/articles/arch-mi-allan-voltz-ceo/",
+        "what": "Voltz succeeds Michael Schmeiser after serving as chief strategy officer at Arch Global Mortgage Group",
         "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/janus-henderson-second-mortgage-245m-fund/",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/arch-mi-allan-voltz-ceo/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "Mortgage credit availability hits 4-year high in November",
+        "url": "https://www.housingwire.com/articles/mortgage-credit-availability-november-2/",
+        "what": "MBA index rises 1.9%, with jumbo programs up 2.8% and government credit up 1.7%",
+        "numbers": "1.9, 2.8, 1.7",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/mortgage-credit-availability-november-2/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
@@ -270,65 +297,47 @@
     ],
     "notables": [
       {
-        "title": "HouseCanary exits Chapter 11 after court confirms plan",
-        "url": "https://www.housingwire.com/articles/housecanary-exits-chapter-11/",
-        "what": "New Jersey court confirmation made the plan effective Dec",
-        "numbers": "7,, 2026,, 22",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/housecanary-exits-chapter-11/",
+        "title": "NAR cut $25 million in expenses. Here’s where your dues are going.",
+        "url": "https://www.housingwire.com/articles/nar-form-990-2025-finances/",
+        "what": "Revenue fell to $345.166 million, expenses dropped to $324.906 million, lifting surplus to $20.260 million",
+        "numbers": "$345.166 million, $324.906 million, $20.260 million",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/nar-form-990-2025-finances/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "Is protecting local MLS control costing the industry money?",
-        "url": "https://www.housingwire.com/articles/mls-valuation-framework/",
-        "what": "Giant Steps Advisors outlines cash flow, contracts, and ecosystem factors for boards weighing M&A",
+        "title": "Chrysalis Holdings names Ravi Varma COO",
+        "url": "https://www.housingwire.com/articles/ravi-varma-chrysalis-veteran-strong/",
+        "what": "Varma's role also includes oversight of technology strategy and digital capabilities at Veteran Strong, set to launch in January 2027",
+        "numbers": "2027",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/ravi-varma-chrysalis-veteran-strong/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "Warm minimalism, textured layers: Pulte’s 2027 design trends",
+        "url": "https://www.housingwire.com/articles/pulte-design-trends-2027/",
+        "what": "PulteGroup said its designers see demand for “cognitive quiet” as daily life becomes more digital",
         "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/mls-valuation-framework/",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/pulte-design-trends-2027/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "UMH Properties launches manufactured home loan subsidiary",
-        "url": "https://www.housingwire.com/articles/umh-manufactured-home-loans/",
-        "what": "UMH American Dream is licensed in Florida and Pennsylvania, seeks approvals in 10 more states",
-        "numbers": "10",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/umh-manufactured-home-loans/",
+        "title": "Do NAR’s “optional” MLS rules shift risk to local boards?",
+        "url": "https://www.housingwire.com/articles/op-ed-nar-mls-liability/",
+        "what": "NAR NXT 2026 introduced four updates, including optional choices on data feeds and copyright",
+        "numbers": "2026",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/op-ed-nar-mls-liability/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "States plan 2027 push to expand co-living, roll back roommate caps",
-        "url": "https://www.housingwire.com/articles/golden-girls-bill-pennsylvania-2027/",
-        "what": "Several states re expected to relaunch proposals after legislative roadblocks and leadership changes",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/golden-girls-bill-pennsylvania-2027/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "OneTrust complaint details alleged CCM role in recruiting dispute",
-        "url": "https://www.housingwire.com/articles/onetrust-expands-claims-trade-secrets/",
-        "what": "Filing alleges P&L statements and compensation data were shared, and seeks damages and disgorgement",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/onetrust-expands-claims-trade-secrets/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "A banker’s $25 million lesson on why you must redo the math",
-        "url": "https://www.housingwire.com/articles/scott-cox-troubled-deals/",
-        "what": "A new appraisal cut value to $5 million from $35 million, and a tree-removal decision erased another $5 million",
-        "numbers": "$5 million, $35 million",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/scott-cox-troubled-deals/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "Does it spark joy? Real estate leaders are tidying up heading into 2027",
-        "url": "https://www.housingwire.com/articles/brokerages-cut-tech-2027/",
-        "what": "HomeServices says it cut 130 tech vendors to 3, as leaders warn the market may not feel normal until 2029",
-        "numbers": "130, 3,, 2029",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/brokerages-cut-tech-2027/",
+        "title": "Tidalwave adds Freddie Mac Income Calculator to AI underwriting workflow",
+        "url": "https://www.housingwire.com/articles/tidalwave-freddie-mac-income-calculator-api-integration/",
+        "what": "Integration is designed to standardize income calculations, save underwriters 25 to 30 minutes per file and reduce last-minute surprises",
+        "numbers": "25, 30",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/tidalwave-freddie-mac-income-calculator-api-integration/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       }
