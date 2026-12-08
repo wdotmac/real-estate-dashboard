@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07 21:53 UTC",
+  "as_of": "2026-12-08 07:41 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
@@ -49,9 +49,9 @@
           "ytd_count": 10816
         },
         "dom": {
-          "days": 78,
-          "yoy": -0.03703703703703709,
-          "as_of": "2026-10"
+          "days": 81,
+          "yoy": 0.012499999999999956,
+          "as_of": "2026-11"
         }
       },
       "Tampa–St. Petersburg–Clearwater": {
@@ -76,9 +76,9 @@
           "ytd_count": 11420
         },
         "dom": {
-          "days": 77,
-          "yoy": -0.025316455696202556,
-          "as_of": "2026-10"
+          "days": 78,
+          "yoy": 0.0,
+          "as_of": "2026-11"
         }
       },
       "Ocala": {
@@ -103,9 +103,9 @@
           "ytd_count": 4789
         },
         "dom": {
-          "days": 77,
-          "yoy": -0.012820512820512775,
-          "as_of": "2026-10"
+          "days": 78,
+          "yoy": -0.012658227848101222,
+          "as_of": "2026-11"
         }
       },
       "Palm Bay–Melbourne–Titusville": {
@@ -130,15 +130,20 @@
           "ytd_count": 3160
         },
         "dom": {
-          "days": 69,
-          "yoy": -0.07999999999999996,
-          "as_of": "2026-10"
+          "days": 74,
+          "yoy": 0.0,
+          "as_of": "2026-11"
         }
       }
     }
   },
   "watchlist": [],
   "feed": [
+    {
+      "title": "HouseCanary exits Chapter 11 after court confirms plan",
+      "link": "https://www.housingwire.com/articles/housecanary-exits-chapter-11/",
+      "published": "Mon, 07 Dec 2026"
+    },
     {
       "title": "Is protecting local MLS control costing the industry money?",
       "link": "https://www.housingwire.com/articles/mls-valuation-framework/",
@@ -162,11 +167,6 @@
     {
       "title": "How seller financing and concessions get deals closed",
       "link": "https://www.housingwire.com/articles/seller-financing-concessions-gap/",
-      "published": "Mon, 07 Dec 2026"
-    },
-    {
-      "title": "States plan 2027 push to expand co-living, roll back roomate caps",
-      "link": "https://www.housingwire.com/articles/golden-girls-bill-pennsylvania-2027/",
       "published": "Mon, 07 Dec 2026"
     },
     {
@@ -221,15 +221,6 @@
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
       {
-        "title": "Fewer retirees have cash buffers as inflation, surprise costs squeeze budgets",
-        "url": "https://www.housingwire.com/articles/ebri-retiree-survey-2026-emergency-savings-fraud-ai/",
-        "what": "EBRI survey findings have direct implications for reverse mortgage lenders working with senior homeowners on fixed incomes",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/ebri-retiree-survey-2026-emergency-savings-fraud-ai/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
         "title": "Fed Press Conference and CPI Data Could Bring Volatility to Mortgage Rates",
         "url": "https://www.redfin.com/news/mortgage-rates-fed-press-conference-cpi/",
         "what": "In A Nutshell: What Fed Chair Kevin Warsh chooses to say and how he says it at the Fed post-meeting press conference on Wednesday, along with fresh CPI data on Thursday, could bring new volatility to rates this week",
@@ -279,6 +270,15 @@
     ],
     "notables": [
       {
+        "title": "HouseCanary exits Chapter 11 after court confirms plan",
+        "url": "https://www.housingwire.com/articles/housecanary-exits-chapter-11/",
+        "what": "New Jersey court confirmation made the plan effective Dec",
+        "numbers": "7,, 2026,, 22",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/housecanary-exits-chapter-11/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
         "title": "Is protecting local MLS control costing the industry money?",
         "url": "https://www.housingwire.com/articles/mls-valuation-framework/",
         "what": "Giant Steps Advisors outlines cash flow, contracts, and ecosystem factors for boards weighing M&A",
@@ -297,7 +297,7 @@
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "States plan 2027 push to expand co-living, roll back roomate caps",
+        "title": "States plan 2027 push to expand co-living, roll back roommate caps",
         "url": "https://www.housingwire.com/articles/golden-girls-bill-pennsylvania-2027/",
         "what": "Several states re expected to relaunch proposals after legislative roadblocks and leadership changes",
         "numbers": "",
