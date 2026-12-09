@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09 05:43 UTC",
+  "as_of": "2026-12-09 20:57 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
@@ -140,34 +140,44 @@
   "watchlist": [],
   "feed": [
     {
-      "title": "Owens Corning pushed to consider sale or refocus on roofing",
-      "link": "https://www.housingwire.com/articles/ancora-owens-corning-sale/",
-      "published": "Tue, 08 Dec 2026"
+      "title": "Homebuilders want fewer bets, Weslynn is one they still circled",
+      "link": "https://www.housingwire.com/articles/austin-new-home-weslynn/",
+      "published": "Wed, 09 Dec 2026"
     },
     {
-      "title": "Toll Brothers outlook for 2027 points to choppy demand",
-      "link": "https://www.housingwire.com/articles/toll-brothers-2027-outlook/",
-      "published": "Tue, 08 Dec 2026"
+      "title": "A 1% listing sounds cheap, until you see what gets cut",
+      "link": "https://www.housingwire.com/articles/low-commission-real-costs/",
+      "published": "Wed, 09 Dec 2026"
     },
     {
-      "title": "‘Where is the AI?’ Mortgage industry wrestles with new GSE standards",
-      "link": "https://www.housingwire.com/articles/mortgage-ai-governance-fannie-freddie/",
-      "published": "Tue, 08 Dec 2026"
+      "title": "Higher rates continue to hit housing, but the bleeding has stopped for now",
+      "link": "https://www.housingwire.com/articles/mortgage-rates-existing-home-sales/",
+      "published": "Wed, 09 Dec 2026"
     },
     {
-      "title": "Senator urges Congress to declare a national housing emergency",
-      "link": "https://www.housingwire.com/articles/slotkin-national-housing-emergency/",
-      "published": "Tue, 08 Dec 2026"
+      "title": "Fed raises rates with mortgage costs expected to stay above 7%",
+      "link": "https://www.housingwire.com/articles/fed-rate-hike-keeps-mortgage-rates-elevated/",
+      "published": "Wed, 09 Dec 2026"
     },
     {
-      "title": "HECM brokers have a quiet September. Rates and seasonality could keep it that way",
-      "link": "https://www.housingwire.com/articles/hecm-broker-endorsements-september-2026/",
-      "published": "Tue, 08 Dec 2026"
+      "title": "Subordinate liens on 2023 FHA loans drop to $759M",
+      "link": "https://www.housingwire.com/articles/subordinate-liens-on-2023-fha-loans-drop-to-759m/",
+      "published": "Wed, 09 Dec 2026"
     },
     {
-      "title": "NAR cut $25 million in expenses. Here’s where your dues are going.",
-      "link": "https://www.housingwire.com/articles/nar-form-990-2025-finances/",
-      "published": "Tue, 08 Dec 2026"
+      "title": "AARP says top senior-friendly communities are struggling with housing costs, access",
+      "link": "https://www.housingwire.com/articles/top-livability-high-housing-costs/",
+      "published": "Wed, 09 Dec 2026"
+    },
+    {
+      "title": "Fed Raises Rates and Projects Two to Three More Hikes Next Year",
+      "link": "https://www.redfin.com/news/fed-hikes-rates-december-2026/",
+      "published": "Wed, 09 Dec 2026"
+    },
+    {
+      "title": "Home Prices Are Falling in Buyer’s Markets, Rising in Seller’s Markets",
+      "link": "https://www.redfin.com/news/buyers-vs-sellers-november-2026/",
+      "published": "Wed, 09 Dec 2026"
     },
     {
       "title": "Home Prices Slip as Sales Fall to Lowest Level in Over a Decade",
@@ -188,35 +198,34 @@
       "title": "Weak Jobs Report Could Mean a Bit of Rate Relief",
       "link": "https://www.redfin.com/news/weak-jobs-report-rate-relief/",
       "published": "Thu, 03 Dec 2026"
-    },
-    {
-      "title": "Home-Sale Prices Tick Down for Fourth Straight Week",
-      "link": "https://www.redfin.com/news/home-sale-prices-tick-down/",
-      "published": "Thu, 03 Dec 2026"
-    },
-    {
-      "title": "Mortgage Rates Remain Volatile Amid Shifting Views on AI and Economic Growth",
-      "link": "https://www.redfin.com/news/mortgage-rates-volatile-ai-jobs/",
-      "published": "Mon, 30 Nov 2026"
     }
   ],
   "feed_101020": {
     "macro": [
       {
-        "title": "HECM brokers have a quiet September. Rates and seasonality could keep it that way",
-        "url": "https://www.housingwire.com/articles/hecm-broker-endorsements-september-2026/",
-        "what": "Leading broker Atlantic Avenue Mortgage posted 52 endorsements in September, below its 12-month average of 82",
-        "numbers": "52, 12, 82",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/hecm-broker-endorsements-september-2026/",
+        "title": "Fed Raises Rates and Projects Two to Three More Hikes Next Year",
+        "url": "https://www.redfin.com/news/fed-hikes-rates-december-2026/",
+        "what": "Takeaway: The committee voted unanimously to hike by 25 bps today, as expected",
+        "numbers": "25, 2027,",
+        "justified": "redfin.com — https://www.redfin.com/news/fed-hikes-rates-december-2026/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
       {
-        "title": "Mortgage rates rise ahead of Fed meeting, where 2027 projections will be unpacked",
-        "url": "https://www.housingwire.com/articles/mortgage-rates-mid-7s-fed-hike/",
-        "what": "HousingWire Data shows 30-year conforming rates at 7.54%, as traders give 95% odds to a 25-bps Fed hike",
-        "numbers": "30, 7.54, 95, 25",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/mortgage-rates-mid-7s-fed-hike/",
+        "title": "Higher rates continue to hit housing, but the bleeding has stopped for now",
+        "url": "https://www.housingwire.com/articles/mortgage-rates-existing-home-sales/",
+        "what": "Rates jumped, prompting existing home sales to drop fast in November",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/mortgage-rates-existing-home-sales/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "Fed raises rates with mortgage costs expected to stay above 7%",
+        "url": "https://www.housingwire.com/articles/fed-rate-hike-keeps-mortgage-rates-elevated/",
+        "what": "Hot inflation and a softening labor market point to at least two more hikes in 2027",
+        "numbers": "2027",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/fed-rate-hike-keeps-mortgage-rates-elevated/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
@@ -259,85 +268,85 @@
     ],
     "housing": [
       {
-        "title": "Toll Brothers outlook for 2027 points to choppy demand",
-        "url": "https://www.housingwire.com/articles/toll-brothers-2027-outlook/",
-        "what": "Luxury homebuilder guides to 8,500 to 9,500 closings, with a 4,097 home backlog covering 43% to 48% of the range",
-        "numbers": "8,500, 9,500, 4,097, 43, 48",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/toll-brothers-2027-outlook/",
+        "title": "Homebuilders want fewer bets, Weslynn is one they still circled",
+        "url": "https://www.housingwire.com/articles/austin-new-home-weslynn/",
+        "what": "Acres tracked 54 nearby communities and found premium slowdowns, yet RTX says it drew 18 LOIs for 25-lot positions",
+        "numbers": "54, 18, 25",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/austin-new-home-weslynn/",
         "why": "Supply pipeline sets future inventory and construction activity.",
         "market": "Stronger pipeline aids suppliers; oversupply later can weigh on pricing."
       },
       {
-        "title": "‘Where is the AI?’ Mortgage industry wrestles with new GSE standards",
-        "url": "https://www.housingwire.com/articles/mortgage-ai-governance-fannie-freddie/",
-        "what": "Fannie and Freddie AI guidance exposes governance gaps across mortgage companies",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/mortgage-ai-governance-fannie-freddie/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Senator urges Congress to declare a national housing emergency",
-        "url": "https://www.housingwire.com/articles/slotkin-national-housing-emergency/",
-        "what": "Elissa Slotkin (D-MI) pegged the nation's housing deficit at 4 million units and called for pro-supply reforms",
-        "numbers": "4 million",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/slotkin-national-housing-emergency/",
+        "title": "AARP says top senior-friendly communities are struggling with housing costs, access",
+        "url": "https://www.housingwire.com/articles/top-livability-high-housing-costs/",
+        "what": "HousingWire Data uncovered a trend of muted demand signals across these 100 markets",
+        "numbers": "100",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/top-livability-high-housing-costs/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "Arch MI names Allan Voltz president and CEO effective Jan. 1",
-        "url": "https://www.housingwire.com/articles/arch-mi-allan-voltz-ceo/",
-        "what": "Voltz succeeds Michael Schmeiser after serving as chief strategy officer at Arch Global Mortgage Group",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/arch-mi-allan-voltz-ceo/",
+        "title": "Existing home sales slid again in November, here is what NAR data shows",
+        "url": "https://www.housingwire.com/articles/existing-home-sales-november-fall/",
+        "what": "Sales fell to a 3.49 million annual rate, the lowest since July 2010, while inventory rose 4.2% year over year",
+        "numbers": "3.49 million, 2010,, 4.2",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/existing-home-sales-november-fall/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
       {
-        "title": "Home-Sale Prices Tick Down for Fourth Straight Week",
-        "url": "https://www.redfin.com/news/home-sale-prices-tick-down/",
-        "what": "Demand remains below year-ago levels, which is one reason homebuyers continue to have significant bargaining power",
-        "numbers": "29, $384,613,, 0.7",
-        "justified": "redfin.com — https://www.redfin.com/news/home-sale-prices-tick-down/",
+        "title": "Home Prices Are Falling in Buyer’s Markets, Rising in Seller’s Markets",
+        "url": "https://www.redfin.com/news/buyers-vs-sellers-november-2026/",
+        "what": "Home-sale prices ticked down an average of 0.8% year over year across the nation’s major buyer’s markets in November, the first meaningful decline in over three years",
+        "numbers": "0.8, 4.4, 13, 72.6",
+        "justified": "redfin.com — https://www.redfin.com/news/buyers-vs-sellers-november-2026/",
         "why": "Price trend signals wealth effects and buyer/seller power.",
         "market": "Firm prices help builder margins; softness hits comps and sentiment."
       }
     ],
     "notables": [
       {
-        "title": "Owens Corning pushed to consider sale or refocus on roofing",
-        "url": "https://www.housingwire.com/articles/ancora-owens-corning-sale/",
-        "what": "An activist investor questions company leadership after $1.6B in impairments tied to its doors business",
-        "numbers": "$1.6",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/ancora-owens-corning-sale/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "NAR cut $25 million in expenses. Here’s where your dues are going.",
-        "url": "https://www.housingwire.com/articles/nar-form-990-2025-finances/",
-        "what": "Revenue fell to $345.166 million, expenses dropped to $324.906 million, lifting surplus to $20.260 million",
-        "numbers": "$345.166 million, $324.906 million, $20.260 million",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/nar-form-990-2025-finances/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "Chrysalis Holdings names Ravi Varma COO",
-        "url": "https://www.housingwire.com/articles/ravi-varma-chrysalis-veteran-strong/",
-        "what": "Varma's role also includes oversight of technology strategy and digital capabilities at Veteran Strong, set to launch in January 2027",
-        "numbers": "2027",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/ravi-varma-chrysalis-veteran-strong/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Warm minimalism, textured layers: Pulte’s 2027 design trends",
-        "url": "https://www.housingwire.com/articles/pulte-design-trends-2027/",
-        "what": "PulteGroup said its designers see demand for “cognitive quiet” as daily life becomes more digital",
+        "title": "A 1% listing sounds cheap, until you see what gets cut",
+        "url": "https://www.housingwire.com/articles/low-commission-real-costs/",
+        "what": "Coaching script explains how discounts come from negotiation strength or marketing spend, not from thin air",
         "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/pulte-design-trends-2027/",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/low-commission-real-costs/",
+        "why": "Inventory and velocity drive pricing power and volume.",
+        "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
+      },
+      {
+        "title": "Subordinate liens on 2023 FHA loans drop to $759M",
+        "url": "https://www.housingwire.com/articles/subordinate-liens-on-2023-fha-loans-drop-to-759m/",
+        "what": "Benutech counts nearly 71,000 liens of $20,000 or less behind more than 432,000 active loans from the 2023 FHA vintage",
+        "numbers": "71,000, $20,000, 432,000, 2023",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/subordinate-liens-on-2023-fha-loans-drop-to-759m/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "Brands by Integra acquires Century 21 Connect Realty",
+        "url": "https://www.housingwire.com/articles/brands-integra-acquires-connect/",
+        "what": "Deal terms were not disclosed, Roswell office becomes a flagship for Atlanta growth plans",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/brands-integra-acquires-connect/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "Better adds to wholesale platform, lifts cost savings past $41M",
+        "url": "https://www.housingwire.com/articles/better-2-0-cost-savings/",
+        "what": "Better Wholesale now totals 50 brokerages, 1,930 brokers, and $552M in trailing 12-month volume",
+        "numbers": "50, 1,930, $552, 12",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/better-2-0-cost-savings/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "UWM adds two down payment assistance programs",
+        "url": "https://www.housingwire.com/articles/uwm-down-payment-assistance-programs/",
+        "what": "New FHA and conventional offerings bring UWM to 700-plus DPA programs, with a new eligibility search tool for brokers",
+        "numbers": "700",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/uwm-down-payment-assistance-programs/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       }
