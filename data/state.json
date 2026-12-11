@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-10 09:35 UTC",
+  "as_of": "2026-12-11 03:25 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
-      "yield_pct": 5.01,
-      "delta_bp_1d": 0.0
+      "yield_pct": 4.92,
+      "delta_bp_1d": -8.999999999999986
     },
     "mortgage_30y": {
-      "rate_pct": 7.21,
-      "delta_bp_wow": 0.0
+      "rate_pct": 7.23,
+      "delta_bp_wow": 2.000000000000046
     },
     "starts": {
       "level_saar": 1309.0,
@@ -140,34 +140,49 @@
   "watchlist": [],
   "feed": [
     {
-      "title": "How builders can recruit new-home sales talent before they need it",
-      "link": "https://www.housingwire.com/articles/new-home-sales-recruiting/",
+      "title": "Younger homebuyers are piling into smaller markets like Baton Rouge, Omaha",
+      "link": "https://www.housingwire.com/articles/baton-rouge-under-25-homebuyers/",
       "published": "Thu, 10 Dec 2026"
     },
     {
-      "title": "Insurance is rewriting the mortgage payment — even on a fixed-rate loan",
-      "link": "https://www.housingwire.com/articles/homeowners-insurance-escrow-payments/",
+      "title": "Scripts for proof of funds and other sensitive client conversations",
+      "link": "https://www.housingwire.com/articles/scripts-sensitive-client-talks/",
       "published": "Thu, 10 Dec 2026"
     },
     {
-      "title": "Lumber got cheaper. Your new home didn’t.",
-      "link": "https://www.housingwire.com/articles/lumber-drop-home-prices/",
+      "title": "Rocket Money to pay $27.5M to resolve FTC, state lawsuit",
+      "link": "https://www.housingwire.com/articles/ftc-rocket-money-27-5-million-settlement-savings-claims/",
       "published": "Thu, 10 Dec 2026"
     },
     {
-      "title": "Senate funding fracas could imperil ROAD single-stairway progress",
-      "link": "https://www.housingwire.com/articles/senate-hud-single-stair/",
-      "published": "Wed, 09 Dec 2026"
+      "title": "Hayden Homes donations include funding for skilled trades training",
+      "link": "https://www.housingwire.com/articles/hayden-homes-donations-nonprofits/",
+      "published": "Thu, 10 Dec 2026"
     },
     {
-      "title": "Social housing momentum grows, California makes another run",
-      "link": "https://www.housingwire.com/articles/social-housing-momentum-california/",
-      "published": "Wed, 09 Dec 2026"
+      "title": "Pennymac’s Kim Nichols set to retire, with Alex Boand waiting in the wings",
+      "link": "https://www.housingwire.com/articles/kim-nichols-retires-pennymac/",
+      "published": "Thu, 10 Dec 2026"
     },
     {
-      "title": "Homebuilders want fewer bets, Weslynn is one they still circled",
-      "link": "https://www.housingwire.com/articles/austin-new-home-weslynn/",
-      "published": "Wed, 09 Dec 2026"
+      "title": "Atlanta eyes the deregulation bandwagon, planning higher density",
+      "link": "https://www.housingwire.com/articles/atlanta-planning-higher-density/",
+      "published": "Thu, 10 Dec 2026"
+    },
+    {
+      "title": "Cold Plunges, Compounds and Cozy Upgrades: Redfin’s 2027 Lifestyle Predictions",
+      "link": "https://www.redfin.com/news/lifestyle-housing-predictions-2027/",
+      "published": "Thu, 10 Dec 2026"
+    },
+    {
+      "title": "November Inflation Report Comes In Largely as Expected, Keeping the Fed on Track for a January Hike",
+      "link": "https://www.redfin.com/news/cpi-report-economist-commentary-december-2026/",
+      "published": "Thu, 10 Dec 2026"
+    },
+    {
+      "title": "Homebuyers Keep the Upper Hand as Pending Sales Dip to New Low and Prices Slip",
+      "link": "https://www.redfin.com/news/housing-market-update-pending-home-sales-sink-to-new-low/",
+      "published": "Thu, 10 Dec 2026"
     },
     {
       "title": "Fed Raises Rates and Projects Two to Three More Hikes Next Year",
@@ -183,49 +198,25 @@
       "title": "Home Prices Slip as Sales Fall to Lowest Level in Over a Decade",
       "link": "https://www.redfin.com/news/home-prices-sales-slip/",
       "published": "Tue, 08 Dec 2026"
-    },
-    {
-      "title": "Fed Press Conference and CPI Data Could Bring Volatility to Mortgage Rates",
-      "link": "https://www.redfin.com/news/mortgage-rates-fed-press-conference-cpi/",
-      "published": "Mon, 07 Dec 2026"
-    },
-    {
-      "title": "Redfin’s 2027 Predictions: No Rate Relief, But Flat Home Prices and Leverage for Buyers",
-      "link": "https://www.redfin.com/news/housing-market-predictions-2027/",
-      "published": "Thu, 03 Dec 2026"
-    },
-    {
-      "title": "Weak Jobs Report Could Mean a Bit of Rate Relief",
-      "link": "https://www.redfin.com/news/weak-jobs-report-rate-relief/",
-      "published": "Thu, 03 Dec 2026"
     }
   ],
   "feed_101020": {
     "macro": [
+      {
+        "title": "November Inflation Report Comes In Largely as Expected, Keeping the Fed on Track for a January Hike",
+        "url": "https://www.redfin.com/news/cpi-report-economist-commentary-december-2026/",
+        "what": "Takeaway: Consumer Price Index (CPI) inflation in November was largely as expected and should keep the Fed on track for a likely hike at the end of January",
+        "numbers": "0.24, 2.9",
+        "justified": "redfin.com — https://www.redfin.com/news/cpi-report-economist-commentary-december-2026/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
       {
         "title": "Fed Raises Rates and Projects Two to Three More Hikes Next Year",
         "url": "https://www.redfin.com/news/fed-hikes-rates-december-2026/",
         "what": "Takeaway: The committee voted unanimously to hike by 25 bps today, as expected",
         "numbers": "25, 2027,",
         "justified": "redfin.com — https://www.redfin.com/news/fed-hikes-rates-december-2026/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Higher rates continue to hit housing, but the bleeding has stopped for now",
-        "url": "https://www.housingwire.com/articles/mortgage-rates-existing-home-sales/",
-        "what": "Rates jumped, prompting existing home sales to drop fast in November",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/mortgage-rates-existing-home-sales/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Fed raises rates with mortgage costs expected to stay above 7%",
-        "url": "https://www.housingwire.com/articles/fed-rate-hike-keeps-mortgage-rates-elevated/",
-        "what": "Hot inflation and a softening labor market point to at least two more hikes in 2027",
-        "numbers": "2027",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/fed-rate-hike-keeps-mortgage-rates-elevated/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
@@ -237,71 +228,62 @@
         "justified": "redfin.com — https://www.redfin.com/news/home-prices-sales-slip/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Fed Press Conference and CPI Data Could Bring Volatility to Mortgage Rates",
-        "url": "https://www.redfin.com/news/mortgage-rates-fed-press-conference-cpi/",
-        "what": "In A Nutshell: What Fed Chair Kevin Warsh chooses to say and how he says it at the Fed post-meeting press conference on Wednesday, along with fresh CPI data on Thursday, could bring new volatility to rates this week",
-        "numbers": "",
-        "justified": "redfin.com — https://www.redfin.com/news/mortgage-rates-fed-press-conference-cpi/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Redfin’s 2027 Predictions: No Rate Relief, But Flat Home Prices and Leverage for Buyers",
-        "url": "https://www.redfin.com/news/housing-market-predictions-2027/",
-        "what": "There won’t be a housing crash in 2027—but there won’t be a boom, either",
-        "numbers": "2027",
-        "justified": "redfin.com — https://www.redfin.com/news/housing-market-predictions-2027/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Weak Jobs Report Could Mean a Bit of Rate Relief",
-        "url": "https://www.redfin.com/news/weak-jobs-report-rate-relief/",
-        "what": "Takeaway: A surprisingly weak jobs report could bring a bit of rate relief if it is not a one-off and leads the Fed to curb expectations for 2027 hikes after next week’s 25 bps hike",
-        "numbers": "2027, 25, 6,000, 78,000",
-        "justified": "redfin.com — https://www.redfin.com/news/weak-jobs-report-rate-relief/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       }
     ],
     "housing": [
       {
-        "title": "How builders can recruit new-home sales talent before they need it",
-        "url": "https://www.housingwire.com/articles/new-home-sales-recruiting/",
-        "what": "New Home Star shows how homebuilder sales recruiting can anticipate staffing gaps and how new-home sales training can help hires from other industries get up to speed",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/new-home-sales-recruiting/",
-        "why": "Supply pipeline sets future inventory and construction activity.",
-        "market": "Stronger pipeline aids suppliers; oversupply later can weigh on pricing."
-      },
-      {
-        "title": "Insurance is rewriting the mortgage payment — even on a fixed-rate loan",
-        "url": "https://www.housingwire.com/articles/homeowners-insurance-escrow-payments/",
-        "what": "Cotality projects 65% of escrow accounts short in 2026, averaging a $2,157 gap that resets monthly payments",
-        "numbers": "65, 2026,, $2,157",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/homeowners-insurance-escrow-payments/",
+        "title": "Younger homebuyers are piling into smaller markets like Baton Rouge, Omaha",
+        "url": "https://www.housingwire.com/articles/baton-rouge-under-25-homebuyers/",
+        "what": "Mortgage Research Network identified metros where under-25 buyers are prevalent, with HousingWire Data offering context on current market conditions",
+        "numbers": "25",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/baton-rouge-under-25-homebuyers/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
       {
-        "title": "Social housing momentum grows, California makes another run",
-        "url": "https://www.housingwire.com/articles/social-housing-momentum-california/",
-        "what": "Newsom vetoed a 2023 version over budget concerns, while a state social housing study is due by Dec",
-        "numbers": "2023, 31",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/social-housing-momentum-california/",
+        "title": "Hayden Homes donations include funding for skilled trades training",
+        "url": "https://www.housingwire.com/articles/hayden-homes-donations-nonprofits/",
+        "what": "The donations, made to two dozen-plus nonprofits, will fund housing, food security and skilled-trades training",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/hayden-homes-donations-nonprofits/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "Homebuilders want fewer bets, Weslynn is one they still circled",
-        "url": "https://www.housingwire.com/articles/austin-new-home-weslynn/",
-        "what": "Acres tracked 54 nearby communities and found premium slowdowns, yet RTX says it drew 18 LOIs for 25-lot positions",
-        "numbers": "54, 18, 25",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/austin-new-home-weslynn/",
-        "why": "Supply pipeline sets future inventory and construction activity.",
-        "market": "Stronger pipeline aids suppliers; oversupply later can weigh on pricing."
+        "title": "Bank regulators finalize Basel III capital rules, reshape incentives for mortgages",
+        "url": "https://www.housingwire.com/articles/regulators-capital-rules-mortgages/",
+        "what": "Final rule cuts capital reserves by tens of billions while revising mortgage and MSR risk weights",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/regulators-capital-rules-mortgages/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "CrossCountry Mortgage launches Easy Activate HELOC program",
+        "url": "https://www.housingwire.com/articles/crosscountry-easy-activate-heloc/",
+        "what": "Easy Activate uses first-mortgage documentation and requires a $25,000 initial draw",
+        "numbers": "$25,000",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/crosscountry-easy-activate-heloc/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "Cold Plunges, Compounds and Cozy Upgrades: Redfin’s 2027 Lifestyle Predictions",
+        "url": "https://www.redfin.com/news/lifestyle-housing-predictions-2027/",
+        "what": "Americans will renovate for themselves instead of resale in 2027–and more will choose a home based on who lives nearby",
+        "numbers": "2027, 2027,",
+        "justified": "redfin.com — https://www.redfin.com/news/lifestyle-housing-predictions-2027/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "Homebuyers Keep the Upper Hand as Pending Sales Dip to New Low and Prices Slip",
+        "url": "https://www.redfin.com/news/housing-market-update-pending-home-sales-sink-to-new-low/",
+        "what": "New listings fell to their lowest level since late 2023, one contribution to homebuyers’ significant bargaining power",
+        "numbers": "2023,, 6, $383,627,, 0.6",
+        "justified": "redfin.com — https://www.redfin.com/news/housing-market-update-pending-home-sales-sink-to-new-low/",
+        "why": "Price trend signals wealth effects and buyer/seller power.",
+        "market": "Firm prices help builder margins; softness hits comps and sentiment."
       },
       {
         "title": "Home Prices Are Falling in Buyer’s Markets, Rising in Seller’s Markets",
@@ -315,38 +297,56 @@
     ],
     "notables": [
       {
-        "title": "Lumber got cheaper. Your new home didn’t.",
-        "url": "https://www.housingwire.com/articles/lumber-drop-home-prices/",
-        "what": "A 10.9% lumber drop saves about $800 per home, while loan interest and delays can add $13,000 plus per home",
-        "numbers": "10.9, $800, $13,000",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/lumber-drop-home-prices/",
+        "title": "Scripts for proof of funds and other sensitive client conversations",
+        "url": "https://www.housingwire.com/articles/scripts-sensitive-client-talks/",
+        "what": "Routine tone prevents friction, add redaction and an NDA option for guarded clients",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/scripts-sensitive-client-talks/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "Senate funding fracas could imperil ROAD single-stairway progress",
-        "url": "https://www.housingwire.com/articles/senate-hud-single-stair/",
-        "what": "The Senate's funding bill would block HUD from funding ROAD’s single staircase provisions, with a potential shutdown looming",
+        "title": "Rocket Money to pay $27.5M to resolve FTC, state lawsuit",
+        "url": "https://www.housingwire.com/articles/ftc-rocket-money-27-5-million-settlement-savings-claims/",
+        "what": "Complaint targets Rocket Money’s savings math",
         "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/senate-hud-single-stair/",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/ftc-rocket-money-27-5-million-settlement-savings-claims/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "A 1% listing sounds cheap, until you see what gets cut",
-        "url": "https://www.housingwire.com/articles/low-commission-real-costs/",
-        "what": "Coaching script explains how discounts come from negotiation strength or marketing spend, not from thin air",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/low-commission-real-costs/",
-        "why": "Inventory and velocity drive pricing power and volume.",
-        "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
+        "title": "Pennymac’s Kim Nichols set to retire, with Alex Boand waiting in the wings",
+        "url": "https://www.housingwire.com/articles/kim-nichols-retires-pennymac/",
+        "what": "Pennymac TPO transition puts Boand in charge at the start of 2027",
+        "numbers": "2027",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/kim-nichols-retires-pennymac/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "Subordinate liens on 2023 FHA loans drop to $759M",
-        "url": "https://www.housingwire.com/articles/subordinate-liens-on-2023-fha-loans-drop-to-759m/",
-        "what": "Benutech counts nearly 71,000 liens of $20,000 or less behind more than 432,000 active loans from the 2023 FHA vintage",
-        "numbers": "71,000, $20,000, 432,000, 2023",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/subordinate-liens-on-2023-fha-loans-drop-to-759m/",
+        "title": "Atlanta eyes the deregulation bandwagon, planning higher density",
+        "url": "https://www.housingwire.com/articles/atlanta-planning-higher-density/",
+        "what": "Draft cuts districts to 32 from 221, while single-family land rises slightly to 39,387 acres",
+        "numbers": "32, 221,, 39,387",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/atlanta-planning-higher-density/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "As Gen X retirement savings fall short, home equity can offer a lifeline",
+        "url": "https://www.housingwire.com/articles/gen-x-retirement-savings-gap/",
+        "what": "Only 17% of Gen X survey respondents say they are saving enough, while 75% cite rising costs as a barrier",
+        "numbers": "17, 75",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/gen-x-retirement-savings-gap/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "Blend receives NYSE warning after stock trades below $1",
+        "url": "https://www.housingwire.com/articles/blend-nyse-share-price-notice-delisting-risk/",
+        "what": "Company said the notice does not affect its business operations",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/blend-nyse-share-price-notice-delisting-risk/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       }
