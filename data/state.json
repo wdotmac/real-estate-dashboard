@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11 03:25 UTC",
+  "as_of": "2026-12-11 20:52 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
@@ -140,34 +140,44 @@
   "watchlist": [],
   "feed": [
     {
-      "title": "Younger homebuyers are piling into smaller markets like Baton Rouge, Omaha",
-      "link": "https://www.housingwire.com/articles/baton-rouge-under-25-homebuyers/",
-      "published": "Thu, 10 Dec 2026"
+      "title": "Senate bill would shore up Social Security by lifting wage cap, taxing investment income",
+      "link": "https://www.housingwire.com/articles/social-security-secured-improved-act-merkley-high-earner-taxes/",
+      "published": "Fri, 11 Dec 2026"
     },
     {
-      "title": "Scripts for proof of funds and other sensitive client conversations",
-      "link": "https://www.housingwire.com/articles/scripts-sensitive-client-talks/",
-      "published": "Thu, 10 Dec 2026"
+      "title": "5 moves to rebuild your real estate pipeline in a slow market",
+      "link": "https://www.housingwire.com/articles/rebuild-real-estate-pipeline-slow-market/",
+      "published": "Fri, 11 Dec 2026"
     },
     {
-      "title": "Rocket Money to pay $27.5M to resolve FTC, state lawsuit",
-      "link": "https://www.housingwire.com/articles/ftc-rocket-money-27-5-million-settlement-savings-claims/",
-      "published": "Thu, 10 Dec 2026"
+      "title": "Quality over quantity: Brokerages raise the bar on agent production",
+      "link": "https://www.housingwire.com/articles/minimum-agent-production-standards/",
+      "published": "Fri, 11 Dec 2026"
     },
     {
-      "title": "Hayden Homes donations include funding for skilled trades training",
-      "link": "https://www.housingwire.com/articles/hayden-homes-donations-nonprofits/",
-      "published": "Thu, 10 Dec 2026"
+      "title": "Shutdown jeopardy: flood insurance lapse risks many thousands of home sales",
+      "link": "https://www.housingwire.com/articles/nfip-lapse-shutdown-risk/",
+      "published": "Fri, 11 Dec 2026"
     },
     {
-      "title": "Pennymac’s Kim Nichols set to retire, with Alex Boand waiting in the wings",
-      "link": "https://www.housingwire.com/articles/kim-nichols-retires-pennymac/",
-      "published": "Thu, 10 Dec 2026"
+      "title": "NAR launches creator-led push to educate millennial and Gen Z first-time homebuyers",
+      "link": "https://www.housingwire.com/articles/nar-influencer-campaign-first-time-homebuyers/",
+      "published": "Fri, 11 Dec 2026"
     },
     {
-      "title": "Atlanta eyes the deregulation bandwagon, planning higher density",
-      "link": "https://www.housingwire.com/articles/atlanta-planning-higher-density/",
-      "published": "Thu, 10 Dec 2026"
+      "title": "Wells Fargo, NEXA, OriginPoint announce leadership and team changes",
+      "link": "https://www.housingwire.com/articles/career-moves-wells-fargo-nexa-originpoint/",
+      "published": "Fri, 11 Dec 2026"
+    },
+    {
+      "title": "We Studied How Homebuyers and Sellers Actually Find Each Other",
+      "link": "https://www.redfin.com/news/we-studied-how-homebuyers-and-sellers-actually-find-each-other/",
+      "published": "Fri, 11 Dec 2026"
+    },
+    {
+      "title": "The Right Buyer, Not the Right Price: How Buyers and Sellers Find Each Other",
+      "link": "https://www.redfin.com/news/white-paper-buyer-seller-match/",
+      "published": "Fri, 11 Dec 2026"
     },
     {
       "title": "Cold Plunges, Compounds and Cozy Upgrades: Redfin’s 2027 Lifestyle Predictions",
@@ -188,20 +198,19 @@
       "title": "Fed Raises Rates and Projects Two to Three More Hikes Next Year",
       "link": "https://www.redfin.com/news/fed-hikes-rates-december-2026/",
       "published": "Wed, 09 Dec 2026"
-    },
-    {
-      "title": "Home Prices Are Falling in Buyer’s Markets, Rising in Seller’s Markets",
-      "link": "https://www.redfin.com/news/buyers-vs-sellers-november-2026/",
-      "published": "Wed, 09 Dec 2026"
-    },
-    {
-      "title": "Home Prices Slip as Sales Fall to Lowest Level in Over a Decade",
-      "link": "https://www.redfin.com/news/home-prices-sales-slip/",
-      "published": "Tue, 08 Dec 2026"
     }
   ],
   "feed_101020": {
     "macro": [
+      {
+        "title": "Why real estate brokerages can recruit $275.5B and still barely grow",
+        "url": "https://www.housingwire.com/articles/courted-brokerage-retention-math/",
+        "what": "A new Courted white paper argues that cost cuts and richer splits won't fix an economic engine that leaks production and underprices risk",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/courted-brokerage-retention-math/",
+        "why": "Price trend signals wealth effects and buyer/seller power.",
+        "market": "Firm prices help builder margins; softness hits comps and sentiment."
+      },
       {
         "title": "November Inflation Report Comes In Largely as Expected, Keeping the Fed on Track for a January Hike",
         "url": "https://www.redfin.com/news/cpi-report-economist-commentary-december-2026/",
@@ -219,53 +228,62 @@
         "justified": "redfin.com — https://www.redfin.com/news/fed-hikes-rates-december-2026/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Home Prices Slip as Sales Fall to Lowest Level in Over a Decade",
-        "url": "https://www.redfin.com/news/home-prices-sales-slip/",
-        "what": "U.S",
-        "numbers": "1, 7",
-        "justified": "redfin.com — https://www.redfin.com/news/home-prices-sales-slip/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       }
     ],
     "housing": [
       {
-        "title": "Younger homebuyers are piling into smaller markets like Baton Rouge, Omaha",
-        "url": "https://www.housingwire.com/articles/baton-rouge-under-25-homebuyers/",
-        "what": "Mortgage Research Network identified metros where under-25 buyers are prevalent, with HousingWire Data offering context on current market conditions",
-        "numbers": "25",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/baton-rouge-under-25-homebuyers/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Hayden Homes donations include funding for skilled trades training",
-        "url": "https://www.housingwire.com/articles/hayden-homes-donations-nonprofits/",
-        "what": "The donations, made to two dozen-plus nonprofits, will fund housing, food security and skilled-trades training",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/hayden-homes-donations-nonprofits/",
+        "title": "Quality over quantity: Brokerages raise the bar on agent production",
+        "url": "https://www.housingwire.com/articles/minimum-agent-production-standards/",
+        "what": "Firms cite projections under 3.7 million existing home sales in 2027 as they shift to productivity and training",
+        "numbers": "3.7 million, 2027",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/minimum-agent-production-standards/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "Bank regulators finalize Basel III capital rules, reshape incentives for mortgages",
-        "url": "https://www.housingwire.com/articles/regulators-capital-rules-mortgages/",
-        "what": "Final rule cuts capital reserves by tens of billions while revising mortgage and MSR risk weights",
+        "title": "Shutdown jeopardy: flood insurance lapse risks many thousands of home sales",
+        "url": "https://www.housingwire.com/articles/nfip-lapse-shutdown-risk/",
+        "what": "Trade groups warn that about 1,300 home sales a day involve properties that rely on NFIP insurance",
+        "numbers": "1,300",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/nfip-lapse-shutdown-risk/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "In a slow housing market, real estate investors account for 33% of purchases",
+        "url": "https://www.housingwire.com/articles/investors-home-purchases-q3-2026/",
+        "what": "Investors bought nearly 326,000 homes, while overall sales fell about 6% quarter over quarter",
+        "numbers": "326,000, 6",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/investors-home-purchases-q3-2026/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "CFPB finalizes rule to streamline mortgage servicing",
+        "url": "https://www.housingwire.com/articles/cfpb-finalizes-regulation-x-mortgage-servicing-rule/",
+        "what": "Rule lets servicers offer certain relief on incomplete applications",
         "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/regulators-capital-rules-mortgages/",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/cfpb-finalizes-regulation-x-mortgage-servicing-rule/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
       {
-        "title": "CrossCountry Mortgage launches Easy Activate HELOC program",
-        "url": "https://www.housingwire.com/articles/crosscountry-easy-activate-heloc/",
-        "what": "Easy Activate uses first-mortgage documentation and requires a $25,000 initial draw",
-        "numbers": "$25,000",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/crosscountry-easy-activate-heloc/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+        "title": "We Studied How Homebuyers and Sellers Actually Find Each Other",
+        "url": "https://www.redfin.com/news/we-studied-how-homebuyers-and-sellers-actually-find-each-other/",
+        "what": "Here’s what the data says about pricing, patience and selling smart in today’s market",
+        "numbers": "",
+        "justified": "redfin.com — https://www.redfin.com/news/we-studied-how-homebuyers-and-sellers-actually-find-each-other/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "The Right Buyer, Not the Right Price: How Buyers and Sellers Find Each Other",
+        "url": "https://www.redfin.com/news/white-paper-buyer-seller-match/",
+        "what": "1",
+        "numbers": "1.",
+        "justified": "redfin.com — https://www.redfin.com/news/white-paper-buyer-seller-match/",
+        "why": "Price trend signals wealth effects and buyer/seller power.",
+        "market": "Firm prices help builder margins; softness hits comps and sentiment."
       },
       {
         "title": "Cold Plunges, Compounds and Cozy Upgrades: Redfin’s 2027 Lifestyle Predictions",
@@ -284,71 +302,53 @@
         "justified": "redfin.com — https://www.redfin.com/news/housing-market-update-pending-home-sales-sink-to-new-low/",
         "why": "Price trend signals wealth effects and buyer/seller power.",
         "market": "Firm prices help builder margins; softness hits comps and sentiment."
-      },
-      {
-        "title": "Home Prices Are Falling in Buyer’s Markets, Rising in Seller’s Markets",
-        "url": "https://www.redfin.com/news/buyers-vs-sellers-november-2026/",
-        "what": "Home-sale prices ticked down an average of 0.8% year over year across the nation’s major buyer’s markets in November, the first meaningful decline in over three years",
-        "numbers": "0.8, 4.4, 13, 72.6",
-        "justified": "redfin.com — https://www.redfin.com/news/buyers-vs-sellers-november-2026/",
-        "why": "Price trend signals wealth effects and buyer/seller power.",
-        "market": "Firm prices help builder margins; softness hits comps and sentiment."
       }
     ],
     "notables": [
       {
-        "title": "Scripts for proof of funds and other sensitive client conversations",
-        "url": "https://www.housingwire.com/articles/scripts-sensitive-client-talks/",
-        "what": "Routine tone prevents friction, add redaction and an NDA option for guarded clients",
+        "title": "Senate bill would shore up Social Security by lifting wage cap, taxing investment income",
+        "url": "https://www.housingwire.com/articles/social-security-secured-improved-act-merkley-high-earner-taxes/",
+        "what": "Bill seeks to stop a projected 22% benefit cut in 2032 and extend program solvency for about 50 years",
+        "numbers": "22, 2032, 50",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/social-security-secured-improved-act-merkley-high-earner-taxes/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "5 moves to rebuild your real estate pipeline in a slow market",
+        "url": "https://www.housingwire.com/articles/rebuild-real-estate-pipeline-slow-market/",
+        "what": "A slow market is not a red light",
         "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/scripts-sensitive-client-talks/",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/rebuild-real-estate-pipeline-slow-market/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "Rocket Money to pay $27.5M to resolve FTC, state lawsuit",
-        "url": "https://www.housingwire.com/articles/ftc-rocket-money-27-5-million-settlement-savings-claims/",
-        "what": "Complaint targets Rocket Money’s savings math",
+        "title": "NAR launches creator-led push to educate millennial and Gen Z first-time homebuyers",
+        "url": "https://www.housingwire.com/articles/nar-influencer-campaign-first-time-homebuyers/",
+        "what": "Six content creators navigate the homebuying process for their first home",
         "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/ftc-rocket-money-27-5-million-settlement-savings-claims/",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/nar-influencer-campaign-first-time-homebuyers/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "Pennymac’s Kim Nichols set to retire, with Alex Boand waiting in the wings",
-        "url": "https://www.housingwire.com/articles/kim-nichols-retires-pennymac/",
-        "what": "Pennymac TPO transition puts Boand in charge at the start of 2027",
-        "numbers": "2027",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/kim-nichols-retires-pennymac/",
+        "title": "Wells Fargo, NEXA, OriginPoint announce leadership and team changes",
+        "url": "https://www.housingwire.com/articles/career-moves-wells-fargo-nexa-originpoint/",
+        "what": "Wells Fargo promotes Sandra Ho, NEXA adds ADAXA, and OriginPoint adds a $340M team",
+        "numbers": "$340",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/career-moves-wells-fargo-nexa-originpoint/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "Atlanta eyes the deregulation bandwagon, planning higher density",
-        "url": "https://www.housingwire.com/articles/atlanta-planning-higher-density/",
-        "what": "Draft cuts districts to 32 from 221, while single-family land rises slightly to 39,387 acres",
-        "numbers": "32, 221,, 39,387",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/atlanta-planning-higher-density/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "As Gen X retirement savings fall short, home equity can offer a lifeline",
-        "url": "https://www.housingwire.com/articles/gen-x-retirement-savings-gap/",
-        "what": "Only 17% of Gen X survey respondents say they are saving enough, while 75% cite rising costs as a barrier",
-        "numbers": "17, 75",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/gen-x-retirement-savings-gap/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "Blend receives NYSE warning after stock trades below $1",
-        "url": "https://www.housingwire.com/articles/blend-nyse-share-price-notice-delisting-risk/",
-        "what": "Company said the notice does not affect its business operations",
+        "title": "What ChatGPT for Real Estate can do for agents and brokers",
+        "url": "https://www.housingwire.com/articles/chatgpt-real-estate-agent-plugin/",
+        "what": "OpenAI says the feature can draft emails, build checklists, and integrate tools like Docusign and Follow Up Boss",
         "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/blend-nyse-share-price-notice-delisting-risk/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
+        "justified": "housingwire.com — https://www.housingwire.com/articles/chatgpt-real-estate-agent-plugin/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       }
     ]
   }
