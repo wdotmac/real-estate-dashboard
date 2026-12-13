@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13 02:53 UTC",
+  "as_of": "2026-12-13 17:40 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
@@ -140,6 +140,11 @@
   "watchlist": [],
   "feed": [
     {
+      "title": "Why your 2027 business plan needs more granular housing data",
+      "link": "https://www.housingwire.com/articles/granular-housing-data-2027/",
+      "published": "Sun, 13 Dec 2026"
+    },
+    {
       "title": "Did a small decline in rates really push housing demand higher last week?",
       "link": "https://www.housingwire.com/articles/mortgage-rates-pending-sales-high/",
       "published": "Sat, 12 Dec 2026"
@@ -162,11 +167,6 @@
     {
       "title": "5 moves to rebuild your real estate pipeline in a slow market",
       "link": "https://www.housingwire.com/articles/rebuild-real-estate-pipeline-slow-market/",
-      "published": "Fri, 11 Dec 2026"
-    },
-    {
-      "title": "Quality over quantity: Brokerages raise the bar on agent production",
-      "link": "https://www.housingwire.com/articles/minimum-agent-production-standards/",
       "published": "Fri, 11 Dec 2026"
     },
     {
@@ -232,6 +232,15 @@
     ],
     "housing": [
       {
+        "title": "Why your 2027 business plan needs more granular housing data",
+        "url": "https://www.housingwire.com/articles/granular-housing-data-2027/",
+        "what": "HousingWire Data reveals how inventory, pricing and pending sales vary within a single metro and why those differences matter",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/granular-housing-data-2027/",
+        "why": "Inventory and velocity drive pricing power and volume.",
+        "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
+      },
+      {
         "title": "What a government shutdown could mean for HECMs",
         "url": "https://www.housingwire.com/articles/shutdown-fha-hecm-endorsements/",
         "what": "Senate advanced a stopgap bill to fund agencies through March 19, 2027, but a final vote is still pending",
@@ -255,15 +264,6 @@
         "what": "Trade groups warn that about 1,300 home sales a day involve properties that rely on NFIP insurance",
         "numbers": "1,300",
         "justified": "housingwire.com — https://www.housingwire.com/articles/nfip-lapse-shutdown-risk/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "In a slow housing market, real estate investors account for 33% of purchases",
-        "url": "https://www.housingwire.com/articles/investors-home-purchases-q3-2026/",
-        "what": "Investors bought nearly 326,000 homes, while overall sales fell about 6% quarter over quarter",
-        "numbers": "326,000, 6",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/investors-home-purchases-q3-2026/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
