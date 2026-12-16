@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-15 05:05 UTC",
+  "as_of": "2026-12-16 01:10 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
-      "yield_pct": 4.88,
-      "delta_bp_1d": -4.999999999999982
+      "yield_pct": 4.86,
+      "delta_bp_1d": -1.9999999999999574
     },
     "mortgage_30y": {
       "rate_pct": 7.23,
@@ -140,34 +140,39 @@
   "watchlist": [],
   "feed": [
     {
-      "title": "Why My Home Communities is expanding despite a Sun Belt slump",
-      "link": "https://www.housingwire.com/articles/why-my-home-communities-is-expanding-despite-a-sun-belt-slump/",
-      "published": "Mon, 14 Dec 2026"
+      "title": "Nancy Gretz joins @properties as VP of brokerage services",
+      "link": "https://www.housingwire.com/articles/nancy-gretz-properties-chicago/",
+      "published": "Tue, 15 Dec 2026"
     },
     {
-      "title": "Geneva Financial merges with Premier Mortgage Resources, keeps brand intact",
-      "link": "https://www.housingwire.com/articles/premier-mortgage-resources-merger-geneva-financial/",
-      "published": "Mon, 14 Dec 2026"
+      "title": "Homebuilders’ 2026 lessons-learned shape spring selling strategy",
+      "link": "https://www.housingwire.com/articles/builders-2026-shapes-spring-planning/",
+      "published": "Tue, 15 Dec 2026"
     },
     {
-      "title": "How lenders are using residual pay programs to keep LOs happy",
-      "link": "https://www.housingwire.com/articles/mortgage-lo-residual-income-programs/",
-      "published": "Mon, 14 Dec 2026"
+      "title": "El Niño bodes winter risk for homebuilders, from floods to delays",
+      "link": "https://www.housingwire.com/articles/el-nino-storm-risk-builders/",
+      "published": "Tue, 15 Dec 2026"
     },
     {
-      "title": "How apartment owners can fend off a ‘debt cliff:’ Add more equity",
-      "link": "https://www.housingwire.com/articles/apartment-debt-cliff/",
-      "published": "Mon, 14 Dec 2026"
+      "title": "EquityProtect white paper flags limits of deed fraud alerts",
+      "link": "https://www.housingwire.com/articles/equityprotect-deed-fraud-prevention/",
+      "published": "Tue, 15 Dec 2026"
     },
     {
-      "title": "Hometap’s new API expands access to home equity investments",
-      "link": "https://www.housingwire.com/articles/hometap-api-home-equity-investments/",
-      "published": "Mon, 14 Dec 2026"
+      "title": "HUD opens fair lending investigation into SouthState Bank’s mortgage practices",
+      "link": "https://www.housingwire.com/articles/hud-investigation-southstate-bank/",
+      "published": "Tue, 15 Dec 2026"
     },
     {
-      "title": "DOE seeds $47 million for super intelligence-fueled building tech",
-      "link": "https://www.housingwire.com/articles/doe-funding-building-technologies/",
-      "published": "Mon, 14 Dec 2026"
+      "title": "Seniors aren’t prepared for family shocks, including divorce and widowhood, that threaten retirement",
+      "link": "https://www.housingwire.com/articles/older-adults-unprepared-family-risks-retirement-security/",
+      "published": "Tue, 15 Dec 2026"
+    },
+    {
+      "title": "Meet Ask Redfin, A Search Companion That Finds Homes for You",
+      "link": "https://www.redfin.com/news/meet-ask-redfin/",
+      "published": "Tue, 15 Dec 2026"
     },
     {
       "title": "We Studied How Homebuyers and Sellers Actually Find Each Other",
@@ -193,21 +198,16 @@
       "title": "Homebuyers Keep the Upper Hand as Pending Sales Dip to New Low and Prices Slip",
       "link": "https://www.redfin.com/news/housing-market-update-pending-home-sales-sink-to-new-low/",
       "published": "Thu, 10 Dec 2026"
-    },
-    {
-      "title": "Fed Raises Rates and Projects Two to Three More Hikes Next Year",
-      "link": "https://www.redfin.com/news/fed-hikes-rates-december-2026/",
-      "published": "Wed, 09 Dec 2026"
     }
   ],
   "feed_101020": {
     "macro": [
       {
-        "title": "How apartment owners can fend off a ‘debt cliff:’ Add more equity",
-        "url": "https://www.housingwire.com/articles/apartment-debt-cliff/",
-        "what": "Most maturing apartment loans can refinance, but some deals need fresh equity as higher rates persist",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/apartment-debt-cliff/",
+        "title": "Mortgage rates slip below 7.5% as non-QM grows and banks get Basel III relief",
+        "url": "https://www.housingwire.com/articles/mortgage-rates-non-qm-basel-iii/",
+        "what": "While applications stay stagnant, conforming rates eased slightly and bank regulations are set to change in 2028",
+        "numbers": "2028",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/mortgage-rates-non-qm-basel-iii/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
@@ -219,44 +219,53 @@
         "justified": "redfin.com — https://www.redfin.com/news/cpi-report-economist-commentary-december-2026/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Fed Raises Rates and Projects Two to Three More Hikes Next Year",
-        "url": "https://www.redfin.com/news/fed-hikes-rates-december-2026/",
-        "what": "Takeaway: The committee voted unanimously to hike by 25 bps today, as expected",
-        "numbers": "25, 2027,",
-        "justified": "redfin.com — https://www.redfin.com/news/fed-hikes-rates-december-2026/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       }
     ],
     "housing": [
       {
-        "title": "Why My Home Communities is expanding despite a Sun Belt slump",
-        "url": "https://www.housingwire.com/articles/why-my-home-communities-is-expanding-despite-a-sun-belt-slump/",
-        "what": "My Home Communities CEO Jacob Prather points to land opportunities and a deeper hiring pool amid a housing downturn",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/why-my-home-communities-is-expanding-despite-a-sun-belt-slump/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "Geneva Financial merges with Premier Mortgage Resources, keeps brand intact",
-        "url": "https://www.housingwire.com/articles/premier-mortgage-resources-merger-geneva-financial/",
-        "what": "Deal creates larger employee-owned retail mortgage platform",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/premier-mortgage-resources-merger-geneva-financial/",
+        "title": "Homebuilders’ 2026 lessons-learned shape spring selling strategy",
+        "url": "https://www.housingwire.com/articles/builders-2026-shapes-spring-planning/",
+        "what": "Heading into spring 2027, tactics center on rate buydowns, targeted price moves and tighter spec inventory",
+        "numbers": "2027,",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/builders-2026-shapes-spring-planning/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
       {
-        "title": "Real estate industry roundup: LPT bets on Zillow Preview, Corcoran lands a RealTrends Verified agent and more",
-        "url": "https://www.housingwire.com/articles/real-estate-industry-roundup/",
-        "what": "This week's brokerage moves, agent tech launches and industry partnerships, from a New York MLS taking on listing fraud to Coldwell Banker's 120-agent North Shore expansion",
-        "numbers": "120",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/real-estate-industry-roundup/",
-        "why": "Inventory and velocity drive pricing power and volume.",
-        "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
+        "title": "El Niño bodes winter risk for homebuilders, from floods to delays",
+        "url": "https://www.housingwire.com/articles/el-nino-storm-risk-builders/",
+        "what": "Record strength odds fell to 1 in 4 for Nov to Jan, yet NOAA still puts strong El Niño odds above 81% through March",
+        "numbers": "1, 4, 81",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/el-nino-storm-risk-builders/",
+        "why": "Supply pipeline sets future inventory and construction activity.",
+        "market": "Stronger pipeline aids suppliers; oversupply later can weigh on pricing."
+      },
+      {
+        "title": "HUD opens fair lending investigation into SouthState Bank’s mortgage practices",
+        "url": "https://www.housingwire.com/articles/hud-investigation-southstate-bank/",
+        "what": "Probe centers on $1.5B ‘historically underserved’ lending pledge under bank’s community benefits agreement",
+        "numbers": "$1.5",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/hud-investigation-southstate-bank/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "loanDepot promotes Marissa Moore to chief mortgage officer",
+        "url": "https://www.housingwire.com/articles/loandepot-promotes-marissa-moore/",
+        "what": "Founding employee will align product, strategy and operations with digital and innovation leaders",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/loandepot-promotes-marissa-moore/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "Meet Ask Redfin, A Search Companion That Finds Homes for You",
+        "url": "https://www.redfin.com/news/meet-ask-redfin/",
+        "what": "Home search rarely starts with a perfect checklist",
+        "numbers": "",
+        "justified": "redfin.com — https://www.redfin.com/news/meet-ask-redfin/",
+        "why": "Supply pipeline sets future inventory and construction activity.",
+        "market": "Stronger pipeline aids suppliers; oversupply later can weigh on pricing."
       },
       {
         "title": "We Studied How Homebuyers and Sellers Actually Find Each Other",
@@ -297,58 +306,49 @@
     ],
     "notables": [
       {
-        "title": "How lenders are using residual pay programs to keep LOs happy",
-        "url": "https://www.housingwire.com/articles/mortgage-lo-residual-income-programs/",
-        "what": "Companies are linking LO comp to servicing income, loan performance and customer retention",
+        "title": "Nancy Gretz joins @properties as VP of brokerage services",
+        "url": "https://www.housingwire.com/articles/nancy-gretz-properties-chicago/",
+        "what": "Gretz will run day-to-day operations and compliance at the firm’s Goose Island office",
         "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/mortgage-lo-residual-income-programs/",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/nancy-gretz-properties-chicago/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "Hometap’s new API expands access to home equity investments",
-        "url": "https://www.housingwire.com/articles/hometap-api-home-equity-investments/",
-        "what": "The integration passes intake data by API and comes as Hometap reports a homeowner pre-qualifies every 3 minutes",
-        "numbers": "3",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/hometap-api-home-equity-investments/",
+        "title": "EquityProtect white paper flags limits of deed fraud alerts",
+        "url": "https://www.housingwire.com/articles/equityprotect-deed-fraud-prevention/",
+        "what": "The paper cites 9,359 FBI complaints and $173.6 million in 2024 losses tied to real estate fraud",
+        "numbers": "9,359, $173.6 million, 2024",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/equityprotect-deed-fraud-prevention/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "DOE seeds $47 million for super intelligence-fueled building tech",
-        "url": "https://www.housingwire.com/articles/doe-funding-building-technologies/",
-        "what": "The funding targets AI-style building controls, next-gen heating and cooling systems and construction innovation",
+        "title": "Seniors aren’t prepared for family shocks, including divorce and widowhood, that threaten retirement",
+        "url": "https://www.housingwire.com/articles/older-adults-unprepared-family-risks-retirement-security/",
+        "what": "Boston College study finds that households rarely have dedicated savings and often rely on debt or retirement withdrawals, raising long-term risks",
         "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/doe-funding-building-technologies/",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/older-adults-unprepared-family-risks-retirement-security/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "Second-lien home equity withdrawals hit highest level since 2007",
-        "url": "https://www.housingwire.com/articles/second-lien-withdrawals-2007/",
-        "what": "Second liens reached $31.1 billion in Q3, with HELOCs and home equity loans making up 56% of withdrawals",
-        "numbers": "$31.1 billion, 3,, 56",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/second-lien-withdrawals-2007/",
+        "title": "Planet Home Lending names Ramnath Iyer CIO",
+        "url": "https://www.housingwire.com/articles/planet-ramnath-iyer-cio/",
+        "what": "Iyer will lead modernization, cybersecurity and AI initiatives",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/planet-ramnath-iyer-cio/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "California regulator flags risks in private listing networks",
-        "url": "https://www.housingwire.com/articles/dre-scrutiny-private-listing-networks/",
-        "what": "DRE says licensees must show restricted marketing served the client, and disclose impacts on price and competition",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/dre-scrutiny-private-listing-networks/",
-        "why": "Price trend signals wealth effects and buyer/seller power.",
-        "market": "Firm prices help builder margins; softness hits comps and sentiment."
-      },
-      {
-        "title": "Pre launch listing reviews help real estate brokerages reduce buyer friction",
-        "url": "https://www.housingwire.com/articles/review-listings-before-live/",
-        "what": "Pre launch reviews help fix photo order, unclear descriptions and showing instructions, set a cutoff so agents can act.",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/review-listings-before-live/",
-        "why": "Inventory and velocity drive pricing power and volume.",
-        "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
+        "title": "Century Communities adds eXp Realty COO Forsythe to board",
+        "url": "https://www.housingwire.com/articles/century-communities-wendy-forsythe/",
+        "what": "Wendy Forsythe brings 25-plus years of residential real estate experience, including strategic roles at eXp Realty and Compass",
+        "numbers": "25",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/century-communities-wendy-forsythe/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       }
     ]
   }
