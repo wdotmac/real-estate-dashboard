@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-16 12:24 UTC",
+  "as_of": "2026-12-16 21:43 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
-      "yield_pct": 4.86,
-      "delta_bp_1d": -1.9999999999999574
+      "yield_pct": 4.84,
+      "delta_bp_1d": -2.000000000000046
     },
     "mortgage_30y": {
       "rate_pct": 7.23,
@@ -140,34 +140,39 @@
   "watchlist": [],
   "feed": [
     {
-      "title": "Exclusive: ICE opens mortgage platforms to clients’ AI tools in limited release",
-      "link": "https://www.housingwire.com/articles/ice-ai-connectors-encompass-msp/",
+      "title": "Columbus discovers air rights in Ohio market zoning overhaul",
+      "link": "https://www.housingwire.com/articles/columbus-ohio-zoning-overhaul/",
       "published": "Wed, 16 Dec 2026"
     },
     {
-      "title": "Mortgage lending has two income gaps. Lenders need to know which one they’re trying to solve.",
-      "link": "https://www.housingwire.com/articles/mortgage-income-gaps-lmi/",
+      "title": "Matic’s home insurance outlook shows premium growth slowing in 2027",
+      "link": "https://www.housingwire.com/articles/2027-home-insurance-outlook/",
       "published": "Wed, 16 Dec 2026"
     },
     {
-      "title": "Lessons learned from President’s Club",
-      "link": "https://www.housingwire.com/articles/presidents-club-mortgage-lessons/",
+      "title": "Builder confidence drop flashes a wider U.S. economy warning",
+      "link": "https://www.housingwire.com/articles/nahb-homebuilder-confidence-december/",
       "published": "Wed, 16 Dec 2026"
     },
     {
-      "title": "Nancy Gretz joins @properties as VP of brokerage services",
-      "link": "https://www.housingwire.com/articles/nancy-gretz-properties-chicago/",
-      "published": "Tue, 15 Dec 2026"
+      "title": "AD Mortgage survey shows originators are bullish on 2027 business expectations",
+      "link": "https://www.housingwire.com/articles/ad-mortgage-sentiment-index/",
+      "published": "Wed, 16 Dec 2026"
     },
     {
-      "title": "Homebuilders’ 2026 lessons-learned shape spring selling strategy",
-      "link": "https://www.housingwire.com/articles/builders-2026-shapes-spring-planning/",
-      "published": "Tue, 15 Dec 2026"
+      "title": "RealScout launches Client AI Search for homebuyers",
+      "link": "https://www.housingwire.com/articles/realscout-client-ai-search/",
+      "published": "Wed, 16 Dec 2026"
     },
     {
-      "title": "El Niño bodes winter risk for homebuilders, from floods to delays",
-      "link": "https://www.housingwire.com/articles/el-nino-storm-risk-builders/",
-      "published": "Tue, 15 Dec 2026"
+      "title": "Refi and HELOC demand is being reshaped as locked-in home equity reaches record levels",
+      "link": "https://www.housingwire.com/articles/locked-in-home-equity-hits-record-12-6-trillion-q3-2026/",
+      "published": "Wed, 16 Dec 2026"
+    },
+    {
+      "title": "No Guest Room, No Problem: Holiday Houseguests Are Happy to Crash on the Couch",
+      "link": "https://www.redfin.com/news/holiday-hosting-survey/",
+      "published": "Wed, 16 Dec 2026"
     },
     {
       "title": "Meet Ask Redfin, A Search Companion That Finds Homes for You",
@@ -193,33 +198,10 @@
       "title": "November Inflation Report Comes In Largely as Expected, Keeping the Fed on Track for a January Hike",
       "link": "https://www.redfin.com/news/cpi-report-economist-commentary-december-2026/",
       "published": "Thu, 10 Dec 2026"
-    },
-    {
-      "title": "Homebuyers Keep the Upper Hand as Pending Sales Dip to New Low and Prices Slip",
-      "link": "https://www.redfin.com/news/housing-market-update-pending-home-sales-sink-to-new-low/",
-      "published": "Thu, 10 Dec 2026"
     }
   ],
   "feed_101020": {
     "macro": [
-      {
-        "title": "Lessons learned from President’s Club",
-        "url": "https://www.housingwire.com/articles/presidents-club-mortgage-lessons/",
-        "what": "Top originators emphasized database calls and partner relationships over rate forecasts and inventory headlines",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/presidents-club-mortgage-lessons/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Mortgage rates slip below 7.5% as non-QM grows and banks get Basel III relief",
-        "url": "https://www.housingwire.com/articles/mortgage-rates-non-qm-basel-iii/",
-        "what": "While applications stay stagnant, conforming rates eased slightly and bank regulations are set to change in 2028",
-        "numbers": "2028",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/mortgage-rates-non-qm-basel-iii/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
       {
         "title": "November Inflation Report Comes In Largely as Expected, Keeping the Fed on Track for a January Hike",
         "url": "https://www.redfin.com/news/cpi-report-economist-commentary-december-2026/",
@@ -232,49 +214,49 @@
     ],
     "housing": [
       {
-        "title": "Exclusive: ICE opens mortgage platforms to clients’ AI tools in limited release",
-        "url": "https://www.housingwire.com/articles/ice-ai-connectors-encompass-msp/",
-        "what": "ICE is working with a select group of lenders and seeking servicing partners",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/ice-ai-connectors-encompass-msp/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+        "title": "Columbus discovers air rights in Ohio market zoning overhaul",
+        "url": "https://www.housingwire.com/articles/columbus-ohio-zoning-overhaul/",
+        "what": "New rules start Jan",
+        "numbers": "13,",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/columbus-ohio-zoning-overhaul/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "Mortgage lending has two income gaps. Lenders need to know which one they’re trying to solve.",
-        "url": "https://www.housingwire.com/articles/mortgage-income-gaps-lmi/",
-        "what": "HMDA can explain pull-through and denials, but not the market-sized application gap without local opportunity estimates",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/mortgage-income-gaps-lmi/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Homebuilders’ 2026 lessons-learned shape spring selling strategy",
-        "url": "https://www.housingwire.com/articles/builders-2026-shapes-spring-planning/",
-        "what": "Heading into spring 2027, tactics center on rate buydowns, targeted price moves and tighter spec inventory",
-        "numbers": "2027,",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/builders-2026-shapes-spring-planning/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "El Niño bodes winter risk for homebuilders, from floods to delays",
-        "url": "https://www.housingwire.com/articles/el-nino-storm-risk-builders/",
-        "what": "Record strength odds fell to 1 in 4 for Nov to Jan, yet NOAA still puts strong El Niño odds above 81% through March",
-        "numbers": "1, 4, 81",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/el-nino-storm-risk-builders/",
+        "title": "Builder confidence drop flashes a wider U.S. economy warning",
+        "url": "https://www.housingwire.com/articles/nahb-homebuilder-confidence-december/",
+        "what": "Homebuilder confidence in December reached a nearly 15-year low, its lowest point since April 2012",
+        "numbers": "15, 2012",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/nahb-homebuilder-confidence-december/",
         "why": "Supply pipeline sets future inventory and construction activity.",
         "market": "Stronger pipeline aids suppliers; oversupply later can weigh on pricing."
       },
       {
-        "title": "HUD opens fair lending investigation into SouthState Bank’s mortgage practices",
-        "url": "https://www.housingwire.com/articles/hud-investigation-southstate-bank/",
-        "what": "Probe centers on $1.5B ‘historically underserved’ lending pledge under bank’s community benefits agreement",
-        "numbers": "$1.5",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/hud-investigation-southstate-bank/",
+        "title": "AD Mortgage survey shows originators are bullish on 2027 business expectations",
+        "url": "https://www.housingwire.com/articles/ad-mortgage-sentiment-index/",
+        "what": "Survey of 600 pros finds 70.6% expect 2027 origination volume to rise",
+        "numbers": "600, 70.6, 2027",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/ad-mortgage-sentiment-index/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "2027 pressures homebuilders to modernize while cutting costs",
+        "url": "https://www.housingwire.com/articles/homebuilders-2027-cost-tech/",
+        "what": "TraceAir names Cyndie Roche to enterprise strategy as builders try to cut variance across land development and construction",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/homebuilders-2027-cost-tech/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "No Guest Room, No Problem: Holiday Houseguests Are Happy to Crash on the Couch",
+        "url": "https://www.redfin.com/news/holiday-hosting-survey/",
+        "what": "Most U.S",
+        "numbers": "55, 50, 49",
+        "justified": "redfin.com — https://www.redfin.com/news/holiday-hosting-survey/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
         "title": "Meet Ask Redfin, A Search Companion That Finds Homes for You",
@@ -311,42 +293,60 @@
         "justified": "redfin.com — https://www.redfin.com/news/lifestyle-housing-predictions-2027/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "Homebuyers Keep the Upper Hand as Pending Sales Dip to New Low and Prices Slip",
-        "url": "https://www.redfin.com/news/housing-market-update-pending-home-sales-sink-to-new-low/",
-        "what": "New listings fell to their lowest level since late 2023, one contribution to homebuyers’ significant bargaining power",
-        "numbers": "2023,, 6, $383,627,, 0.6",
-        "justified": "redfin.com — https://www.redfin.com/news/housing-market-update-pending-home-sales-sink-to-new-low/",
-        "why": "Price trend signals wealth effects and buyer/seller power.",
-        "market": "Firm prices help builder margins; softness hits comps and sentiment."
       }
     ],
     "notables": [
       {
-        "title": "Nancy Gretz joins @properties as VP of brokerage services",
-        "url": "https://www.housingwire.com/articles/nancy-gretz-properties-chicago/",
-        "what": "Gretz will run day-to-day operations and compliance at the firm’s Goose Island office",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/nancy-gretz-properties-chicago/",
+        "title": "Matic’s home insurance outlook shows premium growth slowing in 2027",
+        "url": "https://www.housingwire.com/articles/2027-home-insurance-outlook/",
+        "what": "Only 5 states had double-digit increases in 2026, down from 17 states in 2025, led by Nevada at 13.6%",
+        "numbers": "5, 2026,, 17, 2025,, 13.6",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/2027-home-insurance-outlook/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "EquityProtect white paper flags limits of deed fraud alerts",
-        "url": "https://www.housingwire.com/articles/equityprotect-deed-fraud-prevention/",
-        "what": "The paper cites 9,359 FBI complaints and $173.6 million in 2024 losses tied to real estate fraud",
-        "numbers": "9,359, $173.6 million, 2024",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/equityprotect-deed-fraud-prevention/",
+        "title": "RealScout launches Client AI Search for homebuyers",
+        "url": "https://www.housingwire.com/articles/realscout-client-ai-search/",
+        "what": "Client AI Search adds natural language queries and trade off suggestions inside RealScout",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/realscout-client-ai-search/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "Seniors aren’t prepared for family shocks, including divorce and widowhood, that threaten retirement",
-        "url": "https://www.housingwire.com/articles/older-adults-unprepared-family-risks-retirement-security/",
-        "what": "Boston College study finds that households rarely have dedicated savings and often rely on debt or retirement withdrawals, raising long-term risks",
+        "title": "Refi and HELOC demand is being reshaped as locked-in home equity reaches record levels",
+        "url": "https://www.housingwire.com/articles/locked-in-home-equity-hits-record-12-6-trillion-q3-2026/",
+        "what": "High-cost markets like San Jose and San Francisco lead in trapped equity per property, with much of it considered ‘extremely’ locked in",
         "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/older-adults-unprepared-family-risks-retirement-security/",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/locked-in-home-equity-hits-record-12-6-trillion-q3-2026/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "UWM launches two new HELOC products for brokers",
+        "url": "https://www.housingwire.com/articles/uwm-heloc-products-brokers/",
+        "what": "Instant HELOC offers digital approvals and first or second liens, while First-Lien HELOC includes 3-year and 5-year draw periods",
+        "numbers": "3, 5",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/uwm-heloc-products-brokers/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "Three independents form Partnering Worldwide to widen listing reach",
+        "url": "https://www.housingwire.com/articles/partnering-worldwide-brokerage-alliance/",
+        "what": "The marketing alliance aims to boost cross-market referrals in New York, SoCal, New England, and Florida",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/partnering-worldwide-brokerage-alliance/",
+        "why": "Inventory and velocity drive pricing power and volume.",
+        "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
+      },
+      {
+        "title": "Better strikes deal to sell Birmingham Bank to B Singh Capital",
+        "url": "https://www.housingwire.com/articles/better-2-0-birmingham-bank-sale/",
+        "what": "Deal is expected to close in Q1 2027 and values the UK unit near £56 million as of Sept",
+        "numbers": "1, 2027, 56 million, 30",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/better-2-0-birmingham-bank-sale/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       }
