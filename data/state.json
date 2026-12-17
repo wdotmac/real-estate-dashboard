@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17 09:49 UTC",
+  "as_of": "2026-12-17 16:33 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
@@ -11,8 +11,8 @@
       "delta_bp_wow": 2.000000000000046
     },
     "starts": {
-      "level_saar": 1309.0,
-      "mom": 0.0990764063811922
+      "level_saar": 1191.0,
+      "mom": -0.07098283931357252
     }
   },
   "permits": {
@@ -140,34 +140,39 @@
   "watchlist": [],
   "feed": [
     {
-      "title": "VA figured this out years ago: Cash flow keeps families in their homes",
-      "link": "https://www.housingwire.com/articles/va-residual-income-cash-flow/",
+      "title": "Argyle adds Fannie Mae income calculator to Direct VOIE+",
+      "link": "https://www.housingwire.com/articles/argyle-fannie-income-calculator-voie/",
       "published": "Thu, 17 Dec 2026"
     },
     {
-      "title": "Why Fathom Holdings was delisted from Nasdaq",
-      "link": "https://www.housingwire.com/articles/fathom-nasdaq-delisting-compliance/",
-      "published": "Wed, 16 Dec 2026"
+      "title": "New York locks in homeowner aid, boosts fees on defaulted mortgages",
+      "link": "https://www.housingwire.com/articles/hochul-new-york-homeowner-protection/",
+      "published": "Thu, 17 Dec 2026"
     },
     {
-      "title": "Columbus discovers air rights in Ohio market zoning overhaul",
-      "link": "https://www.housingwire.com/articles/columbus-ohio-zoning-overhaul/",
-      "published": "Wed, 16 Dec 2026"
+      "title": "What real estate’s top leaders want you to get right in 2027",
+      "link": "https://www.housingwire.com/articles/real-estate-leaders-2027/",
+      "published": "Thu, 17 Dec 2026"
     },
     {
-      "title": "Matic’s home insurance outlook shows premium growth slowing in 2027",
-      "link": "https://www.housingwire.com/articles/2027-home-insurance-outlook/",
-      "published": "Wed, 16 Dec 2026"
+      "title": "Achieve launches TPO-focused HELOC channel, partners with Lower",
+      "link": "https://www.housingwire.com/articles/achieve-pro-tpo-helocs/",
+      "published": "Thu, 17 Dec 2026"
     },
     {
-      "title": "Builder confidence drop flashes a wider U.S. economy warning",
-      "link": "https://www.housingwire.com/articles/nahb-homebuilder-confidence-december/",
-      "published": "Wed, 16 Dec 2026"
+      "title": "CHLA urges FHFA to let Fannie, Freddie use GSE scores on soft pulls",
+      "link": "https://www.housingwire.com/articles/chla-soft-pull-gse-credit-score-proposal-fhfa/",
+      "published": "Thu, 17 Dec 2026"
     },
     {
-      "title": "AD Mortgage survey shows originators are bullish on 2027 business expectations",
-      "link": "https://www.housingwire.com/articles/ad-mortgage-sentiment-index/",
-      "published": "Wed, 16 Dec 2026"
+      "title": "Downsizing your brokerage office, ask what would disappear without it",
+      "link": "https://www.housingwire.com/articles/brokerage-office-footprint-purpose/",
+      "published": "Thu, 17 Dec 2026"
+    },
+    {
+      "title": "Home Prices, Monthly Mortgage Payments Keep Ticking Down",
+      "link": "https://www.redfin.com/news/housing-market-update-home-prices-monthly-mortgage-tick-down/",
+      "published": "Thu, 17 Dec 2026"
     },
     {
       "title": "No Guest Room, No Problem: Holiday Houseguests Are Happy to Crash on the Couch",
@@ -193,15 +198,37 @@
       "title": "Cold Plunges, Compounds and Cozy Upgrades: Redfin’s 2027 Lifestyle Predictions",
       "link": "https://www.redfin.com/news/lifestyle-housing-predictions-2027/",
       "published": "Thu, 10 Dec 2026"
-    },
-    {
-      "title": "November Inflation Report Comes In Largely as Expected, Keeping the Fed on Track for a January Hike",
-      "link": "https://www.redfin.com/news/cpi-report-economist-commentary-december-2026/",
-      "published": "Thu, 10 Dec 2026"
     }
   ],
   "feed_101020": {
     "macro": [
+      {
+        "title": "Argyle adds Fannie Mae income calculator to Direct VOIE+",
+        "url": "https://www.housingwire.com/articles/argyle-fannie-income-calculator-voie/",
+        "what": "The platform can return monthly qualifying income per employment, including borrowers with multiple jobs",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/argyle-fannie-income-calculator-voie/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "CHLA urges FHFA to let Fannie, Freddie use GSE scores on soft pulls",
+        "url": "https://www.housingwire.com/articles/chla-soft-pull-gse-credit-score-proposal-fhfa/",
+        "what": "FHFA Director Bill Pulte responded to the proposal on social media, saying the agency is “on it.”",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/chla-soft-pull-gse-credit-score-proposal-fhfa/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "Why national economic forecasts fail homebuilders in local markets",
+        "url": "https://www.housingwire.com/articles/local-vs-national-forecasts/",
+        "what": "Forecast accuracy is limited; one study found forecasters were right 23% of the time despite 53% confidence",
+        "numbers": "23, 53",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/local-vs-national-forecasts/",
+        "why": "Supply pipeline sets future inventory and construction activity.",
+        "market": "Stronger pipeline aids suppliers; oversupply later can weigh on pricing."
+      },
       {
         "title": "VA figured this out years ago: Cash flow keeps families in their homes",
         "url": "https://www.housingwire.com/articles/va-residual-income-cash-flow/",
@@ -210,51 +237,33 @@
         "justified": "housingwire.com — https://www.housingwire.com/articles/va-residual-income-cash-flow/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "November Inflation Report Comes In Largely as Expected, Keeping the Fed on Track for a January Hike",
-        "url": "https://www.redfin.com/news/cpi-report-economist-commentary-december-2026/",
-        "what": "Takeaway: Consumer Price Index (CPI) inflation in November was largely as expected and should keep the Fed on track for a likely hike at the end of January",
-        "numbers": "0.24, 2.9",
-        "justified": "redfin.com — https://www.redfin.com/news/cpi-report-economist-commentary-december-2026/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       }
     ],
     "housing": [
       {
-        "title": "Columbus discovers air rights in Ohio market zoning overhaul",
-        "url": "https://www.housingwire.com/articles/columbus-ohio-zoning-overhaul/",
-        "what": "New rules start Jan",
-        "numbers": "13,",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/columbus-ohio-zoning-overhaul/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "Builder confidence drop flashes a wider U.S. economy warning",
-        "url": "https://www.housingwire.com/articles/nahb-homebuilder-confidence-december/",
-        "what": "Homebuilder confidence in December reached a nearly 15-year low, its lowest point since April 2012",
-        "numbers": "15, 2012",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/nahb-homebuilder-confidence-december/",
-        "why": "Supply pipeline sets future inventory and construction activity.",
-        "market": "Stronger pipeline aids suppliers; oversupply later can weigh on pricing."
-      },
-      {
-        "title": "AD Mortgage survey shows originators are bullish on 2027 business expectations",
-        "url": "https://www.housingwire.com/articles/ad-mortgage-sentiment-index/",
-        "what": "Survey of 600 pros finds 70.6% expect 2027 origination volume to rise",
-        "numbers": "600, 70.6, 2027",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/ad-mortgage-sentiment-index/",
+        "title": "New York locks in homeowner aid, boosts fees on defaulted mortgages",
+        "url": "https://www.housingwire.com/articles/hochul-new-york-homeowner-protection/",
+        "what": "New law codifies free counseling and legal aid for at-risk homeowners",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/hochul-new-york-homeowner-protection/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
       {
-        "title": "2027 pressures homebuilders to modernize while cutting costs",
-        "url": "https://www.housingwire.com/articles/homebuilders-2027-cost-tech/",
-        "what": "TraceAir names Cyndie Roche to enterprise strategy as builders try to cut variance across land development and construction",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/homebuilders-2027-cost-tech/",
+        "title": "Lennar is signaling a tougher selling season, here is what changed",
+        "url": "https://www.housingwire.com/articles/lennar-earnings-inventory-risk/",
+        "what": "A 3,000 closing shortfall and weaker absorption point to higher completed inventory and lower starts in 1Q27",
+        "numbers": "3,000, 1, 27",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/lennar-earnings-inventory-risk/",
+        "why": "Supply pipeline sets future inventory and construction activity.",
+        "market": "Stronger pipeline aids suppliers; oversupply later can weigh on pricing."
+      },
+      {
+        "title": "Home Prices, Monthly Mortgage Payments Keep Ticking Down",
+        "url": "https://www.redfin.com/news/housing-market-update-home-prices-monthly-mortgage-tick-down/",
+        "what": "Pending home sales are declining as we head into the holiday season, but the buyers still shopping are getting the gift of lower prices and lower monthly payments",
+        "numbers": "13",
+        "justified": "redfin.com — https://www.redfin.com/news/housing-market-update-home-prices-monthly-mortgage-tick-down/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
@@ -293,18 +302,36 @@
         "justified": "redfin.com — https://www.redfin.com/news/white-paper-buyer-seller-match/",
         "why": "Price trend signals wealth effects and buyer/seller power.",
         "market": "Firm prices help builder margins; softness hits comps and sentiment."
-      },
-      {
-        "title": "Cold Plunges, Compounds and Cozy Upgrades: Redfin’s 2027 Lifestyle Predictions",
-        "url": "https://www.redfin.com/news/lifestyle-housing-predictions-2027/",
-        "what": "Americans will renovate for themselves instead of resale in 2027–and more will choose a home based on who lives nearby",
-        "numbers": "2027, 2027,",
-        "justified": "redfin.com — https://www.redfin.com/news/lifestyle-housing-predictions-2027/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
       }
     ],
     "notables": [
+      {
+        "title": "What real estate’s top leaders want you to get right in 2027",
+        "url": "https://www.housingwire.com/articles/real-estate-leaders-2027/",
+        "what": "From AI adoption and brokerage profitability to owning the consumer relationship, here are the biggest lessons from RealTrending’s five most-listened-to podcasts of 2026",
+        "numbers": "2026",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/real-estate-leaders-2027/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "Achieve launches TPO-focused HELOC channel, partners with Lower",
+        "url": "https://www.housingwire.com/articles/achieve-pro-tpo-helocs/",
+        "what": "Platform targets banks, credit unions and IMBs, with Lower serving as the first correspondent lending partner",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/achieve-pro-tpo-helocs/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "Downsizing your brokerage office, ask what would disappear without it",
+        "url": "https://www.housingwire.com/articles/brokerage-office-footprint-purpose/",
+        "what": "Broker feedback points to smaller offices in busier locations, plus subletting owned space to offset costs",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/brokerage-office-footprint-purpose/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
       {
         "title": "Why Fathom Holdings was delisted from Nasdaq",
         "url": "https://www.housingwire.com/articles/fathom-nasdaq-delisting-compliance/",
@@ -313,42 +340,6 @@
         "justified": "housingwire.com — https://www.housingwire.com/articles/fathom-nasdaq-delisting-compliance/",
         "why": "Price trend signals wealth effects and buyer/seller power.",
         "market": "Firm prices help builder margins; softness hits comps and sentiment."
-      },
-      {
-        "title": "Matic’s home insurance outlook shows premium growth slowing in 2027",
-        "url": "https://www.housingwire.com/articles/2027-home-insurance-outlook/",
-        "what": "Only 5 states had double-digit increases in 2026, down from 17 states in 2025, led by Nevada at 13.6%",
-        "numbers": "5, 2026,, 17, 2025,, 13.6",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/2027-home-insurance-outlook/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "RealScout launches Client AI Search for homebuyers",
-        "url": "https://www.housingwire.com/articles/realscout-client-ai-search/",
-        "what": "Client AI Search adds natural language queries and trade off suggestions inside RealScout",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/realscout-client-ai-search/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "Refi and HELOC demand is being reshaped as locked-in home equity reaches record levels",
-        "url": "https://www.housingwire.com/articles/locked-in-home-equity-hits-record-12-6-trillion-q3-2026/",
-        "what": "High-cost markets like San Jose and San Francisco lead in trapped equity per property, with much of it considered ‘extremely’ locked in",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/locked-in-home-equity-hits-record-12-6-trillion-q3-2026/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "UWM launches two new HELOC products for brokers",
-        "url": "https://www.housingwire.com/articles/uwm-heloc-products-brokers/",
-        "what": "Instant HELOC offers digital approvals and first or second liens, while First-Lien HELOC includes 3-year and 5-year draw periods",
-        "numbers": "3, 5",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/uwm-heloc-products-brokers/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
       }
     ]
   }
