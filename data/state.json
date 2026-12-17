@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17 02:23 UTC",
+  "as_of": "2026-12-17 09:49 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
@@ -140,6 +140,11 @@
   "watchlist": [],
   "feed": [
     {
+      "title": "VA figured this out years ago: Cash flow keeps families in their homes",
+      "link": "https://www.housingwire.com/articles/va-residual-income-cash-flow/",
+      "published": "Thu, 17 Dec 2026"
+    },
+    {
       "title": "Why Fathom Holdings was delisted from Nasdaq",
       "link": "https://www.housingwire.com/articles/fathom-nasdaq-delisting-compliance/",
       "published": "Wed, 16 Dec 2026"
@@ -162,11 +167,6 @@
     {
       "title": "AD Mortgage survey shows originators are bullish on 2027 business expectations",
       "link": "https://www.housingwire.com/articles/ad-mortgage-sentiment-index/",
-      "published": "Wed, 16 Dec 2026"
-    },
-    {
-      "title": "RealScout launches Client AI Search for homebuyers",
-      "link": "https://www.housingwire.com/articles/realscout-client-ai-search/",
       "published": "Wed, 16 Dec 2026"
     },
     {
@@ -202,6 +202,15 @@
   ],
   "feed_101020": {
     "macro": [
+      {
+        "title": "VA figured this out years ago: Cash flow keeps families in their homes",
+        "url": "https://www.housingwire.com/articles/va-residual-income-cash-flow/",
+        "what": "MBA sees 30-year rates above 7% through 2027, while serious delinquency rose to 1.60% in Q3 2026",
+        "numbers": "30, 7, 2027,, 1.60, 3, 2026",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/va-residual-income-cash-flow/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
       {
         "title": "November Inflation Report Comes In Largely as Expected, Keeping the Fed on Track for a January Hike",
         "url": "https://www.redfin.com/news/cpi-report-economist-commentary-december-2026/",
@@ -340,15 +349,6 @@
         "justified": "housingwire.com — https://www.housingwire.com/articles/uwm-heloc-products-brokers/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "Three independents form Partnering Worldwide to widen listing reach",
-        "url": "https://www.housingwire.com/articles/partnering-worldwide-brokerage-alliance/",
-        "what": "The marketing alliance aims to boost cross-market referrals in New York, SoCal, New England, and Florida",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/partnering-worldwide-brokerage-alliance/",
-        "why": "Inventory and velocity drive pricing power and volume.",
-        "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
       }
     ]
   }
