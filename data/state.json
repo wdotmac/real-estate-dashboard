@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16 21:43 UTC",
+  "as_of": "2026-12-17 02:23 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
@@ -140,6 +140,11 @@
   "watchlist": [],
   "feed": [
     {
+      "title": "Why Fathom Holdings was delisted from Nasdaq",
+      "link": "https://www.housingwire.com/articles/fathom-nasdaq-delisting-compliance/",
+      "published": "Wed, 16 Dec 2026"
+    },
+    {
       "title": "Columbus discovers air rights in Ohio market zoning overhaul",
       "link": "https://www.housingwire.com/articles/columbus-ohio-zoning-overhaul/",
       "published": "Wed, 16 Dec 2026"
@@ -162,11 +167,6 @@
     {
       "title": "RealScout launches Client AI Search for homebuyers",
       "link": "https://www.housingwire.com/articles/realscout-client-ai-search/",
-      "published": "Wed, 16 Dec 2026"
-    },
-    {
-      "title": "Refi and HELOC demand is being reshaped as locked-in home equity reaches record levels",
-      "link": "https://www.housingwire.com/articles/locked-in-home-equity-hits-record-12-6-trillion-q3-2026/",
       "published": "Wed, 16 Dec 2026"
     },
     {
@@ -297,6 +297,15 @@
     ],
     "notables": [
       {
+        "title": "Why Fathom Holdings was delisted from Nasdaq",
+        "url": "https://www.housingwire.com/articles/fathom-nasdaq-delisting-compliance/",
+        "what": "SEC filings cite a $1.78M stockholder equity deficit and a share price at $0.10 or lower for 10 straight sessions",
+        "numbers": "$1.78, $0.10, 10",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/fathom-nasdaq-delisting-compliance/",
+        "why": "Price trend signals wealth effects and buyer/seller power.",
+        "market": "Firm prices help builder margins; softness hits comps and sentiment."
+      },
+      {
         "title": "Matic’s home insurance outlook shows premium growth slowing in 2027",
         "url": "https://www.housingwire.com/articles/2027-home-insurance-outlook/",
         "what": "Only 5 states had double-digit increases in 2026, down from 17 states in 2025, led by Nevada at 13.6%",
@@ -340,15 +349,6 @@
         "justified": "housingwire.com — https://www.housingwire.com/articles/partnering-worldwide-brokerage-alliance/",
         "why": "Inventory and velocity drive pricing power and volume.",
         "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
-      },
-      {
-        "title": "Better strikes deal to sell Birmingham Bank to B Singh Capital",
-        "url": "https://www.housingwire.com/articles/better-2-0-birmingham-bank-sale/",
-        "what": "Deal is expected to close in Q1 2027 and values the UK unit near £56 million as of Sept",
-        "numbers": "1, 2027, 56 million, 30",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/better-2-0-birmingham-bank-sale/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
       }
     ]
   }
