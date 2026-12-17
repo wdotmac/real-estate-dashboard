@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17 16:33 UTC",
+  "as_of": "2026-12-17 21:12 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
@@ -7,8 +7,8 @@
       "delta_bp_1d": -2.000000000000046
     },
     "mortgage_30y": {
-      "rate_pct": 7.23,
-      "delta_bp_wow": 2.000000000000046
+      "rate_pct": 7.15,
+      "delta_bp_wow": -8.000000000000007
     },
     "starts": {
       "level_saar": 1191.0,
@@ -140,33 +140,33 @@
   "watchlist": [],
   "feed": [
     {
-      "title": "Argyle adds Fannie Mae income calculator to Direct VOIE+",
-      "link": "https://www.housingwire.com/articles/argyle-fannie-income-calculator-voie/",
+      "title": "Congress passes veterans bill without VA loan fee hikes",
+      "link": "https://www.housingwire.com/articles/congress-veterans-bill-drops-va-refi-assumption-fee-hikes/",
       "published": "Thu, 17 Dec 2026"
     },
     {
-      "title": "New York locks in homeowner aid, boosts fees on defaulted mortgages",
-      "link": "https://www.housingwire.com/articles/hochul-new-york-homeowner-protection/",
+      "title": "Single-family starts plunge to COVID-level low, with no relief in sight",
+      "link": "https://www.housingwire.com/articles/single-family-starts-2027-forecast/",
       "published": "Thu, 17 Dec 2026"
     },
     {
-      "title": "What real estate’s top leaders want you to get right in 2027",
-      "link": "https://www.housingwire.com/articles/real-estate-leaders-2027/",
+      "title": "New York City may crack down on edited listing photos",
+      "link": "https://www.housingwire.com/articles/nyc-ai-disclosure-listing-photos/",
       "published": "Thu, 17 Dec 2026"
     },
     {
-      "title": "Achieve launches TPO-focused HELOC channel, partners with Lower",
-      "link": "https://www.housingwire.com/articles/achieve-pro-tpo-helocs/",
+      "title": "More retirees could delay Social Security with better savings access",
+      "link": "https://www.housingwire.com/articles/retirement-savings-social-security/",
       "published": "Thu, 17 Dec 2026"
     },
     {
-      "title": "CHLA urges FHFA to let Fannie, Freddie use GSE scores on soft pulls",
-      "link": "https://www.housingwire.com/articles/chla-soft-pull-gse-credit-score-proposal-fhfa/",
+      "title": "Howard Hanna acquires City Connections Realty in New York City",
+      "link": "https://www.housingwire.com/articles/howard-hanna-city-connections-nyc/",
       "published": "Thu, 17 Dec 2026"
     },
     {
-      "title": "Downsizing your brokerage office, ask what would disappear without it",
-      "link": "https://www.housingwire.com/articles/brokerage-office-footprint-purpose/",
+      "title": "The housing construction recession just got worse",
+      "link": "https://www.housingwire.com/articles/the-housing-construction-recession-just-got-worse/",
       "published": "Thu, 17 Dec 2026"
     },
     {
@@ -203,6 +203,15 @@
   "feed_101020": {
     "macro": [
       {
+        "title": "Single-family starts plunge to COVID-level low, with no relief in sight",
+        "url": "https://www.housingwire.com/articles/single-family-starts-2027-forecast/",
+        "what": "Most forecasters now expect single-family starts to fall roughly 1% to 4% 2027, as high rates and cost pressures linger",
+        "numbers": "1, 4, 2027,",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/single-family-starts-2027-forecast/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
         "title": "Argyle adds Fannie Mae income calculator to Direct VOIE+",
         "url": "https://www.housingwire.com/articles/argyle-fannie-income-calculator-voie/",
         "what": "The platform can return monthly qualifying income per employment, including borrowers with multiple jobs",
@@ -210,59 +219,50 @@
         "justified": "housingwire.com — https://www.housingwire.com/articles/argyle-fannie-income-calculator-voie/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "CHLA urges FHFA to let Fannie, Freddie use GSE scores on soft pulls",
-        "url": "https://www.housingwire.com/articles/chla-soft-pull-gse-credit-score-proposal-fhfa/",
-        "what": "FHFA Director Bill Pulte responded to the proposal on social media, saying the agency is “on it.”",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/chla-soft-pull-gse-credit-score-proposal-fhfa/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "Why national economic forecasts fail homebuilders in local markets",
-        "url": "https://www.housingwire.com/articles/local-vs-national-forecasts/",
-        "what": "Forecast accuracy is limited; one study found forecasters were right 23% of the time despite 53% confidence",
-        "numbers": "23, 53",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/local-vs-national-forecasts/",
-        "why": "Supply pipeline sets future inventory and construction activity.",
-        "market": "Stronger pipeline aids suppliers; oversupply later can weigh on pricing."
-      },
-      {
-        "title": "VA figured this out years ago: Cash flow keeps families in their homes",
-        "url": "https://www.housingwire.com/articles/va-residual-income-cash-flow/",
-        "what": "MBA sees 30-year rates above 7% through 2027, while serious delinquency rose to 1.60% in Q3 2026",
-        "numbers": "30, 7, 2027,, 1.60, 3, 2026",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/va-residual-income-cash-flow/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       }
     ],
     "housing": [
       {
-        "title": "New York locks in homeowner aid, boosts fees on defaulted mortgages",
-        "url": "https://www.housingwire.com/articles/hochul-new-york-homeowner-protection/",
-        "what": "New law codifies free counseling and legal aid for at-risk homeowners",
+        "title": "Congress passes veterans bill without VA loan fee hikes",
+        "url": "https://www.housingwire.com/articles/congress-veterans-bill-drops-va-refi-assumption-fee-hikes/",
+        "what": "Bill preserves current refi and assumption fees, speeds VA loan eligibility for Guard and Reserve members",
         "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/hochul-new-york-homeowner-protection/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+        "justified": "housingwire.com — https://www.housingwire.com/articles/congress-veterans-bill-drops-va-refi-assumption-fee-hikes/",
+        "why": "Rent moves feed shelter inflation and multifamily fundamentals.",
+        "market": "Rising rents help MF REITs; falling rents ease inflation but pressure NOI."
       },
       {
-        "title": "Lennar is signaling a tougher selling season, here is what changed",
-        "url": "https://www.housingwire.com/articles/lennar-earnings-inventory-risk/",
-        "what": "A 3,000 closing shortfall and weaker absorption point to higher completed inventory and lower starts in 1Q27",
-        "numbers": "3,000, 1, 27",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/lennar-earnings-inventory-risk/",
-        "why": "Supply pipeline sets future inventory and construction activity.",
-        "market": "Stronger pipeline aids suppliers; oversupply later can weigh on pricing."
+        "title": "Howard Hanna acquires City Connections Realty in New York City",
+        "url": "https://www.housingwire.com/articles/howard-hanna-city-connections-nyc/",
+        "what": "The deal adds 60 agents and a 150-building rental portfolio; founder David Schlamm joins management",
+        "numbers": "60, 150",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/howard-hanna-city-connections-nyc/",
+        "why": "Rent moves feed shelter inflation and multifamily fundamentals.",
+        "market": "Rising rents help MF REITs; falling rents ease inflation but pressure NOI."
+      },
+      {
+        "title": "The housing construction recession just got worse",
+        "url": "https://www.housingwire.com/articles/the-housing-construction-recession-just-got-worse/",
+        "what": "This time, good profit margins can’t help the sector out as they did in 2023",
+        "numbers": "2023",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/the-housing-construction-recession-just-got-worse/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "Pending home sales hit another record low in November, NAR says",
+        "url": "https://www.housingwire.com/articles/pending-home-sales-record-low-3/",
+        "what": "NAR index fell to 62.7, down 18.8% year over year as affordability pressures persist",
+        "numbers": "62.7,, 18.8",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/pending-home-sales-record-low-3/",
+        "why": "Inventory and velocity drive pricing power and volume.",
+        "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
       },
       {
         "title": "Home Prices, Monthly Mortgage Payments Keep Ticking Down",
         "url": "https://www.redfin.com/news/housing-market-update-home-prices-monthly-mortgage-tick-down/",
-        "what": "Pending home sales are declining as we head into the holiday season, but the buyers still shopping are getting the gift of lower prices and lower monthly payments",
-        "numbers": "13",
+        "what": "Happy holidays! This is our last weekly housing market report of the year before a short break",
+        "numbers": "7.",
         "justified": "redfin.com — https://www.redfin.com/news/housing-market-update-home-prices-monthly-mortgage-tick-down/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
@@ -306,40 +306,40 @@
     ],
     "notables": [
       {
-        "title": "What real estate’s top leaders want you to get right in 2027",
-        "url": "https://www.housingwire.com/articles/real-estate-leaders-2027/",
-        "what": "From AI adoption and brokerage profitability to owning the consumer relationship, here are the biggest lessons from RealTrending’s five most-listened-to podcasts of 2026",
-        "numbers": "2026",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/real-estate-leaders-2027/",
+        "title": "New York City may crack down on edited listing photos",
+        "url": "https://www.housingwire.com/articles/nyc-ai-disclosure-listing-photos/",
+        "what": "The proposed rule sets a Jan",
+        "numbers": "8,, 2027, 30",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/nyc-ai-disclosure-listing-photos/",
+        "why": "Inventory and velocity drive pricing power and volume.",
+        "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
+      },
+      {
+        "title": "More retirees could delay Social Security with better savings access",
+        "url": "https://www.housingwire.com/articles/retirement-savings-social-security/",
+        "what": "Urban Institute says claiming at 70 vs",
+        "numbers": "70, 62, 77",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/retirement-savings-social-security/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "Achieve launches TPO-focused HELOC channel, partners with Lower",
-        "url": "https://www.housingwire.com/articles/achieve-pro-tpo-helocs/",
-        "what": "Platform targets banks, credit unions and IMBs, with Lower serving as the first correspondent lending partner",
+        "title": "That Zoom link could be a scam. Here’s how agents are getting hoodwinked",
+        "url": "https://www.housingwire.com/articles/fake-zoom-link-scam/",
+        "what": "A Northern Virginia agent said fraudsters tried to drain a bank account after a fake meeting invite",
         "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/achieve-pro-tpo-helocs/",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/fake-zoom-link-scam/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "Downsizing your brokerage office, ask what would disappear without it",
-        "url": "https://www.housingwire.com/articles/brokerage-office-footprint-purpose/",
-        "what": "Broker feedback points to smaller offices in busier locations, plus subletting owned space to offset costs",
+        "title": "Velocity completes acquisition of Toorak lending platform",
+        "url": "https://www.housingwire.com/articles/velocity-completes-toorak-platform-acquisition/",
+        "what": "The platform will retain its brands and leadership",
         "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/brokerage-office-footprint-purpose/",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/velocity-completes-toorak-platform-acquisition/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "Why Fathom Holdings was delisted from Nasdaq",
-        "url": "https://www.housingwire.com/articles/fathom-nasdaq-delisting-compliance/",
-        "what": "SEC filings cite a $1.78M stockholder equity deficit and a share price at $0.10 or lower for 10 straight sessions",
-        "numbers": "$1.78, $0.10, 10",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/fathom-nasdaq-delisting-compliance/",
-        "why": "Price trend signals wealth effects and buyer/seller power.",
-        "market": "Firm prices help builder margins; softness hits comps and sentiment."
       }
     ]
   }
