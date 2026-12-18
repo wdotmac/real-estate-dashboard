@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-18 18:53 UTC",
+  "as_of": "2026-12-18 22:47 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
-      "yield_pct": 4.9,
-      "delta_bp_1d": 6.00000000000005
+      "yield_pct": 4.99,
+      "delta_bp_1d": 8.999999999999986
     },
     "mortgage_30y": {
       "rate_pct": 7.15,
@@ -140,33 +140,33 @@
   "watchlist": [],
   "feed": [
     {
-      "title": "PrimeLending CEO Steve Thompson to retire in March 2027",
-      "link": "https://www.housingwire.com/articles/primelending-ceo-retires-2027/",
+      "title": "Dream Finders Marketplace highlights builders’ 2027 demand risk",
+      "link": "https://www.housingwire.com/articles/dream-finders-absorption-risk-2027/",
       "published": "Fri, 18 Dec 2026"
     },
     {
-      "title": "ARA revenue fell after a strong first year from founding members",
-      "link": "https://www.housingwire.com/articles/ara-2025-revenue-990/",
+      "title": "MLS plaintiffs urge court to keep Compass lawsuits together",
+      "link": "https://www.housingwire.com/articles/mls-plaintiffs-compass-lawsuits-together/",
       "published": "Fri, 18 Dec 2026"
     },
     {
-      "title": "Mortgage lenders focus on strategic hires ahead of 2027",
-      "link": "https://www.housingwire.com/articles/mortgage-industry-hires-expansions/",
+      "title": "Mortgage production gains reveal a mixed picture for loan officers in 2026",
+      "link": "https://www.housingwire.com/articles/2026-loan-officer-production-mixed/",
       "published": "Fri, 18 Dec 2026"
     },
     {
-      "title": "The leadership gap brokerages miss, managing brokers in the middle",
-      "link": "https://www.housingwire.com/articles/managing-broker-buy-in/",
+      "title": "This week in real estate: Agent moves, CEO changes and a Zillow MLS data reset",
+      "link": "https://www.housingwire.com/articles/real-estate-business-roundup/",
       "published": "Fri, 18 Dec 2026"
     },
     {
-      "title": "Biggest stories of 2026: MLS and Realtor association relationships continue to evolve",
-      "link": "https://www.housingwire.com/articles/realtor-associations-mls-consolidation/",
+      "title": "Trump to receive recommendation on whether to remove Fed’s Lisa Cook",
+      "link": "https://www.housingwire.com/articles/trump-fed-lisa-cook-removal/",
       "published": "Fri, 18 Dec 2026"
     },
     {
-      "title": "California tax break bill returns as Florida pays for its own",
-      "link": "https://www.housingwire.com/articles/california-tax-break-bill-returns-as-florida-pays-for-its-own/",
+      "title": "Private listings are not good for the industry. That’s what California just said",
+      "link": "https://www.housingwire.com/articles/california-private-listings-warning/",
       "published": "Fri, 18 Dec 2026"
     },
     {
@@ -203,16 +203,52 @@
   "feed_101020": {
     "macro": [
       {
-        "title": "Single-family starts plunge to COVID-level low, with no relief in sight",
-        "url": "https://www.housingwire.com/articles/single-family-starts-2027-forecast/",
-        "what": "Most forecasters now expect single-family starts to fall roughly 1% to 4% 2027, as high rates and cost pressures linger",
-        "numbers": "1, 4, 2027,",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/single-family-starts-2027-forecast/",
+        "title": "Trump to receive recommendation on whether to remove Fed’s Lisa Cook",
+        "url": "https://www.housingwire.com/articles/trump-fed-lisa-cook-removal/",
+        "what": "Kevin Hassett told CNBC that the White House finished its fact finding on the Federal Reserve governor",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/trump-fed-lisa-cook-removal/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       }
     ],
     "housing": [
+      {
+        "title": "Dream Finders Marketplace highlights builders’ 2027 demand risk",
+        "url": "https://www.housingwire.com/articles/dream-finders-absorption-risk-2027/",
+        "what": "Management says it can improve turnover, lower carrying costs, and sharpen market level demand visibility",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/dream-finders-absorption-risk-2027/",
+        "why": "Supply pipeline sets future inventory and construction activity.",
+        "market": "Stronger pipeline aids suppliers; oversupply later can weigh on pricing."
+      },
+      {
+        "title": "Mortgage production gains reveal a mixed picture for loan officers in 2026",
+        "url": "https://www.housingwire.com/articles/2026-loan-officer-production-mixed/",
+        "what": "RETR analysis of recorded transactions found that 41% of active LOs have already surpassed their 2025 volumes",
+        "numbers": "41, 2025",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/2026-loan-officer-production-mixed/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "This week in real estate: Agent moves, CEO changes and a Zillow MLS data reset",
+        "url": "https://www.housingwire.com/articles/real-estate-business-roundup/",
+        "what": "Includes Brown Harris Stevens adding 70 agents, a new Zillow NTREIS data license, and multiple 2027 leadership updates",
+        "numbers": "70, 2027",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/real-estate-business-roundup/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "Private listings are not good for the industry. That’s what California just said",
+        "url": "https://www.housingwire.com/articles/california-private-listings-warning/",
+        "what": "We were supposed to fix this ourselves",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/california-private-listings-warning/",
+        "why": "Inventory and velocity drive pricing power and volume.",
+        "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
+      },
       {
         "title": "Mortgage lenders focus on strategic hires ahead of 2027",
         "url": "https://www.housingwire.com/articles/mortgage-industry-hires-expansions/",
@@ -221,24 +257,6 @@
         "justified": "housingwire.com — https://www.housingwire.com/articles/mortgage-industry-hires-expansions/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "What renovation really costs on Rust Belt housing",
-        "url": "https://www.housingwire.com/articles/rust-belt-renovation-costs/",
-        "what": "Contractors say systems, lead rules and sewer laterals drive budgets; finishes are often only about 1/3 of total cost",
-        "numbers": "1, 3",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/rust-belt-renovation-costs/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "Congress passes veterans bill without VA loan fee hikes",
-        "url": "https://www.housingwire.com/articles/congress-veterans-bill-drops-va-refi-assumption-fee-hikes/",
-        "what": "Bill preserves current refi and assumption fees, speeds VA loan eligibility for Guard and Reserve members",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/congress-veterans-bill-drops-va-refi-assumption-fee-hikes/",
-        "why": "Rent moves feed shelter inflation and multifamily fundamentals.",
-        "market": "Rising rents help MF REITs; falling rents ease inflation but pressure NOI."
       },
       {
         "title": "Home Prices, Monthly Mortgage Payments Keep Ticking Down",
@@ -270,6 +288,15 @@
     ],
     "notables": [
       {
+        "title": "MLS plaintiffs urge court to keep Compass lawsuits together",
+        "url": "https://www.housingwire.com/articles/mls-plaintiffs-compass-lawsuits-together/",
+        "what": "Replies oppose motions to dismiss or sever as JPML consolidation hearing is set for late January",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/mls-plaintiffs-compass-lawsuits-together/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
         "title": "PrimeLending CEO Steve Thompson to retire in March 2027",
         "url": "https://www.housingwire.com/articles/primelending-ceo-retires-2027/",
         "what": "Thompson joined PrimeLending in 2011 and has served as president and CEO since 2019",
@@ -293,33 +320,6 @@
         "what": "Performance can look stable even as managing broker ownership and trust in strategy declines",
         "numbers": "",
         "justified": "housingwire.com — https://www.housingwire.com/articles/managing-broker-buy-in/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Biggest stories of 2026: MLS and Realtor association relationships continue to evolve",
-        "url": "https://www.housingwire.com/articles/realtor-associations-mls-consolidation/",
-        "what": "Canopy MLS named a standalone CEO as other markets shift to shared ownership models",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/realtor-associations-mls-consolidation/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "California tax break bill returns as Florida pays for its own",
-        "url": "https://www.housingwire.com/articles/california-tax-break-bill-returns-as-florida-pays-for-its-own/",
-        "what": "Florida counties cite billions in long-run revenue losses, while California debates exempting home-sale gains for 55-plus owners",
-        "numbers": "55",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/california-tax-break-bill-returns-as-florida-pays-for-its-own/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "Lennar’s volume strategy hits a market it can no longer push",
-        "url": "https://www.housingwire.com/articles/lennar-volume-strategy-2027/",
-        "what": "Land banking commitments cover 267,000 homesites, a dynamic that gets costlier when sales slow",
-        "numbers": "267,000",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/lennar-volume-strategy-2027/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       }
