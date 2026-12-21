@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-21 02:02 UTC",
+  "as_of": "2026-12-21 08:53 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
@@ -140,6 +140,11 @@
   "watchlist": [],
   "feed": [
     {
+      "title": "Housing forecast for 2027: Buyers can win on price in 2027 and still lose on the roof",
+      "link": "https://www.housingwire.com/articles/housing-forecast-2027-repairs/",
+      "published": "Mon, 21 Dec 2026"
+    },
+    {
       "title": "The housing market in 2026: A tale of two halves",
       "link": "https://www.housingwire.com/articles/2026-10-year-yield/",
       "published": "Sat, 19 Dec 2026"
@@ -162,11 +167,6 @@
     {
       "title": "This week in real estate: Agent moves, CEO changes and a Zillow MLS data reset",
       "link": "https://www.housingwire.com/articles/real-estate-business-roundup/",
-      "published": "Fri, 18 Dec 2026"
-    },
-    {
-      "title": "Trump to receive recommendation on whether to remove Fed’s Lisa Cook",
-      "link": "https://www.housingwire.com/articles/trump-fed-lisa-cook-removal/",
       "published": "Fri, 18 Dec 2026"
     },
     {
@@ -223,6 +223,15 @@
     ],
     "housing": [
       {
+        "title": "Housing forecast for 2027: Buyers can win on price in 2027 and still lose on the roof",
+        "url": "https://www.housingwire.com/articles/housing-forecast-2027-repairs/",
+        "what": "A flat national forecast hides the cost that decides whether a first home lasts",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/housing-forecast-2027-repairs/",
+        "why": "Price trend signals wealth effects and buyer/seller power.",
+        "market": "Firm prices help builder margins; softness hits comps and sentiment."
+      },
+      {
         "title": "Dream Finders Marketplace highlights builders’ 2027 demand risk",
         "url": "https://www.housingwire.com/articles/dream-finders-absorption-risk-2027/",
         "what": "Management says it can improve turnover, lower carrying costs, and sharpen market level demand visibility",
@@ -257,15 +266,6 @@
         "justified": "housingwire.com — https://www.housingwire.com/articles/california-private-listings-warning/",
         "why": "Inventory and velocity drive pricing power and volume.",
         "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
-      },
-      {
-        "title": "Mortgage lenders focus on strategic hires ahead of 2027",
-        "url": "https://www.housingwire.com/articles/mortgage-industry-hires-expansions/",
-        "what": "NEXA, Planet Home Lending, ServiceLink, Key Mortgage and Rate announce leadership hires and business expansions",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/mortgage-industry-hires-expansions/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
       {
         "title": "Home Prices, Monthly Mortgage Payments Keep Ticking Down",
