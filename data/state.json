@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-21 08:53 UTC",
+  "as_of": "2026-12-21 18:56 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
@@ -140,34 +140,34 @@
   "watchlist": [],
   "feed": [
     {
-      "title": "Housing forecast for 2027: Buyers can win on price in 2027 and still lose on the roof",
-      "link": "https://www.housingwire.com/articles/housing-forecast-2027-repairs/",
+      "title": "Planet boosts MSR financing by $475M as portfolio grows",
+      "link": "https://www.housingwire.com/articles/planet-msr-financing-liquidity-servicing-growth/",
       "published": "Mon, 21 Dec 2026"
     },
     {
-      "title": "The housing market in 2026: A tale of two halves",
-      "link": "https://www.housingwire.com/articles/2026-10-year-yield/",
-      "published": "Sat, 19 Dec 2026"
+      "title": "Figure names Evangelos Perros CFO, succeeding Macrina Kgil",
+      "link": "https://www.housingwire.com/articles/figure-evangelos-perros-cfo/",
+      "published": "Mon, 21 Dec 2026"
     },
     {
-      "title": "Dream Finders Marketplace highlights builders’ 2027 demand risk",
-      "link": "https://www.housingwire.com/articles/dream-finders-absorption-risk-2027/",
-      "published": "Fri, 18 Dec 2026"
+      "title": "Making ADUs legal won a battle, not the war, for a Midwest city",
+      "link": "https://www.housingwire.com/articles/milwaukee-legalizing-adus/",
+      "published": "Mon, 21 Dec 2026"
     },
     {
-      "title": "MLS plaintiffs urge court to keep Compass lawsuits together",
-      "link": "https://www.housingwire.com/articles/mls-plaintiffs-compass-lawsuits-together/",
-      "published": "Fri, 18 Dec 2026"
+      "title": "Senate confirms Brian Johnson to lead CFPB, Matt Jones as FHA commissioner",
+      "link": "https://www.housingwire.com/articles/senate-brian-johnson-cfpb-matt-jones-fha-commissioner/",
+      "published": "Mon, 21 Dec 2026"
     },
     {
-      "title": "Mortgage production gains reveal a mixed picture for loan officers in 2026",
-      "link": "https://www.housingwire.com/articles/2026-loan-officer-production-mixed/",
-      "published": "Fri, 18 Dec 2026"
+      "title": "New-home purchase applications dropped 11% in November",
+      "link": "https://www.housingwire.com/articles/mba-new-home-applications-drop/",
+      "published": "Mon, 21 Dec 2026"
     },
     {
-      "title": "This week in real estate: Agent moves, CEO changes and a Zillow MLS data reset",
-      "link": "https://www.housingwire.com/articles/real-estate-business-roundup/",
-      "published": "Fri, 18 Dec 2026"
+      "title": "What an agent’s first listing panic reveals about brokerage culture and training",
+      "link": "https://www.housingwire.com/articles/new-agents-onboarding-culture/",
+      "published": "Mon, 21 Dec 2026"
     },
     {
       "title": "Home Prices, Monthly Mortgage Payments Keep Ticking Down",
@@ -203,6 +203,15 @@
   "feed_101020": {
     "macro": [
       {
+        "title": "Making ADUs legal won a battle, not the war, for a Midwest city",
+        "url": "https://www.housingwire.com/articles/milwaukee-legalizing-adus/",
+        "what": "Milwaukee cut utility costs and offered free plans after legalization alone yielded no detached backyard homes",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/milwaukee-legalizing-adus/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
         "title": "The housing market in 2026: A tale of two halves",
         "url": "https://www.housingwire.com/articles/2026-10-year-yield/",
         "what": "The key mortgage rate level held up once again in the data in 2026",
@@ -210,18 +219,36 @@
         "justified": "housingwire.com — https://www.housingwire.com/articles/2026-10-year-yield/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Trump to receive recommendation on whether to remove Fed’s Lisa Cook",
-        "url": "https://www.housingwire.com/articles/trump-fed-lisa-cook-removal/",
-        "what": "Kevin Hassett told CNBC that the White House finished its fact finding on the Federal Reserve governor",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/trump-fed-lisa-cook-removal/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       }
     ],
     "housing": [
+      {
+        "title": "Senate confirms Brian Johnson to lead CFPB, Matt Jones as FHA commissioner",
+        "url": "https://www.housingwire.com/articles/senate-brian-johnson-cfpb-matt-jones-fha-commissioner/",
+        "what": "Move installs two key regulators who will shape mortgage and housing policy over the next year",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/senate-brian-johnson-cfpb-matt-jones-fha-commissioner/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "What an agent’s first listing panic reveals about brokerage culture and training",
+        "url": "https://www.housingwire.com/articles/new-agents-onboarding-culture/",
+        "what": "A 35% co-service split can function as training and risk control on early listings",
+        "numbers": "35",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/new-agents-onboarding-culture/",
+        "why": "Inventory and velocity drive pricing power and volume.",
+        "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
+      },
+      {
+        "title": "Texas Mortgage Source leaders on reverse mortgage education, aging-in-place needs",
+        "url": "https://www.housingwire.com/articles/texas-reverse-mortgage-education/",
+        "what": "Austin-based brokers Mark Hairston and Shara Parker say softening home prices may be leading to lower HECM proceeds",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/texas-reverse-mortgage-education/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
       {
         "title": "Housing forecast for 2027: Buyers can win on price in 2027 and still lose on the roof",
         "url": "https://www.housingwire.com/articles/housing-forecast-2027-repairs/",
@@ -239,33 +266,6 @@
         "justified": "housingwire.com — https://www.housingwire.com/articles/dream-finders-absorption-risk-2027/",
         "why": "Supply pipeline sets future inventory and construction activity.",
         "market": "Stronger pipeline aids suppliers; oversupply later can weigh on pricing."
-      },
-      {
-        "title": "Mortgage production gains reveal a mixed picture for loan officers in 2026",
-        "url": "https://www.housingwire.com/articles/2026-loan-officer-production-mixed/",
-        "what": "RETR analysis of recorded transactions found that 41% of active LOs have already surpassed their 2025 volumes",
-        "numbers": "41, 2025",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/2026-loan-officer-production-mixed/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "This week in real estate: Agent moves, CEO changes and a Zillow MLS data reset",
-        "url": "https://www.housingwire.com/articles/real-estate-business-roundup/",
-        "what": "Includes Brown Harris Stevens adding 70 agents, a new Zillow NTREIS data license, and multiple 2027 leadership updates",
-        "numbers": "70, 2027",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/real-estate-business-roundup/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "Private listings are not good for the industry. That’s what California just said",
-        "url": "https://www.housingwire.com/articles/california-private-listings-warning/",
-        "what": "We were supposed to fix this ourselves",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/california-private-listings-warning/",
-        "why": "Inventory and velocity drive pricing power and volume.",
-        "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
       },
       {
         "title": "Home Prices, Monthly Mortgage Payments Keep Ticking Down",
@@ -297,29 +297,29 @@
     ],
     "notables": [
       {
-        "title": "MLS plaintiffs urge court to keep Compass lawsuits together",
-        "url": "https://www.housingwire.com/articles/mls-plaintiffs-compass-lawsuits-together/",
-        "what": "Replies oppose motions to dismiss or sever as JPML consolidation hearing is set for late January",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/mls-plaintiffs-compass-lawsuits-together/",
+        "title": "Planet boosts MSR financing by $475M as portfolio grows",
+        "url": "https://www.housingwire.com/articles/planet-msr-financing-liquidity-servicing-growth/",
+        "what": "Planet’s servicing portfolio totaled $167 billion as of November",
+        "numbers": "$167 billion",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/planet-msr-financing-liquidity-servicing-growth/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "PrimeLending CEO Steve Thompson to retire in March 2027",
-        "url": "https://www.housingwire.com/articles/primelending-ceo-retires-2027/",
-        "what": "Thompson joined PrimeLending in 2011 and has served as president and CEO since 2019",
-        "numbers": "2011, 2019",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/primelending-ceo-retires-2027/",
+        "title": "Figure names Evangelos Perros CFO, succeeding Macrina Kgil",
+        "url": "https://www.housingwire.com/articles/figure-evangelos-perros-cfo/",
+        "what": "Perros, who previously served as CFO of Pagaya Technologies, will take over Jan",
+        "numbers": "1,, 2027",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/figure-evangelos-perros-cfo/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "ARA revenue fell after a strong first year from founding members",
-        "url": "https://www.housingwire.com/articles/ara-2025-revenue-990/",
-        "what": "Membership dues made up $21,275 of 2025 revenue, with $23,426 spent on events and $22,002 on professional fees",
-        "numbers": "$21,275, 2025, $23,426, $22,002",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/ara-2025-revenue-990/",
+        "title": "New-home purchase applications dropped 11% in November",
+        "url": "https://www.housingwire.com/articles/mba-new-home-applications-drop/",
+        "what": "MBA data also showed an 11% monthly drop, while the seasonally adjusted sales estimate rose to 606,000 units",
+        "numbers": "11, 606,000",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/mba-new-home-applications-drop/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       }
