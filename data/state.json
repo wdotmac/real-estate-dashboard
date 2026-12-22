@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-22 16:45 UTC",
+  "as_of": "2026-12-22 21:57 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
-      "yield_pct": 4.98,
-      "delta_bp_1d": -0.9999999999999787
+      "yield_pct": 5.02,
+      "delta_bp_1d": 3.9999999999999147
     },
     "mortgage_30y": {
       "rate_pct": 7.15,
@@ -140,33 +140,33 @@
   "watchlist": [],
   "feed": [
     {
-      "title": "Biggest stories of 2026: Listing control debate grows",
-      "link": "https://www.housingwire.com/articles/open-real-estate-listing-data/",
+      "title": "Who gets to call the shots on home listings? Compass takes another MLS to court",
+      "link": "https://www.housingwire.com/articles/compass-coldwell-banker-sue-maris-over-mls-listing-rules/",
       "published": "Tue, 22 Dec 2026"
     },
     {
-      "title": "Mortgage affordability improved slightly in November, MBA says",
-      "link": "https://www.housingwire.com/articles/mba-papi-november-2026-mortgage-affordability/",
+      "title": "Homeowner credit strength helps explain why there’s been no recession in 2026",
+      "link": "https://www.housingwire.com/articles/homeowner-credit-no-recession-2026/",
       "published": "Tue, 22 Dec 2026"
     },
     {
-      "title": "The seller is stuck, the buyer is scared, use this buydown pitch",
-      "link": "https://www.housingwire.com/articles/mortgage-buydown-agent-script/",
+      "title": "Why Parkland Communities picked now to try the for-sale market",
+      "link": "https://www.housingwire.com/articles/parkland-communities-for-sale-expansion/",
       "published": "Tue, 22 Dec 2026"
     },
     {
-      "title": "Mortgage M&A heads into a buyer’s market in 2027",
-      "link": "https://www.housingwire.com/articles/mortgage-ma-outlook-2027/",
+      "title": "Mortgage rates barely moved this week, but AI inflation risk could weaken housing in 2027",
+      "link": "https://www.housingwire.com/articles/ai-inflation-mortgage-rates/",
       "published": "Tue, 22 Dec 2026"
     },
     {
-      "title": "Who pays for the dirt when home sales slow? Horton, Pulte, Lennar",
-      "link": "https://www.housingwire.com/articles/homebuilder-land-strategies/",
+      "title": "Lawsuit claims Onity unlawfully retained HECM insurance funds",
+      "link": "https://www.housingwire.com/articles/seattle-reverse-mortgage-borrower-sues-onity-over-fire-insurance-proceeds/",
       "published": "Tue, 22 Dec 2026"
     },
     {
-      "title": "How to respond quickly to negative reviews",
-      "link": "https://www.housingwire.com/articles/respond-negative-google-reviews-real-estate/",
+      "title": "Modular housing is supposed to be cheaper. It’s complicated.",
+      "link": "https://www.housingwire.com/articles/modular-housing-was-supposed-to-be-cheaper/",
       "published": "Tue, 22 Dec 2026"
     },
     {
@@ -203,6 +203,15 @@
   "feed_101020": {
     "macro": [
       {
+        "title": "Mortgage rates barely moved this week, but AI inflation risk could weaken housing in 2027",
+        "url": "https://www.housingwire.com/articles/ai-inflation-mortgage-rates/",
+        "what": "Despite the stabilization in rates, application data shows purchase and refi demand is down significantly from a year ago",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/ai-inflation-mortgage-rates/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
         "title": "The seller is stuck, the buyer is scared, use this buydown pitch",
         "url": "https://www.housingwire.com/articles/mortgage-buydown-agent-script/",
         "what": "The piece cites NAR sales at the slowest pace since 2010 and Freddie Mac rates near 7.28% as payments stall deals",
@@ -210,18 +219,27 @@
         "justified": "housingwire.com — https://www.housingwire.com/articles/mortgage-buydown-agent-script/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Mortgage M&A heads into a buyer’s market in 2027",
-        "url": "https://www.housingwire.com/articles/mortgage-ma-outlook-2027/",
-        "what": "Experts expect consolidation to continue in 2027 if rates remain elevated",
-        "numbers": "2027",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/mortgage-ma-outlook-2027/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       }
     ],
     "housing": [
+      {
+        "title": "Who gets to call the shots on home listings? Compass takes another MLS to court",
+        "url": "https://www.housingwire.com/articles/compass-coldwell-banker-sue-maris-over-mls-listing-rules/",
+        "what": "MARIS CEO Cameron Paine defends its listing-sharing rules as fair competition that ensures buyers see more homes and sellers get broader exposure",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/compass-coldwell-banker-sue-maris-over-mls-listing-rules/",
+        "why": "Inventory and velocity drive pricing power and volume.",
+        "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
+      },
+      {
+        "title": "Modular housing is supposed to be cheaper. It’s complicated.",
+        "url": "https://www.housingwire.com/articles/modular-housing-was-supposed-to-be-cheaper/",
+        "what": "Two 30-unit projects broke ground days apart, at $270,000 and $500,000 per unit",
+        "numbers": "30, $270,000, $500,000",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/modular-housing-was-supposed-to-be-cheaper/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
       {
         "title": "Mortgage affordability improved slightly in November, MBA says",
         "url": "https://www.housingwire.com/articles/mba-papi-november-2026-mortgage-affordability/",
@@ -239,33 +257,6 @@
         "justified": "redfin.com — https://www.redfin.com/news/home-price-index-november-2026/",
         "why": "Price trend signals wealth effects and buyer/seller power.",
         "market": "Firm prices help builder margins; softness hits comps and sentiment."
-      },
-      {
-        "title": "Who pays for the dirt when home sales slow? Horton, Pulte, Lennar",
-        "url": "https://www.housingwire.com/articles/homebuilder-land-strategies/",
-        "what": "Lot ownership ranges from about 45% at Pulte to under 3% at Lennar, shifting land risk and fees",
-        "numbers": "45, 3",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/homebuilder-land-strategies/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "Mortgage credit report costs to rise about 15% in 2027",
-        "url": "https://www.housingwire.com/articles/mortgage-credit-report-costs-2027/",
-        "what": "It comes amid regulatory changes and subdued origination market",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/mortgage-credit-report-costs-2027/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Homebuilder land strategy in 2027; why re-trading options is back",
-        "url": "https://www.housingwire.com/articles/homebuilder-land-retrade-options/",
-        "what": "Slow absorption raises carry costs, and public builders may buy once pricing turns fair, not distressed",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/homebuilder-land-retrade-options/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
       {
         "title": "Home Prices, Monthly Mortgage Payments Keep Ticking Down",
@@ -288,6 +279,42 @@
     ],
     "notables": [
       {
+        "title": "Homeowner credit strength helps explain why there’s been no recession in 2026",
+        "url": "https://www.housingwire.com/articles/homeowner-credit-no-recession-2026/",
+        "what": "Most people have a 30-year fixed loan, fixed debt costs and rising wages",
+        "numbers": "30",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/homeowner-credit-no-recession-2026/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "Why Parkland Communities picked now to try the for-sale market",
+        "url": "https://www.housingwire.com/articles/parkland-communities-for-sale-expansion/",
+        "what": "Parkland president Jim Jacobi believes available talent and discounted lots make this downturn a time to expand",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/parkland-communities-for-sale-expansion/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "Lawsuit claims Onity unlawfully retained HECM insurance funds",
+        "url": "https://www.housingwire.com/articles/seattle-reverse-mortgage-borrower-sues-onity-over-fire-insurance-proceeds/",
+        "what": "Borrower claims company unlawfully retained nearly $482,000 for about two years",
+        "numbers": "$482,000",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/seattle-reverse-mortgage-borrower-sues-onity-over-fire-insurance-proceeds/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
+        "title": "Best real estate continuing education schools for license renewal in 2026",
+        "url": "https://www.housingwire.com/articles/real-estate-continuing-education/",
+        "what": "Need to renew your real estate license",
+        "numbers": "2024",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/real-estate-continuing-education/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
+      {
         "title": "Biggest stories of 2026: Listing control debate grows",
         "url": "https://www.housingwire.com/articles/open-real-estate-listing-data/",
         "what": "Open Real Estate targets Q1 2027 launch, while MLS leaders report mixed support and a strong push to influence the build",
@@ -295,33 +322,6 @@
         "justified": "housingwire.com — https://www.housingwire.com/articles/open-real-estate-listing-data/",
         "why": "Inventory and velocity drive pricing power and volume.",
         "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
-      },
-      {
-        "title": "How to respond quickly to negative reviews",
-        "url": "https://www.housingwire.com/articles/respond-negative-google-reviews-real-estate/",
-        "what": "BrightLocal 2026 found 89% of consumers expect a response, yet only 51% of owners reply",
-        "numbers": "2026, 89, 51",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/respond-negative-google-reviews-real-estate/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "Year-end funding jitters? Why repo is better built today",
-        "url": "https://www.housingwire.com/articles/repo-year-end-funding/",
-        "what": "Money funds top $8T, eSLR relief and central clearing expand capacity ahead of the turn",
-        "numbers": "$8",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/repo-year-end-funding/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "JPAR Real Estate to close Texas brokerage operations on Dec. 31",
-        "url": "https://www.housingwire.com/articles/jpar-exits-texas-operations/",
-        "what": "Independently owned JPAR affiliate offices outside Texas will not be affected by the decision, CEO Rick Davidson said",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/jpar-exits-texas-operations/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
       }
     ]
   }
