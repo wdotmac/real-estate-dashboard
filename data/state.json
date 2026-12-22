@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22 08:53 UTC",
+  "as_of": "2026-12-22 16:45 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
@@ -140,34 +140,39 @@
   "watchlist": [],
   "feed": [
     {
+      "title": "Biggest stories of 2026: Listing control debate grows",
+      "link": "https://www.housingwire.com/articles/open-real-estate-listing-data/",
+      "published": "Tue, 22 Dec 2026"
+    },
+    {
+      "title": "Mortgage affordability improved slightly in November, MBA says",
+      "link": "https://www.housingwire.com/articles/mba-papi-november-2026-mortgage-affordability/",
+      "published": "Tue, 22 Dec 2026"
+    },
+    {
+      "title": "The seller is stuck, the buyer is scared, use this buydown pitch",
+      "link": "https://www.housingwire.com/articles/mortgage-buydown-agent-script/",
+      "published": "Tue, 22 Dec 2026"
+    },
+    {
+      "title": "Mortgage M&A heads into a buyer’s market in 2027",
+      "link": "https://www.housingwire.com/articles/mortgage-ma-outlook-2027/",
+      "published": "Tue, 22 Dec 2026"
+    },
+    {
+      "title": "Who pays for the dirt when home sales slow? Horton, Pulte, Lennar",
+      "link": "https://www.housingwire.com/articles/homebuilder-land-strategies/",
+      "published": "Tue, 22 Dec 2026"
+    },
+    {
       "title": "How to respond quickly to negative reviews",
       "link": "https://www.housingwire.com/articles/respond-negative-google-reviews-real-estate/",
       "published": "Tue, 22 Dec 2026"
     },
     {
-      "title": "Year-end funding jitters? Why repo is better built today",
-      "link": "https://www.housingwire.com/articles/repo-year-end-funding/",
+      "title": "U.S. Home Prices Slipped 0.1% in November, First Monthly Decline in More Than a Year",
+      "link": "https://www.redfin.com/news/home-price-index-november-2026/",
       "published": "Tue, 22 Dec 2026"
-    },
-    {
-      "title": "Mortgage credit report costs to rise about 15% in 2027",
-      "link": "https://www.housingwire.com/articles/mortgage-credit-report-costs-2027/",
-      "published": "Mon, 21 Dec 2026"
-    },
-    {
-      "title": "JPAR Real Estate to close Texas brokerage operations on Dec. 31",
-      "link": "https://www.housingwire.com/articles/jpar-exits-texas-operations/",
-      "published": "Mon, 21 Dec 2026"
-    },
-    {
-      "title": "Homebuilder land strategy in 2027; why re-trading options is back",
-      "link": "https://www.housingwire.com/articles/homebuilder-land-retrade-options/",
-      "published": "Mon, 21 Dec 2026"
-    },
-    {
-      "title": "The Mortgage Collaborative names Michael Brady COO",
-      "link": "https://www.housingwire.com/articles/the-mortgage-collaborative-brady-coo/",
-      "published": "Mon, 21 Dec 2026"
     },
     {
       "title": "Home Prices, Monthly Mortgage Payments Keep Ticking Down",
@@ -193,26 +198,57 @@
       "title": "The Right Buyer, Not the Right Price: How Buyers and Sellers Find Each Other",
       "link": "https://www.redfin.com/news/white-paper-buyer-seller-match/",
       "published": "Fri, 11 Dec 2026"
-    },
-    {
-      "title": "Cold Plunges, Compounds and Cozy Upgrades: Redfin’s 2027 Lifestyle Predictions",
-      "link": "https://www.redfin.com/news/lifestyle-housing-predictions-2027/",
-      "published": "Thu, 10 Dec 2026"
     }
   ],
   "feed_101020": {
     "macro": [
       {
-        "title": "Making ADUs legal won a battle, not the war, for a Midwest city",
-        "url": "https://www.housingwire.com/articles/milwaukee-legalizing-adus/",
-        "what": "Milwaukee cut utility costs and offered free plans after legalization alone yielded no detached backyard homes",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/milwaukee-legalizing-adus/",
+        "title": "The seller is stuck, the buyer is scared, use this buydown pitch",
+        "url": "https://www.housingwire.com/articles/mortgage-buydown-agent-script/",
+        "what": "The piece cites NAR sales at the slowest pace since 2010 and Freddie Mac rates near 7.28% as payments stall deals",
+        "numbers": "2010, 7.28",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/mortgage-buydown-agent-script/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "Mortgage M&A heads into a buyer’s market in 2027",
+        "url": "https://www.housingwire.com/articles/mortgage-ma-outlook-2027/",
+        "what": "Experts expect consolidation to continue in 2027 if rates remain elevated",
+        "numbers": "2027",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/mortgage-ma-outlook-2027/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       }
     ],
     "housing": [
+      {
+        "title": "Mortgage affordability improved slightly in November, MBA says",
+        "url": "https://www.housingwire.com/articles/mba-papi-november-2026-mortgage-affordability/",
+        "what": "National median mortgage payment for purchase applicants fell 0.9% to $2,216 in November",
+        "numbers": "0.9, $2,216",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/mba-papi-november-2026-mortgage-affordability/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "U.S. Home Prices Slipped 0.1% in November, First Monthly Decline in More Than a Year",
+        "url": "https://www.redfin.com/news/home-price-index-november-2026/",
+        "what": "Nationwide, home prices ticked down 0.1% month over month in November, the first decline in 16 months",
+        "numbers": "0.1, 16, 22, 50, 22,",
+        "justified": "redfin.com — https://www.redfin.com/news/home-price-index-november-2026/",
+        "why": "Price trend signals wealth effects and buyer/seller power.",
+        "market": "Firm prices help builder margins; softness hits comps and sentiment."
+      },
+      {
+        "title": "Who pays for the dirt when home sales slow? Horton, Pulte, Lennar",
+        "url": "https://www.housingwire.com/articles/homebuilder-land-strategies/",
+        "what": "Lot ownership ranges from about 45% at Pulte to under 3% at Lennar, shifting land risk and fees",
+        "numbers": "45, 3",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/homebuilder-land-strategies/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
       {
         "title": "Mortgage credit report costs to rise about 15% in 2027",
         "url": "https://www.housingwire.com/articles/mortgage-credit-report-costs-2027/",
@@ -232,24 +268,6 @@
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
       {
-        "title": "The Mortgage Collaborative names Michael Brady COO",
-        "url": "https://www.housingwire.com/articles/the-mortgage-collaborative-brady-coo/",
-        "what": "Brady will run member engagement, oversee TMC Insight, and help scale operations starting Jan",
-        "numbers": "1,, 2027",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/the-mortgage-collaborative-brady-coo/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Homebuilders should watch these six policy pressure points in 2027",
-        "url": "https://www.housingwire.com/articles/2027-homebuilder-housing-policy-outlook/",
-        "what": "Rule on the Hill: ROAD roll-out, a ROAD 2.0 follow-up, BTR regs, manufactured home updates, tariffs and immigration",
-        "numbers": "2.0",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/2027-homebuilder-housing-policy-outlook/",
-        "why": "Supply pipeline sets future inventory and construction activity.",
-        "market": "Stronger pipeline aids suppliers; oversupply later can weigh on pricing."
-      },
-      {
         "title": "Home Prices, Monthly Mortgage Payments Keep Ticking Down",
         "url": "https://www.redfin.com/news/housing-market-update-home-prices-monthly-mortgage-tick-down/",
         "what": "Happy holidays! This is our last weekly housing market report of the year before a short break",
@@ -266,18 +284,18 @@
         "justified": "redfin.com — https://www.redfin.com/news/holiday-hosting-survey/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "Meet Ask Redfin, A Search Companion That Finds Homes for You",
-        "url": "https://www.redfin.com/news/meet-ask-redfin/",
-        "what": "Home search rarely starts with a perfect checklist",
-        "numbers": "",
-        "justified": "redfin.com — https://www.redfin.com/news/meet-ask-redfin/",
-        "why": "Supply pipeline sets future inventory and construction activity.",
-        "market": "Stronger pipeline aids suppliers; oversupply later can weigh on pricing."
       }
     ],
     "notables": [
+      {
+        "title": "Biggest stories of 2026: Listing control debate grows",
+        "url": "https://www.housingwire.com/articles/open-real-estate-listing-data/",
+        "what": "Open Real Estate targets Q1 2027 launch, while MLS leaders report mixed support and a strong push to influence the build",
+        "numbers": "1, 2027",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/open-real-estate-listing-data/",
+        "why": "Inventory and velocity drive pricing power and volume.",
+        "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
+      },
       {
         "title": "How to respond quickly to negative reviews",
         "url": "https://www.housingwire.com/articles/respond-negative-google-reviews-real-estate/",
@@ -302,24 +320,6 @@
         "what": "Independently owned JPAR affiliate offices outside Texas will not be affected by the decision, CEO Rick Davidson said",
         "numbers": "",
         "justified": "housingwire.com — https://www.housingwire.com/articles/jpar-exits-texas-operations/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "Planet boosts MSR financing by $475M as portfolio grows",
-        "url": "https://www.housingwire.com/articles/planet-msr-financing-liquidity-servicing-growth/",
-        "what": "Planet’s servicing portfolio totaled $167 billion as of November",
-        "numbers": "$167 billion",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/planet-msr-financing-liquidity-servicing-growth/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "Figure names Evangelos Perros CFO, succeeding Macrina Kgil",
-        "url": "https://www.housingwire.com/articles/figure-evangelos-perros-cfo/",
-        "what": "Perros, who previously served as CFO of Pagaya Technologies, will take over Jan",
-        "numbers": "1,, 2027",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/figure-evangelos-perros-cfo/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       }
