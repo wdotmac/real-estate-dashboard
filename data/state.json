@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-21 18:56 UTC",
+  "as_of": "2026-12-22 01:24 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
-      "yield_pct": 4.99,
-      "delta_bp_1d": 8.999999999999986
+      "yield_pct": 4.98,
+      "delta_bp_1d": -0.9999999999999787
     },
     "mortgage_30y": {
       "rate_pct": 7.15,
@@ -140,33 +140,33 @@
   "watchlist": [],
   "feed": [
     {
+      "title": "Mortgage credit report costs to rise about 15% in 2027",
+      "link": "https://www.housingwire.com/articles/mortgage-credit-report-costs-2027/",
+      "published": "Mon, 21 Dec 2026"
+    },
+    {
+      "title": "JPAR Real Estate to close Texas brokerage operations on Dec. 31",
+      "link": "https://www.housingwire.com/articles/jpar-exits-texas-operations/",
+      "published": "Mon, 21 Dec 2026"
+    },
+    {
+      "title": "Homebuilder land strategy in 2027; why re-trading options is back",
+      "link": "https://www.housingwire.com/articles/homebuilder-land-retrade-options/",
+      "published": "Mon, 21 Dec 2026"
+    },
+    {
+      "title": "The Mortgage Collaborative names Michael Brady COO",
+      "link": "https://www.housingwire.com/articles/the-mortgage-collaborative-brady-coo/",
+      "published": "Mon, 21 Dec 2026"
+    },
+    {
+      "title": "Homebuilders should watch these six policy pressure points in 2027",
+      "link": "https://www.housingwire.com/articles/2027-homebuilder-housing-policy-outlook/",
+      "published": "Mon, 21 Dec 2026"
+    },
+    {
       "title": "Planet boosts MSR financing by $475M as portfolio grows",
       "link": "https://www.housingwire.com/articles/planet-msr-financing-liquidity-servicing-growth/",
-      "published": "Mon, 21 Dec 2026"
-    },
-    {
-      "title": "Figure names Evangelos Perros CFO, succeeding Macrina Kgil",
-      "link": "https://www.housingwire.com/articles/figure-evangelos-perros-cfo/",
-      "published": "Mon, 21 Dec 2026"
-    },
-    {
-      "title": "Making ADUs legal won a battle, not the war, for a Midwest city",
-      "link": "https://www.housingwire.com/articles/milwaukee-legalizing-adus/",
-      "published": "Mon, 21 Dec 2026"
-    },
-    {
-      "title": "Senate confirms Brian Johnson to lead CFPB, Matt Jones as FHA commissioner",
-      "link": "https://www.housingwire.com/articles/senate-brian-johnson-cfpb-matt-jones-fha-commissioner/",
-      "published": "Mon, 21 Dec 2026"
-    },
-    {
-      "title": "New-home purchase applications dropped 11% in November",
-      "link": "https://www.housingwire.com/articles/mba-new-home-applications-drop/",
-      "published": "Mon, 21 Dec 2026"
-    },
-    {
-      "title": "What an agent’s first listing panic reveals about brokerage culture and training",
-      "link": "https://www.housingwire.com/articles/new-agents-onboarding-culture/",
       "published": "Mon, 21 Dec 2026"
     },
     {
@@ -210,18 +210,45 @@
         "justified": "housingwire.com — https://www.housingwire.com/articles/milwaukee-legalizing-adus/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "The housing market in 2026: A tale of two halves",
-        "url": "https://www.housingwire.com/articles/2026-10-year-yield/",
-        "what": "The key mortgage rate level held up once again in the data in 2026",
-        "numbers": "2026",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/2026-10-year-yield/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       }
     ],
     "housing": [
+      {
+        "title": "Mortgage credit report costs to rise about 15% in 2027",
+        "url": "https://www.housingwire.com/articles/mortgage-credit-report-costs-2027/",
+        "what": "It comes amid regulatory changes and subdued origination market",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/mortgage-credit-report-costs-2027/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "Homebuilder land strategy in 2027; why re-trading options is back",
+        "url": "https://www.housingwire.com/articles/homebuilder-land-retrade-options/",
+        "what": "Slow absorption raises carry costs, and public builders may buy once pricing turns fair, not distressed",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/homebuilder-land-retrade-options/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "The Mortgage Collaborative names Michael Brady COO",
+        "url": "https://www.housingwire.com/articles/the-mortgage-collaborative-brady-coo/",
+        "what": "Brady will run member engagement, oversee TMC Insight, and help scale operations starting Jan",
+        "numbers": "1,, 2027",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/the-mortgage-collaborative-brady-coo/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "Homebuilders should watch these six policy pressure points in 2027",
+        "url": "https://www.housingwire.com/articles/2027-homebuilder-housing-policy-outlook/",
+        "what": "Rule on the Hill: ROAD roll-out, a ROAD 2.0 follow-up, BTR regs, manufactured home updates, tariffs and immigration",
+        "numbers": "2.0",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/2027-homebuilder-housing-policy-outlook/",
+        "why": "Supply pipeline sets future inventory and construction activity.",
+        "market": "Stronger pipeline aids suppliers; oversupply later can weigh on pricing."
+      },
       {
         "title": "Senate confirms Brian Johnson to lead CFPB, Matt Jones as FHA commissioner",
         "url": "https://www.housingwire.com/articles/senate-brian-johnson-cfpb-matt-jones-fha-commissioner/",
@@ -230,42 +257,6 @@
         "justified": "housingwire.com — https://www.housingwire.com/articles/senate-brian-johnson-cfpb-matt-jones-fha-commissioner/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "What an agent’s first listing panic reveals about brokerage culture and training",
-        "url": "https://www.housingwire.com/articles/new-agents-onboarding-culture/",
-        "what": "A 35% co-service split can function as training and risk control on early listings",
-        "numbers": "35",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/new-agents-onboarding-culture/",
-        "why": "Inventory and velocity drive pricing power and volume.",
-        "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
-      },
-      {
-        "title": "Texas Mortgage Source leaders on reverse mortgage education, aging-in-place needs",
-        "url": "https://www.housingwire.com/articles/texas-reverse-mortgage-education/",
-        "what": "Austin-based brokers Mark Hairston and Shara Parker say softening home prices may be leading to lower HECM proceeds",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/texas-reverse-mortgage-education/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Housing forecast for 2027: Buyers can win on price in 2027 and still lose on the roof",
-        "url": "https://www.housingwire.com/articles/housing-forecast-2027-repairs/",
-        "what": "A flat national forecast hides the cost that decides whether a first home lasts",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/housing-forecast-2027-repairs/",
-        "why": "Price trend signals wealth effects and buyer/seller power.",
-        "market": "Firm prices help builder margins; softness hits comps and sentiment."
-      },
-      {
-        "title": "Dream Finders Marketplace highlights builders’ 2027 demand risk",
-        "url": "https://www.housingwire.com/articles/dream-finders-absorption-risk-2027/",
-        "what": "Management says it can improve turnover, lower carrying costs, and sharpen market level demand visibility",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/dream-finders-absorption-risk-2027/",
-        "why": "Supply pipeline sets future inventory and construction activity.",
-        "market": "Stronger pipeline aids suppliers; oversupply later can weigh on pricing."
       },
       {
         "title": "Home Prices, Monthly Mortgage Payments Keep Ticking Down",
@@ -296,6 +287,15 @@
       }
     ],
     "notables": [
+      {
+        "title": "JPAR Real Estate to close Texas brokerage operations on Dec. 31",
+        "url": "https://www.housingwire.com/articles/jpar-exits-texas-operations/",
+        "what": "Independently owned JPAR affiliate offices outside Texas will not be affected by the decision, CEO Rick Davidson said",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/jpar-exits-texas-operations/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
       {
         "title": "Planet boosts MSR financing by $475M as portfolio grows",
         "url": "https://www.housingwire.com/articles/planet-msr-financing-liquidity-servicing-growth/",
