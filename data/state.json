@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-23 17:16 UTC",
+  "as_of": "2026-12-23 22:55 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
       "yield_pct": 5.02,
-      "delta_bp_1d": 3.9999999999999147
+      "delta_bp_1d": 0.0
     },
     "mortgage_30y": {
       "rate_pct": 7.15,
@@ -140,33 +140,33 @@
   "watchlist": [],
   "feed": [
     {
-      "title": "Judge lets renewed RESPA claims against Zillow proceed",
-      "link": "https://www.housingwire.com/articles/zillow-respa-claims-proceed/",
+      "title": "KB Home reins in land and overhead ahead of 2027 headwinds",
+      "link": "https://www.housingwire.com/articles/kb-home-land-overhead-2027/",
       "published": "Wed, 23 Dec 2026"
     },
     {
-      "title": "FirstTeam launches 360 Listing Strategy to boost seller listing exposure",
-      "link": "https://www.housingwire.com/articles/firstteam-360-listing-strategy-zillow-preview-seller-exposure/",
+      "title": "Why Florida is suing Keyes and eXp over a Miami condo rental denial",
+      "link": "https://www.housingwire.com/articles/florida-ag-sues-keyes-exp/",
       "published": "Wed, 23 Dec 2026"
     },
     {
-      "title": "SERHANT. expands in Baltimore and Bay Area with RealTrends ranked team",
-      "link": "https://www.housingwire.com/articles/chowdhury-bilich-join-serhant/",
+      "title": "Ryan Serhant says an AI bubble is forming, and housing is stuck",
+      "link": "https://www.housingwire.com/articles/ai-driven-recession-serhant-14b/",
       "published": "Wed, 23 Dec 2026"
     },
     {
-      "title": "A recession warning is not a stop sign for real estate agents in 2027",
-      "link": "https://www.housingwire.com/articles/slow-market-2027-agents/",
+      "title": "Purser’s brokerage-owned back-office system goes national after Worth Clark rollout",
+      "link": "https://www.housingwire.com/articles/purser-brokerage-owned-back-office-platform-nationwide-launch/",
       "published": "Wed, 23 Dec 2026"
     },
     {
-      "title": "New York City eyes single-stair reform to unlock 82,000 homes",
-      "link": "https://www.housingwire.com/articles/nyc-single-stair-code/",
+      "title": "New home sales tumble to lowest level since 2022 as costs weigh heavily",
+      "link": "https://www.housingwire.com/articles/new-home-sales-november-2026-lowest-since-2022/",
       "published": "Wed, 23 Dec 2026"
     },
     {
-      "title": "Title insurance premiums rose 8% in Q3 2026, ALTA says",
-      "link": "https://www.housingwire.com/articles/alta-title-premiums-q3-2026/",
+      "title": "5 lessons the 2026 housing market taught us about using housing data",
+      "link": "https://www.housingwire.com/articles/2026-housing-market-data-lessons-2027/",
       "published": "Wed, 23 Dec 2026"
     },
     {
@@ -203,16 +203,70 @@
   "feed_101020": {
     "macro": [
       {
-        "title": "For reverse mortgage professionals, these were the hot-button issues of 2026",
-        "url": "https://www.housingwire.com/articles/reverse-mortgage-topics-2026/",
-        "what": "Higher rates persisted, but proprietary adoption expanded and policy moves like Tennessee legalization widened distribution",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/reverse-mortgage-topics-2026/",
+        "title": "Ryan Serhant says an AI bubble is forming, and housing is stuck",
+        "url": "https://www.housingwire.com/articles/ai-driven-recession-serhant-14b/",
+        "what": "SERHANT",
+        "numbers": "93.8, 2026,, $500, 7",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/ai-driven-recession-serhant-14b/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "New home sales tumble to lowest level since 2022 as costs weigh heavily",
+        "url": "https://www.housingwire.com/articles/new-home-sales-november-2026-lowest-since-2022/",
+        "what": "Sales drop 11% in November signals a new construction market that remains highly sensitive to mortgage rates and income constraints.",
+        "numbers": "11",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/new-home-sales-november-2026-lowest-since-2022/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "New home sales: Is this the last stand before layoffs?",
+        "url": "https://www.housingwire.com/articles/housing-construction-recession-risk-2027/",
+        "what": "November 2026 new home sales fell 11.1% from October, while higher rates raise the cost of builder incentives",
+        "numbers": "2026, 11.1",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/housing-construction-recession-risk-2027/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "FinCEN asks Fifth Circuit to revive anti-money laundering rule",
+        "url": "https://www.housingwire.com/articles/fincen-fifth-circuit-real-estate-rule/",
+        "what": "Treasury says the Bank Secrecy Act supports reporting on all cash deals via trusts or entities, citing 42% GTO links to suspicious activity",
+        "numbers": "42",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/fincen-fifth-circuit-real-estate-rule/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       }
     ],
     "housing": [
+      {
+        "title": "KB Home reins in land and overhead ahead of 2027 headwinds",
+        "url": "https://www.housingwire.com/articles/kb-home-land-overhead-2027/",
+        "what": "FY 2026 net income fell to $191.5 million as the builder resized overhead and prioritized options over land banking",
+        "numbers": "2026, $191.5 million",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/kb-home-land-overhead-2027/",
+        "why": "Supply pipeline sets future inventory and construction activity.",
+        "market": "Stronger pipeline aids suppliers; oversupply later can weigh on pricing."
+      },
+      {
+        "title": "Why Florida is suing Keyes and eXp over a Miami condo rental denial",
+        "url": "https://www.housingwire.com/articles/florida-ag-sues-keyes-exp/",
+        "what": "Lawsuit alleges Forewarn data on sealed New York charges was used as a pretext to discriminate against a Black applicant",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/florida-ag-sues-keyes-exp/",
+        "why": "Rent moves feed shelter inflation and multifamily fundamentals.",
+        "market": "Rising rents help MF REITs; falling rents ease inflation but pressure NOI."
+      },
+      {
+        "title": "5 lessons the 2026 housing market taught us about using housing data",
+        "url": "https://www.housingwire.com/articles/2026-housing-market-data-lessons-2027/",
+        "what": "HousingWire Data reveals how seemingly contradictory market indicators can help housing professionals make better business decisions in 2027",
+        "numbers": "2027",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/2026-housing-market-data-lessons-2027/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
       {
         "title": "Judge lets renewed RESPA claims against Zillow proceed",
         "url": "https://www.housingwire.com/articles/zillow-respa-claims-proceed/",
@@ -221,33 +275,6 @@
         "justified": "housingwire.com — https://www.housingwire.com/articles/zillow-respa-claims-proceed/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "New York City eyes single-stair reform to unlock 82,000 homes",
-        "url": "https://www.housingwire.com/articles/nyc-single-stair-code/",
-        "what": "Council leaders propose 8-story single-stair apartments and code reforms to boost housing supply and lower construction costs",
-        "numbers": "8",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/nyc-single-stair-code/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "Lenders look beyond traditional mortgages for growth in 2027",
-        "url": "https://www.housingwire.com/articles/lenders-beyond-traditional-mortgages-2027/",
-        "what": "Home equity, non-QM channels offer avenues for growth as home sales are expected to slow further next year",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/lenders-beyond-traditional-mortgages-2027/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Manufactured housing is an emerging affordable rental housing option",
-        "url": "https://www.housingwire.com/articles/manufactured-housing-rentals-financing/",
-        "what": "UMH reports over 40% of homes across its 145 communities are operated as rentals",
-        "numbers": "40, 145",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/manufactured-housing-rentals-financing/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
       {
         "title": "U.S. Home Prices Slipped 0.1% in November, First Monthly Decline in More Than a Year",
@@ -270,6 +297,15 @@
     ],
     "notables": [
       {
+        "title": "Purser’s brokerage-owned back-office system goes national after Worth Clark rollout",
+        "url": "https://www.housingwire.com/articles/purser-brokerage-owned-back-office-platform-nationwide-launch/",
+        "what": "Purser’s model gives firms ownership of software, code, customizations and data, with pricing based on closed transactions rather than per-agent licenses and no fees on canceled or",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/purser-brokerage-owned-back-office-platform-nationwide-launch/",
+        "why": "Inventory and velocity drive pricing power and volume.",
+        "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
+      },
+      {
         "title": "FirstTeam launches 360 Listing Strategy to boost seller listing exposure",
         "url": "https://www.housingwire.com/articles/firstteam-360-listing-strategy-zillow-preview-seller-exposure/",
         "what": "The program gives FirstTeam agents a defined, omnichannel marketing framework and a data-backed listing presentation pitch",
@@ -277,42 +313,6 @@
         "justified": "housingwire.com — https://www.housingwire.com/articles/firstteam-360-listing-strategy-zillow-preview-seller-exposure/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "SERHANT. expands in Baltimore and Bay Area with RealTrends ranked team",
-        "url": "https://www.housingwire.com/articles/chowdhury-bilich-join-serhant/",
-        "what": "Chowdhury brings $400M in career sales, Bilich brings $550M, expanding Baltimore and Bay Area coverage",
-        "numbers": "$400, $550",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/chowdhury-bilich-join-serhant/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "A recession warning is not a stop sign for real estate agents in 2027",
-        "url": "https://www.housingwire.com/articles/slow-market-2027-agents/",
-        "what": "Economists debate the recession label, while distressed sales were 3% of November transactions, according to NAR",
-        "numbers": "3",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/slow-market-2027-agents/",
-        "why": "Inventory and velocity drive pricing power and volume.",
-        "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
-      },
-      {
-        "title": "Title insurance premiums rose 8% in Q3 2026, ALTA says",
-        "url": "https://www.housingwire.com/articles/alta-title-premiums-q3-2026/",
-        "what": "Premium volume hit $5.3 billion, while net operating income fell 10.9% to $297 million",
-        "numbers": "$5.3 billion, 10.9, $297 million",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/alta-title-premiums-q3-2026/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "Why KB Home is prioritizing pricing discipline and cost cuts in 2027",
-        "url": "https://www.housingwire.com/articles/kb-home-pricing-cost-cuts/",
-        "what": "KB Home is aiming for $20,000 per home cost savings while keeping pricing near a 10% premium to resale",
-        "numbers": "$20,000, 10",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/kb-home-pricing-cost-cuts/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
       }
     ]
   }
