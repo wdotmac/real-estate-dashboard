@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23 02:19 UTC",
+  "as_of": "2026-12-23 09:58 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
@@ -140,6 +140,16 @@
   "watchlist": [],
   "feed": [
     {
+      "title": "Manufactured housing is an emerging affordable rental housing option",
+      "link": "https://www.housingwire.com/articles/manufactured-housing-rentals-financing/",
+      "published": "Wed, 23 Dec 2026"
+    },
+    {
+      "title": "The housing small towns already built: Why Main Street belongs in the supply debate",
+      "link": "https://www.housingwire.com/articles/main-street-housing-supply/",
+      "published": "Wed, 23 Dec 2026"
+    },
+    {
       "title": "Who gets to call the shots on home listings? Compass takes another MLS to court",
       "link": "https://www.housingwire.com/articles/compass-coldwell-banker-sue-maris-over-mls-listing-rules/",
       "published": "Tue, 22 Dec 2026"
@@ -157,16 +167,6 @@
     {
       "title": "Mortgage rates barely moved this week, but AI inflation risk could weaken housing in 2027",
       "link": "https://www.housingwire.com/articles/ai-inflation-mortgage-rates/",
-      "published": "Tue, 22 Dec 2026"
-    },
-    {
-      "title": "Lawsuit claims Onity unlawfully retained HECM insurance funds",
-      "link": "https://www.housingwire.com/articles/seattle-reverse-mortgage-borrower-sues-onity-over-fire-insurance-proceeds/",
-      "published": "Tue, 22 Dec 2026"
-    },
-    {
-      "title": "Modular housing is supposed to be cheaper. It’s complicated.",
-      "link": "https://www.housingwire.com/articles/modular-housing-was-supposed-to-be-cheaper/",
       "published": "Tue, 22 Dec 2026"
     },
     {
@@ -210,18 +210,27 @@
         "justified": "housingwire.com — https://www.housingwire.com/articles/ai-inflation-mortgage-rates/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "The seller is stuck, the buyer is scared, use this buydown pitch",
-        "url": "https://www.housingwire.com/articles/mortgage-buydown-agent-script/",
-        "what": "The piece cites NAR sales at the slowest pace since 2010 and Freddie Mac rates near 7.28% as payments stall deals",
-        "numbers": "2010, 7.28",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/mortgage-buydown-agent-script/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       }
     ],
     "housing": [
+      {
+        "title": "Manufactured housing is an emerging affordable rental housing option",
+        "url": "https://www.housingwire.com/articles/manufactured-housing-rentals-financing/",
+        "what": "UMH reports over 40% of homes across its 145 communities are operated as rentals",
+        "numbers": "40, 145",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/manufactured-housing-rentals-financing/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "The housing small towns already built: Why Main Street belongs in the supply debate",
+        "url": "https://www.housingwire.com/articles/main-street-housing-supply/",
+        "what": "Small-town Main Streets have underused upper floors that could become apartments, but rehab costs often exceed supported rents",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/main-street-housing-supply/",
+        "why": "Rent moves feed shelter inflation and multifamily fundamentals.",
+        "market": "Rising rents help MF REITs; falling rents ease inflation but pressure NOI."
+      },
       {
         "title": "Who gets to call the shots on home listings? Compass takes another MLS to court",
         "url": "https://www.housingwire.com/articles/compass-coldwell-banker-sue-maris-over-mls-listing-rules/",
@@ -239,15 +248,6 @@
         "justified": "housingwire.com — https://www.housingwire.com/articles/modular-housing-was-supposed-to-be-cheaper/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
-      },
-      {
-        "title": "Mortgage affordability improved slightly in November, MBA says",
-        "url": "https://www.housingwire.com/articles/mba-papi-november-2026-mortgage-affordability/",
-        "what": "National median mortgage payment for purchase applicants fell 0.9% to $2,216 in November",
-        "numbers": "0.9, $2,216",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/mba-papi-november-2026-mortgage-affordability/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
       {
         "title": "U.S. Home Prices Slipped 0.1% in November, First Monthly Decline in More Than a Year",
