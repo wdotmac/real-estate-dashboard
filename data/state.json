@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24 10:35 UTC",
+  "as_of": "2026-12-24 17:43 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
@@ -7,8 +7,8 @@
       "delta_bp_1d": 0.0
     },
     "mortgage_30y": {
-      "rate_pct": 7.15,
-      "delta_bp_wow": -8.000000000000007
+      "rate_pct": 7.21,
+      "delta_bp_wow": 5.999999999999961
     },
     "starts": {
       "level_saar": 1191.0,
@@ -284,15 +284,6 @@
         "justified": "redfin.com — https://www.redfin.com/news/home-price-index-november-2026/",
         "why": "Price trend signals wealth effects and buyer/seller power.",
         "market": "Firm prices help builder margins; softness hits comps and sentiment."
-      },
-      {
-        "title": "Home Prices, Monthly Mortgage Payments Keep Ticking Down",
-        "url": "https://www.redfin.com/news/housing-market-update-home-prices-monthly-mortgage-tick-down/",
-        "what": "Happy holidays! This is our last weekly housing market report of the year before a short break",
-        "numbers": "7.",
-        "justified": "redfin.com — https://www.redfin.com/news/housing-market-update-home-prices-monthly-mortgage-tick-down/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       }
     ],
     "notables": [
