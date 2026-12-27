@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-27 19:46 UTC",
+  "as_of": "2026-12-27 23:53 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
@@ -140,6 +140,11 @@
   "watchlist": [],
   "feed": [
     {
+      "title": "Would a Cuba invasion impact mortgage rates?",
+      "link": "https://www.housingwire.com/articles/cuba-invasion-mortgage-rates/",
+      "published": "Sun, 27 Dec 2026"
+    },
+    {
       "title": "KB Home reins in land and overhead ahead of 2027 headwinds",
       "link": "https://www.housingwire.com/articles/kb-home-land-overhead-2027/",
       "published": "Wed, 23 Dec 2026"
@@ -162,11 +167,6 @@
     {
       "title": "New home sales tumble to lowest level since 2022 as costs weigh heavily",
       "link": "https://www.housingwire.com/articles/new-home-sales-november-2026-lowest-since-2022/",
-      "published": "Wed, 23 Dec 2026"
-    },
-    {
-      "title": "5 lessons the 2026 housing market taught us about using housing data",
-      "link": "https://www.housingwire.com/articles/2026-housing-market-data-lessons-2027/",
       "published": "Wed, 23 Dec 2026"
     },
     {
@@ -202,6 +202,15 @@
   ],
   "feed_101020": {
     "macro": [
+      {
+        "title": "Would a Cuba invasion impact mortgage rates?",
+        "url": "https://www.housingwire.com/articles/cuba-invasion-mortgage-rates/",
+        "what": "The market doesn’t want another new variable in the mix, but this one has limits",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/cuba-invasion-mortgage-rates/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
       {
         "title": "Ryan Serhant says an AI bubble is forming, and housing is stuck",
         "url": "https://www.housingwire.com/articles/ai-driven-recession-serhant-14b/",
@@ -295,15 +304,6 @@
         "justified": "housingwire.com — https://www.housingwire.com/articles/purser-brokerage-owned-back-office-platform-nationwide-launch/",
         "why": "Inventory and velocity drive pricing power and volume.",
         "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
-      },
-      {
-        "title": "FirstTeam launches 360 Listing Strategy to boost seller listing exposure",
-        "url": "https://www.housingwire.com/articles/firstteam-360-listing-strategy-zillow-preview-seller-exposure/",
-        "what": "The program gives FirstTeam agents a defined, omnichannel marketing framework and a data-backed listing presentation pitch",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/firstteam-360-listing-strategy-zillow-preview-seller-exposure/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       }
     ]
   }
