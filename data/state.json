@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29 01:53 UTC",
+  "as_of": "2026-12-29 09:34 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
@@ -140,6 +140,21 @@
   "watchlist": [],
   "feed": [
     {
+      "title": "America’s housing affordability crisis: What’s pricing buyers out—and what it will take to close the gap",
+      "link": "https://www.housingwire.com/articles/housing-affordability-gap-income/",
+      "published": "Tue, 29 Dec 2026"
+    },
+    {
+      "title": "The mortgage industry has changed. Has its leadership mindset?",
+      "link": "https://www.housingwire.com/articles/mortgage-leadership-mindset-rates/",
+      "published": "Tue, 29 Dec 2026"
+    },
+    {
+      "title": "Opinion – Same mortgage, different rules: The case for QM points-and-fees reform",
+      "link": "https://www.housingwire.com/articles/qm-points-fees-reform/",
+      "published": "Tue, 29 Dec 2026"
+    },
+    {
       "title": "The mortgage rate lockdown premise now looks even more suspicious",
       "link": "https://www.housingwire.com/articles/fhfa-mortgage-rate-lockdown/",
       "published": "Mon, 28 Dec 2026"
@@ -152,21 +167,6 @@
     {
       "title": "Private builders deploy AI to compete with national homebuilders",
       "link": "https://www.housingwire.com/articles/homebuilder-ai-scale-gap/",
-      "published": "Mon, 28 Dec 2026"
-    },
-    {
-      "title": "A Clint Eastwood technique for your real estate listings",
-      "link": "https://www.housingwire.com/articles/quiet-listing-appointment-technique/",
-      "published": "Mon, 28 Dec 2026"
-    },
-    {
-      "title": "Compass disputes MLS bullying claims in antitrust suits",
-      "link": "https://www.housingwire.com/articles/compass-mls-antitrust-suits/",
-      "published": "Mon, 28 Dec 2026"
-    },
-    {
-      "title": "How split lots could lower home costs in pricey markets",
-      "link": "https://www.housingwire.com/articles/smaller-lot-missing-middle-california/",
       "published": "Mon, 28 Dec 2026"
     },
     {
@@ -203,25 +203,43 @@
   "feed_101020": {
     "macro": [
       {
-        "title": "The mortgage rate lockdown premise now looks even more suspicious",
-        "url": "https://www.housingwire.com/articles/fhfa-mortgage-rate-lockdown/",
-        "what": "There are more people with 6% + rates than those with 3%-4% rates",
-        "numbers": "6, 3, 4",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/fhfa-mortgage-rate-lockdown/",
+        "title": "America’s housing affordability crisis: What’s pricing buyers out—and what it will take to close the gap",
+        "url": "https://www.housingwire.com/articles/housing-affordability-gap-income/",
+        "what": "Income sets the budget, the home price minus the down payment determines how much a buyer needs to borrow, and the mortgage rate affects the monthly payment",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/housing-affordability-gap-income/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
       {
-        "title": "Homebuilding’s customer value gap and what AI is changing",
-        "url": "https://www.housingwire.com/articles/ai-homebuilding-value-gap/",
-        "what": "Lifestyle Home Builders is testing an AI agent called Tony to speed estimating, manage workflow, and reinforce core values",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/ai-homebuilding-value-gap/",
-        "why": "Supply pipeline sets future inventory and construction activity.",
-        "market": "Stronger pipeline aids suppliers; oversupply later can weigh on pricing."
+        "title": "The mortgage industry has changed. Has its leadership mindset?",
+        "url": "https://www.housingwire.com/articles/mortgage-leadership-mindset-rates/",
+        "what": "Fed MBS buying and a 66.8% jump in 2019 to 2020 originations helped cement a rate-first mindset",
+        "numbers": "66.8, 2019, 2020",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/mortgage-leadership-mindset-rates/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
+        "title": "The mortgage rate lockdown premise now looks even more suspicious",
+        "url": "https://www.housingwire.com/articles/fhfa-mortgage-rate-lockdown/",
+        "what": "There are more people with 6% + rates than those with under 3% rates",
+        "numbers": "6, 3",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/fhfa-mortgage-rate-lockdown/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       }
     ],
     "housing": [
+      {
+        "title": "Opinion – Same mortgage, different rules: The case for QM points-and-fees reform",
+        "url": "https://www.housingwire.com/articles/qm-points-fees-reform/",
+        "what": "Broker pay can count toward the 3% cap, limiting compensation to about 2.75% on many loans",
+        "numbers": "3, 2.75",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/qm-points-fees-reform/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
       {
         "title": "Private builders deploy AI to compete with national homebuilders",
         "url": "https://www.housingwire.com/articles/homebuilder-ai-scale-gap/",
@@ -248,15 +266,6 @@
         "justified": "housingwire.com — https://www.housingwire.com/articles/louisiana-mls-access-tro/",
         "why": "Inventory and velocity drive pricing power and volume.",
         "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
-      },
-      {
-        "title": "2 foreclosure metrics that will shape home price risk in 2027",
-        "url": "https://www.housingwire.com/articles/foreclosure-starts-2027/",
-        "what": "MBA shows 0.71% foreclosure inventory vs 4.47% in Q3 2009, equity and time in foreclosure are the swing factors",
-        "numbers": "0.71, 4.47, 3, 2009,",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/foreclosure-starts-2027/",
-        "why": "Price trend signals wealth effects and buyer/seller power.",
-        "market": "Firm prices help builder margins; softness hits comps and sentiment."
       },
       {
         "title": "U.S. Home Prices Slipped 0.1% in November, First Monthly Decline in More Than a Year",
@@ -295,15 +304,6 @@
         "justified": "housingwire.com — https://www.housingwire.com/articles/smaller-lot-missing-middle-california/",
         "why": "Price trend signals wealth effects and buyer/seller power.",
         "market": "Firm prices help builder margins; softness hits comps and sentiment."
-      },
-      {
-        "title": "When more sellers walk away with nothing, agents need new language",
-        "url": "https://www.housingwire.com/articles/seller-walks-away-nothing/",
-        "what": "As equity thins in some markets, coaching the human side of short sales can keep files moving",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/seller-walks-away-nothing/",
-        "why": "Relevant development for housing and markets.",
-        "market": "Watch second-order effects across builders, lenders, and REITs."
       }
     ]
   }
