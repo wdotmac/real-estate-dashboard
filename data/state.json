@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-30 15:10 UTC",
+  "as_of": "2026-12-30 21:23 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
-      "yield_pct": 5.04,
-      "delta_bp_1d": 0.0
+      "yield_pct": 5.07,
+      "delta_bp_1d": 3.000000000000025
     },
     "mortgage_30y": {
       "rate_pct": 7.21,
@@ -140,6 +140,11 @@
   "watchlist": [],
   "feed": [
     {
+      "title": "3 engineers bet their microfactories will cut build-cycle times, costs",
+      "link": "https://www.housingwire.com/articles/slab-to-ridge-industrialized-construction/",
+      "published": "Wed, 30 Dec 2026"
+    },
+    {
       "title": "bevri.ai launches AI-enabled loan origination system",
       "link": "https://www.housingwire.com/articles/bevri-ai-los-launch/",
       "published": "Wed, 30 Dec 2026"
@@ -162,11 +167,6 @@
     {
       "title": "The most expensive material on the jobsite is the construction loan",
       "link": "https://www.housingwire.com/articles/construction-loan-carry-costs/",
-      "published": "Wed, 30 Dec 2026"
-    },
-    {
-      "title": "Fannie’s Jan. 18 AI deadline isn’t about models. It’s about who is allowed to act.",
-      "link": "https://www.housingwire.com/articles/fannie-ai-authority-deadline/",
       "published": "Wed, 30 Dec 2026"
     },
     {
@@ -266,18 +266,18 @@
         "justified": "housingwire.com — https://www.housingwire.com/articles/arive-recovery-efforts-compliance/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Who’s the real estate brokerage boss: You or your AI?",
-        "url": "https://www.housingwire.com/articles/real-estate-ai-marketing-risk-governance/",
-        "what": "The column flags listing photo edits, fair housing exposure, and data access controls as near-term issues for brokerages",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/real-estate-ai-marketing-risk-governance/",
-        "why": "Inventory and velocity drive pricing power and volume.",
-        "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
       }
     ],
     "notables": [
+      {
+        "title": "3 engineers bet their microfactories will cut build-cycle times, costs",
+        "url": "https://www.housingwire.com/articles/slab-to-ridge-industrialized-construction/",
+        "what": "Slab To Ridge founders model 7 weeks saved and at least $5,000 per home in reduced carrying and general conditions",
+        "numbers": "7, $5,000",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/slab-to-ridge-industrialized-construction/",
+        "why": "Relevant development for housing and markets.",
+        "market": "Watch second-order effects across builders, lenders, and REITs."
+      },
       {
         "title": "bevri.ai launches AI-enabled loan origination system",
         "url": "https://www.housingwire.com/articles/bevri-ai-los-launch/",
