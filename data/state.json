@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30 06:24 UTC",
+  "as_of": "2026-12-30 15:10 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
@@ -140,34 +140,39 @@
   "watchlist": [],
   "feed": [
     {
-      "title": "ARIVE responds to massive document deletion error",
-      "link": "https://www.housingwire.com/articles/arive-recovery-efforts-compliance/",
-      "published": "Tue, 29 Dec 2026"
+      "title": "bevri.ai launches AI-enabled loan origination system",
+      "link": "https://www.housingwire.com/articles/bevri-ai-los-launch/",
+      "published": "Wed, 30 Dec 2026"
     },
     {
-      "title": "Who’s the real estate brokerage boss: You or your AI?",
-      "link": "https://www.housingwire.com/articles/real-estate-ai-marketing-risk-governance/",
-      "published": "Tue, 29 Dec 2026"
+      "title": "NYC’s homebuilding boom is real. So far, it’s mostly on paper",
+      "link": "https://www.housingwire.com/articles/nycs-homebuilding-boom-is-real-so-far-its-mostly-on-paper/",
+      "published": "Wed, 30 Dec 2026"
     },
     {
-      "title": "Reverse Mastermind Summit returns in 2027 as industry seeks a better sales blueprint",
-      "link": "https://www.housingwire.com/articles/reverse-mastermind-summit-2027/",
-      "published": "Tue, 29 Dec 2026"
+      "title": "2027 is a tipping point: how builders should triage problem deals",
+      "link": "https://www.housingwire.com/articles/builders-problem-projects-2027/",
+      "published": "Wed, 30 Dec 2026"
     },
     {
-      "title": "He asked to learn building inside-out; now he’s built an AI platform",
-      "link": "https://www.housingwire.com/articles/ai-platform-builder-margins/",
-      "published": "Tue, 29 Dec 2026"
+      "title": "Consolidation, policy and margins will be the 2027 mortgage story",
+      "link": "https://www.housingwire.com/articles/2027-mortgage-consolidation/",
+      "published": "Wed, 30 Dec 2026"
     },
     {
-      "title": "MLS data due diligence checklist for real estate tech leaders",
-      "link": "https://www.housingwire.com/articles/mls-data-due-diligence/",
-      "published": "Tue, 29 Dec 2026"
+      "title": "The most expensive material on the jobsite is the construction loan",
+      "link": "https://www.housingwire.com/articles/construction-loan-carry-costs/",
+      "published": "Wed, 30 Dec 2026"
     },
     {
-      "title": "Down payment savings timeline hits 6.7 years in 2026",
-      "link": "https://www.housingwire.com/articles/down-payment-savings-2026/",
-      "published": "Tue, 29 Dec 2026"
+      "title": "Fannie’s Jan. 18 AI deadline isn’t about models. It’s about who is allowed to act.",
+      "link": "https://www.housingwire.com/articles/fannie-ai-authority-deadline/",
+      "published": "Wed, 30 Dec 2026"
+    },
+    {
+      "title": "Starter Home Market Cools as Sales Decline, Price Growth Stalls",
+      "link": "https://www.redfin.com/news/starter-home-report-november-2026/",
+      "published": "Wed, 30 Dec 2026"
     },
     {
       "title": "U.S. Home Prices Slipped 0.1% in November, First Monthly Decline in More Than a Year",
@@ -193,35 +198,66 @@
       "title": "We Studied How Homebuyers and Sellers Actually Find Each Other",
       "link": "https://www.redfin.com/news/we-studied-how-homebuyers-and-sellers-actually-find-each-other/",
       "published": "Fri, 11 Dec 2026"
-    },
-    {
-      "title": "The Right Buyer, Not the Right Price: How Buyers and Sellers Find Each Other",
-      "link": "https://www.redfin.com/news/white-paper-buyer-seller-match/",
-      "published": "Fri, 11 Dec 2026"
     }
   ],
   "feed_101020": {
     "macro": [
       {
-        "title": "Mortgage rates hold near 7.5% as housing affordability hits 3-year low",
-        "url": "https://www.housingwire.com/articles/mortgage-rates-affordability-low/",
-        "what": "First American and HousingWire Data found that home price declines correlate to higher inventory levels in some major metros",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/mortgage-rates-affordability-low/",
+        "title": "Consolidation, policy and margins will be the 2027 mortgage story",
+        "url": "https://www.housingwire.com/articles/2027-mortgage-consolidation/",
+        "what": "HousingWire traffic in 2026 showed sustained focus on M&A, GSE policy, credit scores and profitability pressure",
+        "numbers": "2026",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/2027-mortgage-consolidation/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       },
       {
-        "title": "The biggest obstacle to rural ADUs may lie buried in the yard",
-        "url": "https://www.housingwire.com/articles/rural-adus-rules-loosen/",
-        "what": "States, counties and the feds are opening the door, but septic systems and wells can close it",
+        "title": "The most expensive material on the jobsite is the construction loan",
+        "url": "https://www.housingwire.com/articles/construction-loan-carry-costs/",
+        "what": "Once the shovel hits the ground, interest accrues on every dollar drawn; a few practical changes between lenders and builders can shorten the carry without adding risk",
         "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/rural-adus-rules-loosen/",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/construction-loan-carry-costs/",
+        "why": "Supply pipeline sets future inventory and construction activity.",
+        "market": "Stronger pipeline aids suppliers; oversupply later can weigh on pricing."
+      },
+      {
+        "title": "2027 homebuilding outlook survey: Flat demand, tighter margins",
+        "url": "https://www.housingwire.com/articles/2027-homebuilding-outlook-margins/",
+        "what": "Builder forecasts for 2027 point to demand similar to 2026, but profitability pressure from incentives, land carry and cost inflation",
+        "numbers": "2027, 2026,",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/2027-homebuilding-outlook-margins/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       }
     ],
     "housing": [
+      {
+        "title": "Starter Home Market Cools as Sales Decline, Price Growth Stalls",
+        "url": "https://www.redfin.com/news/starter-home-report-november-2026/",
+        "what": "Starter-home sales fell 6.9% year over year, a smaller decline than for mid-priced and high-priced homes",
+        "numbers": "6.9, 0.3, $260,908",
+        "justified": "redfin.com — https://www.redfin.com/news/starter-home-report-november-2026/",
+        "why": "Price trend signals wealth effects and buyer/seller power.",
+        "market": "Firm prices help builder margins; softness hits comps and sentiment."
+      },
+      {
+        "title": "2027 is a tipping point: how builders should triage problem deals",
+        "url": "https://www.housingwire.com/articles/builders-problem-projects-2027/",
+        "what": "Mark to market in 2027: Scott Cox's builder guide to basis and incentives",
+        "numbers": "2027",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/builders-problem-projects-2027/",
+        "why": "Supply pipeline sets future inventory and construction activity.",
+        "market": "Stronger pipeline aids suppliers; oversupply later can weigh on pricing."
+      },
+      {
+        "title": "How much land should private homebuilders commit to in 2027?",
+        "url": "https://www.housingwire.com/articles/homebuilder-land-financing-2027/",
+        "what": "As credit tightens and inventory ties up cash, homebuilder land financing and land banking strategies will shape how builders fund their next communities",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/homebuilder-land-financing-2027/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
       {
         "title": "ARIVE responds to massive document deletion error",
         "url": "https://www.housingwire.com/articles/arive-recovery-efforts-compliance/",
@@ -239,60 +275,33 @@
         "justified": "housingwire.com — https://www.housingwire.com/articles/real-estate-ai-marketing-risk-governance/",
         "why": "Inventory and velocity drive pricing power and volume.",
         "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
-      },
-      {
-        "title": "Reverse Mastermind Summit returns in 2027 as industry seeks a better sales blueprint",
-        "url": "https://www.housingwire.com/articles/reverse-mastermind-summit-2027/",
-        "what": "The May event in Tennessee is viewed as a path for better reverse lending distribution across the mortgage industry",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/reverse-mastermind-summit-2027/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Down payment savings timeline hits 6.7 years in 2026",
-        "url": "https://www.housingwire.com/articles/down-payment-savings-2026/",
-        "what": "Realtor.com ties the longer timeline to a lower personal savings rate, even as the typical down payment fell to $26,200",
-        "numbers": "$26,200",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/down-payment-savings-2026/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Private listings are here: How do we make them coexist with the MLS?",
-        "url": "https://www.housingwire.com/articles/seller-first-private-listings-mls/",
-        "what": "Proposal focuses on documented consent, smooth moves to public marketing, and guardrails to reduce steering and conflicts",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/seller-first-private-listings-mls/",
-        "why": "Inventory and velocity drive pricing power and volume.",
-        "market": "Rising inventory/DOM tilts to buyers; tight supply supports prices."
       }
     ],
     "notables": [
       {
-        "title": "He asked to learn building inside-out; now he’s built an AI platform",
-        "url": "https://www.housingwire.com/articles/ai-platform-builder-margins/",
-        "what": "Brown Haven Homes president Bogdan Constantin says Oasis is helping lift gross margin from 29% in 2026 to 36.7% by yearend",
-        "numbers": "29, 2026, 36.7",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/ai-platform-builder-margins/",
+        "title": "bevri.ai launches AI-enabled loan origination system",
+        "url": "https://www.housingwire.com/articles/bevri-ai-los-launch/",
+        "what": "Platform has been in ‘soft launch’ mode since August, with 4,000 loan officers actively using it",
+        "numbers": "4,000",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/bevri-ai-los-launch/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "MLS data due diligence checklist for real estate tech leaders",
-        "url": "https://www.housingwire.com/articles/mls-data-due-diligence/",
-        "what": "Validate lineage, upstream outage handling and schema change processes before committing to a multi-year agreement",
+        "title": "NYC’s homebuilding boom is real. So far, it’s mostly on paper",
+        "url": "https://www.housingwire.com/articles/nycs-homebuilding-boom-is-real-so-far-its-mostly-on-paper/",
+        "what": "Why a rush of new plans hasn't meant more finished homes, at least not yet",
         "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/mls-data-due-diligence/",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/nycs-homebuilding-boom-is-real-so-far-its-mostly-on-paper/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       },
       {
-        "title": "ARIVE cleanup error deleted borrower documents with no recovery possible",
-        "url": "https://www.housingwire.com/articles/arive-cleanup-error-documents/",
-        "what": "Affected files include sensitive borrower information including tax returns, bank statements, pay stubs and signed disclosures",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/arive-cleanup-error-documents/",
+        "title": "Fannie’s Jan. 18 AI deadline isn’t about models. It’s about who is allowed to act.",
+        "url": "https://www.housingwire.com/articles/fannie-ai-authority-deadline/",
+        "what": "New rules add 36-hour incident notice, insurance and annual officer attestation for AI-enabled actions",
+        "numbers": "36",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/fannie-ai-authority-deadline/",
         "why": "Relevant development for housing and markets.",
         "market": "Watch second-order effects across builders, lenders, and REITs."
       }
