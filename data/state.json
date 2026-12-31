@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30 21:23 UTC",
+  "as_of": "2026-12-31 02:41 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
@@ -140,6 +140,11 @@
   "watchlist": [],
   "feed": [
     {
+      "title": "Which private homebuilders could still attract M&A in 2027?",
+      "link": "https://www.housingwire.com/articles/homebuilder-ma-2027-exceptions/",
+      "published": "Wed, 30 Dec 2026"
+    },
+    {
       "title": "3 engineers bet their microfactories will cut build-cycle times, costs",
       "link": "https://www.housingwire.com/articles/slab-to-ridge-industrialized-construction/",
       "published": "Wed, 30 Dec 2026"
@@ -162,11 +167,6 @@
     {
       "title": "Consolidation, policy and margins will be the 2027 mortgage story",
       "link": "https://www.housingwire.com/articles/2027-mortgage-consolidation/",
-      "published": "Wed, 30 Dec 2026"
-    },
-    {
-      "title": "The most expensive material on the jobsite is the construction loan",
-      "link": "https://www.housingwire.com/articles/construction-loan-carry-costs/",
       "published": "Wed, 30 Dec 2026"
     },
     {
@@ -202,6 +202,15 @@
   ],
   "feed_101020": {
     "macro": [
+      {
+        "title": "Which private homebuilders could still attract M&A in 2027?",
+        "url": "https://www.housingwire.com/articles/homebuilder-ma-2027-exceptions/",
+        "what": "Acres data ranks 30 private builders by lots, yield, concentration, and ownership as buyers weigh valuation risk",
+        "numbers": "30",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/homebuilder-ma-2027-exceptions/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
       {
         "title": "Consolidation, policy and margins will be the 2027 mortgage story",
         "url": "https://www.housingwire.com/articles/2027-mortgage-consolidation/",
@@ -255,15 +264,6 @@
         "what": "As credit tightens and inventory ties up cash, homebuilder land financing and land banking strategies will shape how builders fund their next communities",
         "numbers": "",
         "justified": "housingwire.com — https://www.housingwire.com/articles/homebuilder-land-financing-2027/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "ARIVE responds to massive document deletion error",
-        "url": "https://www.housingwire.com/articles/arive-recovery-efforts-compliance/",
-        "what": "Mortgage brokers are scrambling to recover documents and shore up data retention",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/arive-recovery-efforts-compliance/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       }
