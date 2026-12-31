@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31 10:54 UTC",
+  "as_of": "2026-12-31 18:44 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
@@ -7,8 +7,8 @@
       "delta_bp_1d": 3.000000000000025
     },
     "mortgage_30y": {
-      "rate_pct": 7.21,
-      "delta_bp_wow": 5.999999999999961
+      "rate_pct": 7.25,
+      "delta_bp_wow": 4.0000000000000036
     },
     "starts": {
       "level_saar": 1191.0,
@@ -140,6 +140,11 @@
   "watchlist": [],
   "feed": [
     {
+      "title": "HousingWire 2027 housing market forecast: Chaotic variables contribute to market instability",
+      "link": "https://www.housingwire.com/articles/2027-housing-forecast-rates/",
+      "published": "Thu, 31 Dec 2026"
+    },
+    {
       "title": "Growth is getting more selective: Why builders are thinking market by market, project by project",
       "link": "https://www.housingwire.com/articles/homebuilder-growth-2027-selective/",
       "published": "Thu, 31 Dec 2026"
@@ -162,11 +167,6 @@
     {
       "title": "3 engineers bet their microfactories will cut build-cycle times, costs",
       "link": "https://www.housingwire.com/articles/slab-to-ridge-industrialized-construction/",
-      "published": "Wed, 30 Dec 2026"
-    },
-    {
-      "title": "bevri.ai launches AI-enabled loan origination system",
-      "link": "https://www.housingwire.com/articles/bevri-ai-los-launch/",
       "published": "Wed, 30 Dec 2026"
     },
     {
@@ -203,6 +203,15 @@
   "feed_101020": {
     "macro": [
       {
+        "title": "HousingWire 2027 housing market forecast: Chaotic variables contribute to market instability",
+        "url": "https://www.housingwire.com/articles/2027-housing-forecast-rates/",
+        "what": "Outlook calls for mortgage rates between 6.65% and 7.75% amid Fed inflation concerns",
+        "numbers": "6.65, 7.75",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/2027-housing-forecast-rates/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
         "title": "Growth is getting more selective: Why builders are thinking market by market, project by project",
         "url": "https://www.housingwire.com/articles/homebuilder-growth-2027-selective/",
         "what": "An uneven new-home market is reshaping capital allocation strategies as builders evaluate the economics of individual growth opportunities",
@@ -228,15 +237,6 @@
         "justified": "housingwire.com — https://www.housingwire.com/articles/2027-mortgage-consolidation/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "The most expensive material on the jobsite is the construction loan",
-        "url": "https://www.housingwire.com/articles/construction-loan-carry-costs/",
-        "what": "Once the shovel hits the ground, interest accrues on every dollar drawn; a few practical changes between lenders and builders can shorten the carry without adding risk",
-        "numbers": "",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/construction-loan-carry-costs/",
-        "why": "Supply pipeline sets future inventory and construction activity.",
-        "market": "Stronger pipeline aids suppliers; oversupply later can weigh on pricing."
       }
     ],
     "housing": [
