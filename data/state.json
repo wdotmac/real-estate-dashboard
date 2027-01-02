@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01 23:36 UTC",
+  "as_of": "2027-01-02 06:12 UTC",
   "macro": {
     "spx": null,
     "ten_year": {
@@ -140,6 +140,11 @@
   "watchlist": [],
   "feed": [
     {
+      "title": "Trump attacks Iran: What now for mortgage rates, inflation and oil?",
+      "link": "https://www.housingwire.com/articles/iran-attacks-rates-inflation/",
+      "published": "Sat, 02 Jan 2027"
+    },
+    {
       "title": "HousingWire 2027 housing market forecast: Chaotic variables contribute to market instability",
       "link": "https://www.housingwire.com/articles/2027-housing-forecast-rates/",
       "published": "Thu, 31 Dec 2026"
@@ -162,11 +167,6 @@
     {
       "title": "Which private homebuilders could still attract M&A in 2027?",
       "link": "https://www.housingwire.com/articles/homebuilder-ma-2027-exceptions/",
-      "published": "Wed, 30 Dec 2026"
-    },
-    {
-      "title": "3 engineers bet their microfactories will cut build-cycle times, costs",
-      "link": "https://www.housingwire.com/articles/slab-to-ridge-industrialized-construction/",
       "published": "Wed, 30 Dec 2026"
     },
     {
@@ -203,6 +203,15 @@
   "feed_101020": {
     "macro": [
       {
+        "title": "Trump attacks Iran: What now for mortgage rates, inflation and oil?",
+        "url": "https://www.housingwire.com/articles/iran-attacks-rates-inflation/",
+        "what": "The escalation raises the risk for higher rates, but a new Congress may be able to limit the damage",
+        "numbers": "",
+        "justified": "housingwire.com — https://www.housingwire.com/articles/iran-attacks-rates-inflation/",
+        "why": "Rates & inflation shape discount rates and housing affordability.",
+        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
+      },
+      {
         "title": "HousingWire 2027 housing market forecast: Chaotic variables contribute to market instability",
         "url": "https://www.housingwire.com/articles/2027-housing-forecast-rates/",
         "what": "Outlook calls for mortgage rates between 6.65% and 7.75% amid Fed inflation concerns",
@@ -226,15 +235,6 @@
         "what": "Acres data ranks 30 private builders by lots, yield, concentration, and ownership as buyers weigh valuation risk",
         "numbers": "30",
         "justified": "housingwire.com — https://www.housingwire.com/articles/homebuilder-ma-2027-exceptions/",
-        "why": "Rates & inflation shape discount rates and housing affordability.",
-        "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
-      },
-      {
-        "title": "Consolidation, policy and margins will be the 2027 mortgage story",
-        "url": "https://www.housingwire.com/articles/2027-mortgage-consolidation/",
-        "what": "HousingWire traffic in 2026 showed sustained focus on M&A, GSE policy, credit scores and profitability pressure",
-        "numbers": "2026",
-        "justified": "housingwire.com — https://www.housingwire.com/articles/2027-mortgage-consolidation/",
         "why": "Rates & inflation shape discount rates and housing affordability.",
         "market": "Lower rates support demand/valuations; higher rates pressure builders/REITs and slow transactions."
       }
